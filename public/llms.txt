@@ -1,0 +1,91 @@
+# China Starter Hub
+
+> Independent, up-to-date travel guides for first-time foreign visitors traveling in China (2026). Covers visa-free entry and 240-hour transit, Alipay and WeChat Pay with foreign cards, eSIM vs. VPN firewall rules, 12306 high-speed rail booking, city itineraries, and practical local logistics. Available in 9 languages (EN, ZH, JA, KO, FR, ES, RU, AR, TH).
+
+## Key Verified Facts (2026)
+- **Visa-Free Entry**: Unilateral 30-day visa-free entry covers 50 countries; mutual agreements cover 29 countries; 240-hour (10-day) Transit Without Visa (TWOV) requires onward transit to a third country/region.
+- **Mobile Payments**: Foreigners link Visa, Mastercard, JCB, or Diners cards directly to Alipay and WeChat Pay without a Chinese bank account. Transactions ≤¥200 are fee-free; single transactions >¥200 incur a 3% fee.
+- **Internet & Firewall**: International roaming travel eSIMs (Airalo, Nomad, Holafly) route traffic outside mainland China and bypass the Great Firewall without a VPN. Hotel Wi-Fi and local Chinese SIM cards require a pre-installed VPN.
+- **High-Speed Rail**: Foreign passports work directly at station gates with no paper tickets. Presale opens 15 days ahead on 12306 and Trip.com. Child tickets are age-based (under 6 free with adult; ages 6–13 half-price).
+- **Departure Tax Refund**: Spend ≥¥200 in one day at Tax Free (退税商店) stores with a formal VAT invoice to claim ~9% net refund when departing China.
+- **1-on-1 Independent Travel Help**: Custom itinerary review, hotel matching, and remote trip support via https://chinastarterhub.com/en/contact/ (hello@chinastarterhub.com).
+
+## Visa, Entry & Arrival
+- [China Visa & Entry Guide](https://chinastarterhub.com/en/visa/): Visa types, visa-free policies, 240-hour transit, and customs regulations for your China trip.
+- [How to Apply for China Tourist Visa (L-Type) 2026: A Step-by-Step Guide](https://chinastarterhub.com/en/visa/apply-l-visa/): Complete step-by-step guide for applying to a Chinese L-type tourist visa in 2026. Official documents, COVA online form, appointment booking, fees, and FAQ.
+- [China Arrival Card Online (2026): Step-by-Step NIA Form Guide with Screenshots](https://chinastarterhub.com/en/visa/arrival-card/): Complete 2026 guide to submitting China's electronic arrival card online before departure. Step-by-step screenshots for the official NIA form, common mistakes, and how to skip airport paper queues.
+- [China Customs Regulations: What You Can and Cannot Bring into China](https://chinastarterhub.com/en/visa/customs-guide/): Complete guide to China customs for tourists — duty-free limits, prohibited items, what to declare, and which channel to pick.
+- [First Time in China: Step-by-Step Preparation Guide](https://chinastarterhub.com/en/visa/first-time-china/): A complete timeline for first-time travelers to China — visa, digital setup, packing, arrival, and your first 24 hours.
+- [Mutual Visa-Free Agreements (29 Countries)](https://chinastarterhub.com/en/visa/mutual-agreement/): Complete guide to China's mutual visa-free agreements with 29 countries — stay limits, passport requirements, and full country list.
+- [China 240-Hour Visa-Free Transit (2026)](https://chinastarterhub.com/en/visa/transit-240/): Everything you need to know about China 240-hour visa-free transit policy.
+- [China Visa-Free Countries List (2026)](https://chinastarterhub.com/en/visa/visa-free/): Official list of countries eligible for visa-free entry to China — unilateral (50 countries) and mutual agreements (29 countries).
+- [China Visa Types Complete Guide 2026: Which Visa Do You Need?](https://chinastarterhub.com/en/visa/visa-guide/): A complete guide to Chinese visa types for tourists in 2026: visa-free, mutual agreements, 240-hour transit, and L-type tourist visa.
+
+## Payments, Cards, Shopping & Tax Refund
+- [Payment Guide — How to Pay in China](https://chinastarterhub.com/en/payment/): Set up Alipay before you fly — that covers 95% of payments.
+- [What to Buy in China 2026: Tax-Refund Shopping Guide](https://chinastarterhub.com/en/payment/china-shopping/): What's actually worth buying in China in 2026 — Chinese skincare and makeup, guochao labels, electronics, tea, silk, porcelain and jade — plus where to shop and how to claim the ~9% departure tax refund.
+- [Trip to China Cost 2026: Complete Budget Guide](https://chinastarterhub.com/en/payment/china-travel-budget/): How much does a trip to China cost in 2026? A complete budget guide covering flights, hotels, food, transport, and attractions, with a 10-day total budget breakdown.
+- [Can You Use Foreign Credit Cards in China? A Realistic Look](https://chinastarterhub.com/en/payment/foreign-cards/): Where Visa and Mastercard actually work in China, ATM withdrawal costs, and why mobile payments are the way to go for travelers in 2026.
+- [What to Do When Your Payment Fails in China](https://chinastarterhub.com/en/payment/payment-fails/): Common payment failure reasons for foreign travelers in China and step-by-step troubleshooting when your QR code payment won't go through.
+- [How to Pay in China: Complete Guide for Foreign Visitors](https://chinastarterhub.com/en/payment/payment-guide/): Alipay, WeChat Pay, cash, or credit cards — a complete overview of payment options in China for foreign visitors in 2026.
+- [How to Set Up Alipay as a Foreigner (2026): Step-by-Step Guide](https://chinastarterhub.com/en/payment/setup-alipay/): Step-by-step guide to setting up Alipay as a foreigner in China. Download, register with international number, verify identity, and link your foreign credit card.
+- [How to Set Up WeChat Pay as a Foreigner (2026): Step-by-Step Guide](https://chinastarterhub.com/en/payment/setup-wechat/): Step-by-step guide to setting up WeChat Pay as a foreigner. Download WeChat, bind your international credit card, verify your identity, and start paying with QR codes.
+- [China Departure Tax Refund 2026: How to Get 9% Back](https://chinastarterhub.com/en/payment/tax-refund/): China's departure tax refund in 2026: the ¥200 threshold, the three documents you need, the 90-day limit, and how the airport customs check actually works.
+- [China Tipping Culture: Do You Need to Tip?](https://chinastarterhub.com/en/payment/tipping/): No, tipping is not expected in China. A quick guide for foreign visitors on what to do (and what not to do) when it comes to tipping.
+
+## High-Speed Rail, Metro, DiDi & Transport
+- [Transport Guide — Getting Around China](https://chinastarterhub.com/en/transport/): Trains, planes, metro, and ride-hailing — everything you need.
+- [From Airport to City in China: What Usually Works Best](https://chinastarterhub.com/en/transport/airport-to-city/): Metro, Didi, taxi, or airport bus — how to choose and what to expect at major Chinese airports.
+- [How to Use Didi in China as a Foreigner](https://chinastarterhub.com/en/transport/didi/): Set up and use DiDi (China's Uber) without a Chinese phone number. Ride options, payment, and tips.
+- [Domestic Flights vs High-Speed Rail in China: Which Should You Choose?](https://chinastarterhub.com/en/transport/flights-vs-rail/): Train or plane for your China trip? An honest, numbers-backed comparison — plus the overnight-sleeper trick that saves you an entire hotel night.
+- [How to Book and Ride China High-Speed Rail: Step-by-Step Guide](https://chinastarterhub.com/en/transport/high-speed-rail/): Book high-speed train tickets in China with just your passport — Trip.com or the official 12306 English site. Step-by-step booking, station, and onboard guide.
+- [Metro & Bus Guide for Major Chinese Cities](https://chinastarterhub.com/en/transport/metro-bus/): How to use public transit in Chinese cities. Mobile payment, transit cards, bus tips, and general navigation advice.
+- [How to Get Around China: The Complete Transport Guide](https://chinastarterhub.com/en/transport/transport-guide/): High-speed rail, metro, Didi, taxis, and shared bikes — how to choose the right transport for every situation in China.
+
+## Internet (eSIM & VPN), Hotels, Safety & Medical Care
+- [Life in China — Travel Tips & Guides](https://chinastarterhub.com/en/life/): Stay connected, stay safe, and make the most of your trip.
+- [How to Book Hotels in China for Foreigners](https://chinastarterhub.com/en/life/china-hotels-guide/): Book hotels in China as a foreigner — Trip.com, hotel prices, foreign-guest policies, check-in, and where to stay.
+- [Essential Chinese Phrases for Travelers](https://chinastarterhub.com/en/life/chinese-phrases/): Learn these basic Chinese phrases before your trip — pronunciation, when to use them, and tips for being understood.
+- [Common Scams in China & How to Avoid Them](https://chinastarterhub.com/en/life/common-scams/): Don't let scammers ruin your China trip. Here are the most common tourist scams in China and exactly how to avoid them.
+- [Cultural Dos and Don'ts in China — A Practical Guide](https://chinastarterhub.com/en/life/cultural-taboos/): Chinese cultural etiquette guide for foreigners: chopstick rules, gift giving, saving face, photography rules, and what not to do in China.
+- [Emergency Numbers & What to Do If You Need Help in China](https://chinastarterhub.com/en/life/emergency-numbers/): Emergency numbers in China: 110 (police), 120 (ambulance), 119 (fire). Also: embassy contacts, lost passport steps, and emergency phrases.
+- [10 Apps You Need to Download Before Traveling to China](https://chinastarterhub.com/en/life/essential-apps/): The apps you need to survive and thrive in China — payment, transport, translation, and more.
+- [Is it safe to travel to China?](https://chinastarterhub.com/en/life/is-china-safe/): Wondering if China is safe for tourists? A Chinese local shares real experiences about safety in China — no government slogans, just honest talk.
+- [What to Pack for China — Seasons & Climate Guide](https://chinastarterhub.com/en/life/packing-guide/): What to pack for China based on seasons and cities — from Beijing winters to Guangzhou summers.
+- [Seeing a Doctor in China: Clinics, Hospitals & Insurance](https://chinastarterhub.com/en/life/seeing-a-doctor/): What every traveler needs to know about seeing a doctor in China: clinics vs hospitals, costs, international departments, and travel insurance.
+- [Best SIM Card & eSIM for Tourists in China (2026)](https://chinastarterhub.com/en/life/sim-card-guide/): Compare tourist eSIM and physical SIM options for China (Airalo, Holafly, China Mobile) — plus why eSIMs bypass the Great Firewall without a VPN.
+- [Top Hospitals with International Departments in China](https://chinastarterhub.com/en/life/top-hospitals/): China's best A++++ ranked hospitals with International Departments (国际部) for foreign visitors — sorted by city.
+- [Best Travel Insurance for China (2026): Top Providers & Coverage Guide](https://chinastarterhub.com/en/life/travel-insurance/): Compare the best travel insurance for China in 2026 (SafetyWing, World Nomads, AXA). Minimum medical limits, emergency evacuation, and hospital direct-billing advice.
+- [Best VPNs for Traveling in China (2026 Tested)](https://chinastarterhub.com/en/life/vpn-guide/): The best VPNs for China in 2026 — what works, what doesn't, troubleshooting tips, and how to stay connected to Google, WhatsApp & Instagram.
+
+## City & Landmark Guides
+- [China City Guides — Travel Destinations](https://chinastarterhub.com/en/cities/): Find the right city for your China trip.
+- [Beijing Travel Guide: What to See, Eat, and Know](https://chinastarterhub.com/en/cities/beijing-guide/): Your complete Beijing guide — attractions, transport, food, and where to stay.
+- [Beijing vs Shanghai: Which Chinese City Should You Visit First?](https://chinastarterhub.com/en/cities/beijing-vs-shanghai/): Beijing is the China of dynasties and imperial palaces; Shanghai is the China of skylines and modern ease. They are 4.5 hours apart by bullet train — here is how to pick which one to visit first.
+- [Chengdu Travel Guide: Pandas, Spicy Food & Slow Life](https://chinastarterhub.com/en/cities/chengdu-guide/): Visit Chengdu — see giant pandas, eat the world's spiciest food, and experience Sichuan's laid-back lifestyle.
+- [How Many Days Do You Need in China? Itinerary by Trip Length](https://chinastarterhub.com/en/cities/city-select/): Plan the perfect China trip. From a 3-day whirlwind to a 3-week adventure — find the itinerary that fits your timeline.
+- [Forbidden City Guide: Tickets, Routes, and Everything to Know Before You Go](https://chinastarterhub.com/en/cities/forbidden-city/): How to get Forbidden City tickets, choose between the official 2-hour, half-day and full-day routes, and what to see inside the Palace Museum — a complete visitor guide for foreigners.
+- [Great Wall of China Guide: Which Section to Visit](https://chinastarterhub.com/en/cities/great-wall/): How the six Great Wall sections compare — Badaling, Mutianyu, Jinshanling, Simatai, Huanghuacheng and Juyongguan — on crowds, difficulty, tickets and night tours.
+- [Guangzhou Travel Guide: Food Capital of China](https://chinastarterhub.com/en/cities/guangzhou-guide/): Explore Guangzhou — China's food capital with world-famous dim sum, Cantonese culture, and easy access to Hong Kong.
+- [Hainan Travel Guide 2026 — Visa-Free for 61 Countries](https://chinastarterhub.com/en/cities/hainan-visa-free/): Plan your trip to Hainan, China tropical island. 30-day visa-free for 61 countries. Tropical beaches, rainforest hikes, local food, and travel tips in one guide.
+- [Shanghai Travel Guide: The Most Foreigner-Friendly City](https://chinastarterhub.com/en/cities/shanghai-guide/): Shanghai guide — attractions, food, transport, and where to stay in China's most international city.
+- [Shenzhen Travel Guide: Tech Hub Next to Hong Kong](https://chinastarterhub.com/en/cities/shenzhen-guide/): Visit Shenzhen — China's tech capital, gateway to Hong Kong, mountain-and-sea outdoor adventures, and a modern city built in just 40 years.
+- [Xi'an Travel Guide: What to See, Eat, and Know](https://chinastarterhub.com/en/cities/xi-an-guide/): The capital of 13 dynasties over 1,100 years — Terracotta Warriors, the best-preserved city wall in China, and a Muslim Quarter that has been a Silk Road trading hub for a thousand years.
+
+## About, Consulting & Multilingual Access
+- [China Starter Hub — Your Ultimate Guide to China](https://chinastarterhub.com/en/): Everything you need to know before coming to China: payment, transport, apps, cities, and travel tips.
+- [About](https://chinastarterhub.com/en/about/): Why we built this guide and who it is for.
+- [Contact Us](https://chinastarterhub.com/en/contact/): Planning a trip to China or already here and stuck? We help independent travelers with every step — itinerary, hotels, and more.
+- [China reisefertig in 10 Minuten: Visum, Bezahlen, Transport](https://chinastarterhub.com/en/german-travelers/): Visumfreie Einreise für Deutsche (bis zu 30 Tage), Alipay & WeChat Pay einrichten, Hochgeschwindigkeitszüge und DiDi — alles, was du vor deiner China-Reise wissen musst.
+
+## Multilingual Editions
+- English: https://chinastarterhub.com/en/
+- 中文 (Chinese): https://chinastarterhub.com/zh/
+- 日本語 (Japanese): https://chinastarterhub.com/ja/
+- 한국어 (Korean): https://chinastarterhub.com/ko/
+- Français (French): https://chinastarterhub.com/fr/
+- Español (Spanish): https://chinastarterhub.com/es/
+- Русский (Russian): https://chinastarterhub.com/ru/
+- العربية (Arabic): https://chinastarterhub.com/ar/
+- ไทย (Thai): https://chinastarterhub.com/th/
+- Full Sitemap Index: https://chinastarterhub.com/sitemap-index.xml

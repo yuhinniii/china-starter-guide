@@ -3,5 +3,26 @@ Allow: /
 Disallow: /*/search/
 Disallow: /search/
 
+# Explicitly allow AI search & answer engine crawlers (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /*/search/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /*/search/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /*/search/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /*/search/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /*/search/
+
 Sitemap: https://chinastarterhub.com/sitemap-index.xml
 Sitemap: https://chinastarterhub.com/sitemap.xml

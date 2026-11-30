@@ -1,7 +1,24 @@
 ---
 import Layout from '@layouts/Layout.astro';
-const title = "中国旅行保険ガイド — 選ぶべきポイント";
-const description = "中国に旅行保険が必要な理由、カバーすべき内容、中国対応が確認されたおすすめ保険会社。";
+import FAQPage from '../../../components/FAQPage.astro';
+
+const title = "【2026年最新】中国旅行保険のおすすめ比較｜クレカ付帯で足りる？選び方と費用";
+const description = "中国旅行・出張向けの海外旅行保険ガイド（2026年）。クレジットカード付帯保険との違い、三甲病院国際部のキャッシュレス診療、医療発票（領収書）の注意点、SafetyWing・World Nomads・AXAを比較。";
+
+const faqs = [
+  {
+    question: "中国旅行にクレジットカード付帯の海外旅行保険だけで足りますか？",
+    answer: "短期旅行でも「利用付帯（航空券等をカード決済した場合のみ有効）」の条件や、傷害・疾病治療費の上限（200万〜300万円程度）を必ず確認してください。北京・上海の日系クリニックや三甲病院国際部は診察料が高額になりやすいため、上限が不安な場合は安価な海外旅行保険の上乗せが安心です。"
+  },
+  {
+    question: "中国の病院でキャッシュレス診療（直接精算）は使えますか？",
+    answer: "北京・上海・広州などの日系クリニックや大手病院の国際部（VIP外来）では、主要保険会社のキャッシュレス診療に対応しているケースが多いです。一般の現地病院を受診する場合は一旦Alipayや現金で立て替え、公式の「医療発票（領収書）」「費用明細」「診断書」をもらって帰国後に請求します。"
+  },
+  {
+    question: "雲南省やチベットなど高地へ行く場合の注意点は？",
+    answer: "一般的な格安保険は標高3,000m以上でのトレッキングや高山病が補償対象外になる場合があります。ラサ（3,650m）やシャングリラ（3,300m）へ行く場合は、事前に高度制限の有無を必ず確認してください。"
+  }
+];
 ---
 
 <Layout title={title} description={description} lang="ja">
@@ -86,12 +103,18 @@ const description = "中国に旅行保険が必要な理由、カバーすべ�
         <div class="bg-green-50 border border-green-200 rounded-2xl p-6">
           <h3 class="text-xl font-bold text-green-900 mb-1">SafetyWing</h3>
           <p class="text-sm text-green-600 mb-3">おすすめ：デジタルノマド、リモートワーカー、長期旅行者</p>
-          <ul class="space-y-1 text-gray-700">
+          <ul class="space-y-1 text-gray-700 mb-4">
             <li>• サブスクリプション型 — 月額払い、いつでも解約可能、長期契約なし</li>
             <li>• Nomad Insuranceは月額約45ドルから、医療、避難、旅行中断をカバー</li>
             <li>• 中国を含む全球対応、長期滞在には自動更新</li>
             <li>• Nomad Health（外来診療対応の本格的健康保険）もあり</li>
           </ul>
+          <p class="text-sm text-green-900 bg-white/80 border border-green-200 rounded-xl px-4 py-2.5 mb-3">
+            🎁 <strong>特典コード：</strong>新規Nomad Essentialプラン加入時に <strong><code>CHINASTARTERHUB</code></strong> を入力すると、<strong>電子機器盗難補償が8週間無料</strong>になります。
+          </p>
+          <a href="https://safetywing.com/nomad-insurance?referenceID=26647215&utm_source=26647215&utm_medium=Ambassador" target="_blank" rel="nofollow sponsored noopener" class="inline-flex items-center gap-1.5 bg-green-600 hover:bg-green-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition no-underline">
+            SafetyWingの中国向けプランを見る →
+          </a>
         </div>
 
         <div class="bg-purple-50 border border-purple-200 rounded-2xl p-6">
@@ -105,10 +128,21 @@ const description = "中国に旅行保険が必要な理由、カバーすべ�
         </div>
       </div>
 
-      <div class="bg-yellow-50 border-l-4 border-yellow-400 p-5 rounded-r-xl mb-8 not-prose">
-        <p class="text-yellow-900"><strong>注記：</strong> 上記のブランド名は現時点ではプレーンテキストです。アフィリエイトプログラムの設定後、各ブランド名をクリック可能なリンクに変更予定です。</p>
+      <hr class="border-gray-200 my-10" />
+
+      <h2 id="faq" class="text-2xl font-bold text-gray-900 mb-6">❓ よくある質問（FAQ）</h2>
+
+      <div class="space-y-4 mb-10 not-prose">
+        {faqs.map(faq => (
+          <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6">
+            <h3 class="text-lg font-bold text-gray-900 mb-2">{faq.question}</h3>
+            <p class="text-gray-700 leading-relaxed">{faq.answer}</p>
+          </div>
+        ))}
       </div>
     </div>
+
+    <FAQPage items={faqs} />
 
     <div class="border-t border-gray-100 pt-6 mt-8">
       <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5 not-prose">

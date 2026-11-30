@@ -277,6 +277,46 @@ export const ITEMS: Item[] = [
     },
   },
   {
+    slug: "china-public-holidays",
+    group: 0,
+    tag:
+    {
+      en: "🎏 Public Holidays",
+      zh: "🎏 法定节假日",
+      es: "🎏 Festivos",
+      fr: "🎏 Jours fériés",
+      ja: "🎏 祝日・連休",
+      ko: "🎏 공휴일·연휴",
+      ar: "🎏 العطلات الرسمية",
+      ru: "🎏 Праздники",
+      th: "🎏 วันหยุดจีน",
+    },
+    title:
+    {
+      en: "China Public Holidays 2026–2027: Golden Week Survival Guide",
+      zh: "2026–2027 中国法定节假日与黄金周避峰指南",
+      es: "Festivos en China 2026–2027: Guía para Sobrevivir a la Golden Week",
+      fr: "Jours Fériés en Chine 2026–2027 : Survivre à la Golden Week",
+      ja: "【2026–2027年最新】中国の祝日・春節・国慶節カレンダーと混雑回避ガイド",
+      ko: "【2026–2027】중국 공휴일·춘절·국경절 총정리｜성수기 혼잡 피하는 법",
+      ar: "العطلات الرسمية في الصين 2026–2027: دليل تجنّب الزحام والأسبوع الذهبي",
+      ru: "Праздники в Китае 2026–2027: как пережить Золотые недели",
+      th: "วันหยุดจีน 2026–2027: คู่มือเลี่ยงคนแน่นช่วงตรุษจีนและโกลเด้นวีค",
+    },
+    desc:
+    {
+      en: "2027 holiday dates (CNY Feb 6 & Oct 1–7), price surges, 12306 rail waitlists, and quieter cities.",
+      zh: "2027 年春节（2月6日）与国庆黄金周日期、机票涨价规律、12306 候补抢票与冷门避峰城市。",
+      es: "Fechas 2027 (Año Nuevo Chino 6 feb y 1–7 oct), subidas de precios, lista de espera 12306 y ciudades tranquilas.",
+      fr: "Dates 2027 (Nouvel An chinois 6 fév. et 1–7 oct.), hausse des prix, liste d'attente 12306 et villes calmes.",
+      ja: "2027年春節（2月6日）・国慶節の日程、航空券高騰の実態、12306キャンセル待ち活用法と穴場都市。",
+      ko: "2027년 춘절(2월 6일)·국경절 일정, 항공권 급등 현실, 12306 대기예약 팁과 한적한 도시 추천.",
+      ar: "تواريخ 2027 (رأس السنة الصينية 6 فبراير والأسبوع الذهبي 1–7 أكتوبر)، ارتفاع الأسعار، وحجز القطارات.",
+      ru: "Даты 2027 года (Китайский Новый год 6 фев и 1–7 окт), скачки цен, лист ожидания 12306 и спокойные города.",
+      th: "ปฏิทินวันหยุดปี 2027 (ตรุษจีน 6 ก.พ. และวันชาติ 1–7 ต.ค.) ราคาตั๋ว วิธีจองคิว 12306 และเมืองคนน้อย",
+    },
+  },
+  {
     slug: "beijing-guide",
     group: 1,
     tag:

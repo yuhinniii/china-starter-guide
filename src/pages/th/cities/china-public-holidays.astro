@@ -1,0 +1,271 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = "วันหยุดนักขัตฤกษ์จีน 2026–2027: คู่มือเอาตัวรอดช่วง Golden Week และตรุษจีน";
+const description = "เช็กปฏิทินวันหยุดจีน 2026–2027 (ตรุษจีน 6 ก.พ. 2027 และวันชาติจีน 1–7 ต.ค.) พร้อมความจริงเรื่องราคาตั๋วพุ่ง วิธีใช้ระบบจองตั๋วสำรอง 12306 และเมืองทางเลือกที่คนน้อยกว่า";
+
+const faqs = [
+  {
+    question: "วันหยุดนักขัตฤกษ์ของจีนตรงกับวันเดิมทุกปีไหม?",
+    answer: "ไม่ตรงครับ วันหยุดส่วนใหญ่ยึดตามปฏิทินจันทรคติ และคณะรัฐมนตรีจีนจะประกาศกำหนดการอย่างเป็นทางการใหม่ทุกปี แต่สองช่วงหลักที่ยังไงก็ต้องเช็กก่อนวางแผนทริปเสมอคือเทศกาลตรุษจีน และช่วง Golden Week วันชาติจีน (1–7 ตุลาคม)"
+  },
+  {
+    question: "มีวันหยุดจีนช่วงไหนที่ควรเลี่ยงถ้าไม่อยากเจอคนเยอะ?",
+    answer: "ตรุษจีนและ Golden Week วันชาติจีนคือสองช่วงพีคที่สุดของปี รองลงมาคือวันแรงงานช่วงต้นเดือนพฤษภาคม ช่วงเหล่านี้ค่าตั๋วเครื่องบินมักพุ่งขึ้น 2–3 เท่าจากราคาปกติ และสถานที่ท่องเที่ยวดัง ๆ จะแน่นขนัดมาก"
+  },
+  {
+    question: "ถ้าล็อกวันลาไว้ช่วง Golden Week ไปแล้ว ยังเที่ยวเมืองจีนได้ไหม?",
+    answer: "เที่ยวได้ครับ แค่ต้องวางแผนให้รัดกุมขึ้น รีบจองตั๋วเดินทางและโรงแรมก่อนเป็นอันดับแรก เลือกเดินทางข้ามเมืองในช่วงวันหัวท้ายก่อนหรือหลังวันหยุด และวางโปรแกรมเที่ยวแลนด์มาร์กดัง ๆ ไว้ช่วงต้นทริปหรือท้ายทริปแทนที่จะไปเบียดกันช่วงกลางวันหยุด"
+  },
+  {
+    question: "วันทำงานชดเชย (调休) ของจีนคืออะไร?",
+    answer: "เพื่อให้เชื่อมวันหยุดสุดสัปดาห์กลายเป็นวันหยุดยาว 5–8 วัน คณะรัฐมนตรีจีนจะกำหนดให้วันเสาร์หรือวันอาทิตย์บางวันก่อนหรือหลังวันหยุดกลายเป็นวันทำงานตามปกติ สำหรับนักท่องเที่ยวถือเป็นจังหวะที่ดีเพราะสถานที่ท่องเที่ยวดัง ๆ จะเงียบกว่าวันเสาร์-อาทิตย์ทั่วไป แต่อย่าลืมว่ารถไฟฟ้าในเมืองจะแน่นเหมือนชั่วโมงเร่งด่วนวันธรรมดาครับ"
+  },
+  {
+    question: "ช่วงตรุษจีน ร้านอาหาร ร้านค้า และสถานที่ท่องเที่ยวจะปิดหมดไหม?",
+    answer: "ไม่ปิดหมดครับ ห้างสรรพสินค้า ร้านอาหารเชน โรงแรม และสถานที่ท่องเที่ยวหลักในเมืองใหญ่ยังเปิดให้บริการตามปกติ แต่ร้านอาหารท้องถิ่นเล็ก ๆ แบบครอบครัวมักปิดในคืนวันไหว้และเช้าวันเที่ยว (วันแรกของตรุษจีน) รวมถึงพิพิธภัณฑ์ใหญ่บางแห่ง (อย่างพระราชวังต้องห้าม) ก็ปิดในวันไหว้เช่นกัน จึงควรเช็กเวลาเปิด-ปิดช่วงวันหยุดล่วงหน้าเสมอ"
+  }
+];
+---
+
+<Layout title={title} description={description} lang="th" type="Article">
+  <nav class="mb-8 not-prose">
+    <a href="/th/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group">
+      <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+      </svg>
+      กลับไปหน้าคู่มือเมืองท่องเที่ยว
+    </a>
+  </nav>
+
+  <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">🎏 วันหยุดนักขัตฤกษ์จีน</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">วันหยุดนักขัตฤกษ์จีนและ Golden Week: วันที่เปลี่ยนทุกปี แต่คนแน่นเหมือนเดิม</h1>
+      <p class="text-xl text-gray-600 mb-6">ปฏิทินวันหยุดจีน 2026–2027 (ตรุษจีน 6 ก.พ. 2027 และวันชาติจีน 1–7 ต.ค.) ความจริงเรื่องราคาตั๋วและที่พัก เคล็ดลับระบบจองสำรอง 12306 และเมืองทางเลือกที่เที่ยวได้สบายกว่า</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 อัปเดตล่าสุด: พฤศจิกายน 2026</span>
+        <span>⏱️ อ่านประมาณ 10 นาที</span>
+      </div>
+    </header>
+
+    <img
+      src="/images/china-public-holidays/spring-festival-fireworks.webp"
+      alt="เด็กชาวจีนสองคนสวมเสื้อกันหนาวยิ้มสดใสขณะถือไฟเย็นในตรอกบ้านลานจีนที่ประดับโคมแดงใต้แสงดอกไม้ไฟเทศกาลตรุษจีน"
+      width="1000"
+      height="750"
+      class="w-full rounded-2xl mb-10 not-prose"
+    />
+
+    <div class="bg-gradient-to-r from-red-50 to-orange-50 border-l-4 border-red-500 rounded-r-2xl p-8 mb-12 not-prose">
+      <h2 class="text-2xl font-bold text-red-900 mb-4">⚡ สรุปสั้น ๆ</h2>
+      <p class="text-lg leading-relaxed text-gray-700">จีนมีช่วงพีคการเดินทางขนาดยักษ์ปีละ 2 ครั้ง คือ <strong>เทศกาลตรุษจีน (6 ก.พ. 2027)</strong> และ <strong>Golden Week วันชาติจีน (1–7 ต.ค.)</strong> บวกกับระลอกรองช่วงวันแรงงานหยุดยาว 5 วัน แม้กำหนดวันหยุดจะขยับไปมาทุกปี แต่ผลกระทบไม่เคยเปลี่ยน: ค่าตั๋วเครื่องบินพุ่ง 2–3 เท่า ตั๋วรถไฟความเร็วสูงหมดเกลี้ยงภายในไม่กี่ชั่วโมง และสถานที่ท่องเที่ยวระดับไฮไลต์คนเต็มความจุ</p>
+    </div>
+
+    <div class="bg-yellow-50 border-l-4 border-yellow-400 rounded-r-2xl p-6 mb-12 not-prose">
+      <p class="text-lg leading-relaxed text-yellow-900"><strong>พูดกันตามตรง:</strong> คุณไม่มีทางหนีช่วงพีคได้แบบ 100% ทำได้แค่ขยับตัวให้สอดคล้องกับกระแสคนเท่านั้น วันหยุดจีนกำหนดโดยคณะรัฐมนตรีและเปลี่ยนไปในแต่ละปี ช่วงที่ "พอจะโล่ง" จริง ๆ จึงมีแค่วันก่อนคลื่นคนเริ่มออกเดินทางกับวันสุดท้ายที่วันหยุดจบลง ตั๋วเครื่องบินและโรงแรมในช่วง 48 ชั่วโมงแรกและ 48 ชั่วโมงสุดท้ายจะแพงที่สุดและเต็มเร็วที่สุด กลยุทธ์ที่สบายใจที่สุดคือไปถึงเมืองเป้าหมายให้เรียบร้อยก่อนวันหยุดเริ่ม แทนที่จะเดินทางสวนเข้าไปพร้อมคนทั้งประเทศ และอย่าลืมว่าแม้ตัวเมืองใหญ่จะเงียบลง แต่แลนด์มาร์กดัง ๆ ยังแน่นเหมือนเดิม เคล็ดลับคือใช้ประโยชน์จากความคล่องตัวในเมือง แต่ไม่ต้องหวังว่าจุดเช็กอินยอดฮิตจะเงียบตามไปด้วยครับ</p>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-8 mb-12 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 สารบัญในบทความนี้</h3>
+      <ul class="space-y-3">
+        <li><a href="#how-holidays-work" class="text-blue-600 hover:underline">🗓️ ระบบวันหยุดของจีนทำงานอย่างไร?</a></li>
+        <li><a href="#calendar" class="text-blue-600 hover:underline">📅 ปฏิทินวันหยุดนักขัตฤกษ์จีน 2027</a></li>
+        <li><a href="#why-crowds" class="text-blue-600 hover:underline">👥 ทำไมช่วงตรุษจีนคนถึงเยอะขนาดนี้?</a></li>
+        <li><a href="#prices" class="text-blue-600 hover:underline">💸 ช่วง Golden Week ราคาพุ่งแค่ไหน?</a></li>
+        <li><a href="#survive" class="text-blue-600 hover:underline">🛡️ 4 วิธีเอาตัวรอดเมื่อต้องเที่ยวจีนช่วงพีค</a></li>
+        <li><a href="#when-to-go" class="text-blue-600 hover:underline">🌤️ แล้วช่วงไหนน่าไปเที่ยวจีนที่สุด?</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ คำถามที่พบบ่อย (FAQ)</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="how-holidays-work" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🗓️ ระบบวันหยุดของจีนทำงานอย่างไร?</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">วันหยุดของจีนแบ่งออกเป็น 2 กลุ่มหลัก ซึ่งเข้าใจไว้แล้วจะวางแผนทริปได้แม่นขึ้นเยอะครับ:</p>
+    <ul class="space-y-4 text-gray-700 mb-10">
+      <li><strong>เทศกาลตรุษจีน (Spring Festival)</strong> — วันหยุดที่ใหญ่ที่สุดแห่งปีและวันที่ขยับไปมาทุกปี เพราะนับตามวันขึ้น 1 ค่ำเดือน 1 ของปฏิทินจันทรคติ จึงมักอยู่ระหว่าง <strong>ปลายเดือนมกราคมถึงปลายเดือนกุมภาพันธ์</strong> รัฐบาลจะเชื่อมกับวันหยุดสุดสัปดาห์ให้เป็นวันหยุดยาวทั่วประเทศราว 7–9 วัน นี่คือการอพยพเดินทางประจำปีของมนุษย์ที่ใหญ่ที่สุดในโลก: ตามสถิติทางการด้านคมนาคม ในช่วง 40 วันของการเดินทางกลับบ้าน ("ชุนยวิ่น" หรือ 春运) มีการเดินทางข้ามภูมิภาคภายในจีนสูงถึงราว <strong>9.5 พันล้านเที่ยวคน</strong> (รวมการเดินทางด้วยรถไฟ 540 ล้านเที่ยว และเครื่องบิน 95 ล้านเที่ยว)</li>
+      <li><strong>Golden Week วันชาติจีน (National Day)</strong> — ตรงกับวันที่ <strong>1–7 ตุลาคม</strong> เสมอ และบางปีที่ตรงกับเทศกาลไหว้พระจันทร์ก็จะถูกนำมาเชื่อมกันเป็นวันหยุดยาว 1–8 ตุลาคม</li>
+      <li><strong>วันแรงงาน (May Day)</strong> — วันที่ 1 พฤษภาคม ซึ่งช่วงหลายปีหลังมานี้มีการจัดหยุดยาว 5 วันควบเสาร์-อาทิตย์ เป็นระลอกท่องเที่ยวในประเทศขนาดรองลงมา</li>
+      <li><strong>เช็งเม้ง ไหว้บ๊ะจ่าง และไหว้พระจันทร์</strong> — วันหยุดยาว 3 วันที่อิงตามปฏิทินจันทรคติ มักเกิดคลื่นการเดินทางระยะสั้นภายในประเทศเป็นหลัก</li>
+    </ul>
+    <p class="text-gray-700 mb-12">ปฏิทินวันหยุดฉบับสมบูรณ์จะประกาศโดยคณะรัฐมนตรีจีนเป็นรายปี (มักออกประกาศราวเดือนธันวาคม) จึงควรเช็กวันหยุดอย่างเป็นทางการอีกครั้งก่อนกดจองตั๋วเครื่องบินครับ</p>
+
+    <h2 id="calendar" class="text-3xl font-bold text-gray-900 mb-6 mt-14">📅 ปฏิทินวันหยุดนักขัตฤกษ์จีน 2027 (วันสำคัญที่นักท่องเที่ยวต้องรู้)</h2>
+    <p class="text-gray-600 italic mb-6">กำหนดการวันหยุดคาดการณ์ปี 2027 และระดับความหนาแน่น (แนะนำให้ตรวจสอบวันทำงานชดเชยอีกครั้งเมื่อคณะรัฐมนตรีจีนออกประกาศทางการช่วงปลายปี 2026)</p>
+    <div class="overflow-x-auto mb-12 not-prose">
+      <table class="w-full text-left border-collapse bg-white rounded-xl overflow-hidden">
+        <caption class="text-sm text-gray-500 text-left mb-2">วันหยุดนักขัตฤกษ์จีนปี 2027 ระยะเวลาหยุดโดยประมาณ และผลกระทบต่อนักท่องเที่ยวต่างชาติ</caption>
+        <thead>
+          <tr class="bg-gray-50 text-gray-900">
+            <th class="p-3 border border-gray-200 text-sm font-bold">วันหยุด</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">วันหลักปี 2027</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">ช่วงหยุดโดยทั่วไป</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">ผลกระทบต่อนักท่องเที่ยวต่างชาติ</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 text-sm">
+          <tr><td class="p-3 border border-gray-200"><strong>วันขึ้นปีใหม่</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">1 ม.ค. 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">1–3 วัน</td><td class="p-3 border border-gray-200">น้อย–ปานกลาง — เมืองคึกคักแต่ยังจองรถไฟได้ไม่ยาก</td></tr>
+          <tr class="bg-red-50"><td class="p-3 border border-gray-200"><strong>เทศกาลตรุษจีน</strong></td><td class="p-3 border border-gray-200"><strong>6 ก.พ. 2027</strong> (ปีมะแม)</td><td class="p-3 border border-gray-200 whitespace-nowrap">~7–8 วัน (5–12 ก.พ.)</td><td class="p-3 border border-gray-200"><strong>พีคสุดขีด</strong> — ต้องรีบจองตั๋วเครื่องบิน/รถไฟล่วงหน้า หรือปักหลักเที่ยวในเมืองเดียว</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>เทศกาลเช็งเม้ง</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">5 เม.ย. 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">3 วัน</td><td class="p-3 border border-gray-200">ปานกลาง — สวนดอกไม้ฤดูใบไม้ผลิและรถไฟแถบเซี่ยงไฮ้-หางโจวคนเยอะ</td></tr>
+          <tr class="bg-orange-50"><td class="p-3 border border-gray-200"><strong>วันแรงงาน (May Day)</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap"><strong>1 พ.ค. 2027</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">5 วัน (1–5 พ.ค.)</td><td class="p-3 border border-gray-200"><strong>พีคสูง</strong> — นักท่องเที่ยวจีนแห่เที่ยวแลนด์มาร์กดังทั่วประเทศ</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>เทศกาลไหว้บ๊ะจ่าง</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">9 มิ.ย. 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">3 วัน</td><td class="p-3 border border-gray-200">ปานกลาง — คนแน่นตามเมืองท่องเที่ยวใกล้เคียงช่วงสุดสัปดาห์</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>เทศกาลไหว้พระจันทร์</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">15 ก.ย. 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">3 วัน</td><td class="p-3 border border-gray-200">ปานกลาง — จุดชมจันทร์และรถไฟสายหลักคึกคัก</td></tr>
+          <tr class="bg-red-50"><td class="p-3 border border-gray-200"><strong>Golden Week วันชาติจีน</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap"><strong>1–7 ต.ค. 2027</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">7 วัน</td><td class="p-3 border border-gray-200"><strong>พีคสุดขีด</strong> — สถานที่ท่องเที่ยวชื่อดังทั่วประเทศแน่นที่สุดในรอบปี</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="why-crowds" class="text-3xl font-bold text-gray-900 mb-6 mt-14">👥 ทำไมช่วงตรุษจีนคนถึงเยอะขนาดนี้?</h2>
+    <p class="text-gray-700 mb-4">ลองเปรียบเทียบให้เห็นภาพชัด ๆ ครับ ตรุษจีนสำหรับคนจีนก็เหมือนวันสงกรานต์บ้านเราหรือคริสต์มาสของชาวตะวันตก เป็นวันที่สำคัญที่สุดในรอบปีที่ทุกคนต้องกลับไปรวมตัวกับครอบครัว คนที่ย้ายไปทำงานไกลบ้านเป็นพันกิโลเมตรยอมใช้เวลาเดินทางทั้งวันเพื่อกลับไปกินข้าวเย็นมื้อสำคัญกับที่บ้าน แล้วก็เดินทางกลับ</p>
+    <p class="text-gray-700 mb-4">ทีนี้ลองคูณด้วยสเกลประชากรของจีนดูครับ มีคนจีนหลายร้อยล้านคนที่เข้ามาทำงานหรือเรียนหนังสือต่างถิ่น และทุกคนต่างพร้อมใจกันเดินทางกลับบ้านในช่วงวันหยุดเดียวกัน ลองจินตนาการว่าผู้ใหญ่ทุกคนที่อยู่ไกลบ้านต่างพร้อมใจกันจองตั๋วกลับบ้านภายในกรอบเวลา 3 วันเดียวกัน นั่นแหละครับคือภาพจริงของเทศกาลเดินทาง "ชุนยวิ่น"</p>
+    <p class="text-gray-700 mb-4">นอกจากกระแสกลับบ้านแล้ว ยังมีอีกสองปัจจัยที่มาซ้อนทับกัน:</p>
+    <ul class="space-y-3 text-gray-700 mb-6">
+      <li><strong>ทุกคนเดินทางพร้อมกันในวันเดียวกัน</strong> เพราะวันหยุดถูกกำหนดพร้อมกันทั้งประเทศ ไม่ได้ต่างคนต่างลา คลื่นการเดินทางจึงถูกบีบอัดลงมาอยู่ในช่วงขาไปราว 3 วัน และขากลับอีก 3 วัน</li>
+      <li><strong>คนที่อยู่บ้านอยู่แล้วก็ออกเที่ยวเหมือนกัน</strong> ครอบครัวที่ไม่ได้ต้องเดินทางกลับต่างจังหวัดก็ถือโอกาสวันหยุดยาวออกไปเที่ยวตามเมืองท่องเที่ยว ทำให้เมืองดัง ๆ ยังเต็มแน่นแม้คลื่นคนกลับบ้านจะผ่านไปแล้ว</li>
+    </ul>
+    <p class="text-gray-700 mb-4">นี่จึงเป็นเหตุผลว่าทำไมช่วงวันหยุดจีนถึงไม่เหมือนเทศกาลทั่วไป ไม่ใช่แค่สถานที่ท่องเที่ยวคึกคักขึ้นนิดหน่อย แต่ระบบขนส่งทั้งประเทศทำงานเต็มพิกัดตลอดสองสัปดาห์เต็ม</p>
+    <p class="text-gray-700 mb-12">อย่างไรก็ตาม ถ้าคุณตั้งใจมาช่วงนี้ก็มีข้อดีที่หาไม่ได้จากช่วงอื่นครับ ในช่วง 2–3 วันแรกของวันหยุด เมืองใหญ่อย่างปักกิ่งและเซี่ยงไฮ้จะเงียบสงบลงอย่างเห็นได้ชัด ร้านอาหารและร้านค้าเล็ก ๆ อาจปิดหลายแห่ง แต่จุดท่องเที่ยวหลายแห่งจะโล่งขึ้นชั่วคราว แถมแต่ละภูมิภาคยังมีประเพณีตรุษจีนเฉพาะถิ่นให้ดู เช่น ขบวนแห่เจ้าทางภาคใต้ หรือเทศกาลงานวัด (Miao Hui) ทางภาคเหนือ ซึ่งเป็นบรรยากาศรื่นเริงที่สัมผัสได้เฉพาะช่วงนี้เท่านั้น</p>
+
+    <h2 id="prices" class="text-3xl font-bold text-gray-900 mb-6 mt-14">💸 ช่วง Golden Week ราคาพุ่งแค่ไหน?</h2>
+    <p class="text-gray-700 mb-4">พูดสั้น ๆ คือตรุษจีนคือช่วงที่ดันเพดานราคาการเดินทางขึ้นสูงที่สุดของปี โดยในช่วงวันหยุดจริงคุณจะเจอกับสถานการณ์เหล่านี้:</p>
+    <ul class="space-y-3 text-gray-700 mb-6">
+      <li><strong>ตั๋วเครื่องบินในประเทศ</strong> มักพุ่งขึ้น 2–3 เท่าจากราคาช่วงปกติ</li>
+      <li><strong>ตั๋วรถไฟความเร็วสูง</strong> ขบวนที่ออกจากเมืองใหญ่แทบทุกขบวนจะหมดเกลี้ยงทันทีที่เปิดขาย</li>
+      <li><strong>โรงแรม</strong> ในเมืองใหญ่และเมืองท่องเที่ยวยอดฮิตมักเต็มหมดหรือปรับราคาขึ้นสูงมาก</li>
+      <li><strong>สถานที่ท่องเที่ยวระดับท็อป</strong> (พระราชวังต้องห้าม กำแพงเมืองจีน ทะเลสาบซีหู) รับคนเต็มความจุและต้องต่อคิวยาวเหยียด</li>
+    </ul>
+    <p class="text-gray-700 mb-12">ส่วน Golden Week วันชาติจีนก็เจอสถานการณ์เดียวกันในสเกลที่โฟกัสหนักกว่าเดิม เพราะนักท่องเที่ยวชาวจีนจะหลั่งไหลไปรวมตัวกันที่ 10–20 เมืองท่องเที่ยวยอดฮิต ทำให้ความหนาแน่นกระจุกตัวสูงมาก ส่วนวันแรงงานจะอยู่ระดับกึ่งกลางระหว่างช่วงปกติกับวันชาติครับ</p>
+
+    <h2 id="survive" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🛡️ 4 วิธีเอาตัวรอดเมื่อต้องเที่ยวจีนช่วงพีค</h2>
+    <p class="text-gray-700 mb-8">ถ้าวันลาของคุณตรงกับช่วงวันหยุดเหล่านี้พอดี ไม่ต้องตกใจครับ ยังเที่ยวให้สนุกได้ เพียงแค่ปรับแผนตาม 4 ข้อนี้อย่างจริงจัง</p>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">1. ล็อกตั๋วเดินทางให้เร็วที่สุด และเลือกเครื่องมือให้ถูกกับโจทย์</h3>
+    <p class="text-gray-700 mb-6">ในช่วงพีค ตั๋วเครื่องบินกับรถไฟความเร็วสูงมีธรรมชาติต่างกันคนละแบบ ถ้าเลือกผิดจังหวะจะเสียเงินเพิ่มโดยใช่เหตุครับ</p>
+    <div class="overflow-x-auto mb-6 not-prose">
+      <table class="w-full text-left border-collapse bg-white rounded-xl overflow-hidden">
+        <caption class="text-sm text-gray-500 text-left mb-2">เทียบรถไฟความเร็วสูง vs เครื่องบินในช่วงพีคของจีน: ราคา โอกาสได้ตั๋ว และวิธีรับมือ</caption>
+        <thead>
+          <tr class="bg-gray-50 text-gray-900">
+            <th class="p-3 border border-gray-200 text-sm font-bold">ปัจจัย</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">รถไฟความเร็วสูง</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">เครื่องบิน</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 text-sm">
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">ราคา</td>
+            <td class="p-3 border border-gray-200">ราคาคงที่ — ตั๋วชั้น 2 ปักกิ่ง–เซี่ยงไฮ้เดือนกุมภาพันธ์ราคาเท่ากับเดือนกรกฎาคม</td>
+            <td class="p-3 border border-gray-200">พุ่งขึ้น 2–3 เท่าในช่วง Golden Week</td>
+          </tr>
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">โอกาสได้ตั๋ว</td>
+            <td class="p-3 border border-gray-200">คอขวดตัวจริง เส้นทางยอดฮิตหมดเกลี้ยงภายในไม่กี่ชั่วโมงหลังเปิดขาย (ล่วงหน้า 15 วัน)</td>
+            <td class="p-3 border border-gray-200">มักยังมีที่นั่งเหลือ ถ้าคุณพร้อมจ่ายในราคาที่สูงขึ้น</td>
+          </tr>
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">วิธีที่ดีที่สุด</td>
+            <td class="p-3 border border-gray-200">ตั้งแจ้งเตือนปฏิทินตามเวลาเปิดขายตั๋วเป๊ะ ๆ แล้วกดเข้าคิว <strong>จองตั๋วสำรอง (候补)</strong> ทันทีหากตั๋วหมด เพราะระบบจะจัดสรรตั๋วที่คนอื่นยกเลิกให้คิวสำรองก่อนเปิดขายใหม่</td>
+            <td class="p-3 border border-gray-200">จองทันทีที่คอนเฟิร์มวันเดินทางได้ ถ้าราคาโหดเกินไป ลองเช็กสนามบินเมืองใกล้เคียง หรือแยกซื้อตั๋วขาไป-ขากลับคนละบุ๊กกิ้ง (บางทีช่วงพีคถูกกว่าซื้อไป-กลับ)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-gray-700 mb-4">ระบบจองตั๋วสำรอง (Waitlist หรือ 候补) คือฟีเจอร์ที่นักท่องเที่ยวต่างชาติมักมองข้ามมากที่สุด ทั้งที่มีอยู่ในแอปและเว็บไซต์ทางการของ 12306 และใช้ได้ผลจริงมากครับ เมื่อมีคนกดคืนตั๋ว ระบบจะดึงตั๋วมาให้คนที่ลงชื่อสำรองไว้ก่อนที่จะปล่อยกลับไปขายหน้าเว็บ แนะนำให้กดจองสำรองไว้ทุกขบวนที่คุณพอจะเดินทางได้ อย่ารอแค่รอบเวลาเดียวครับ</p>
+    <p class="text-gray-700 mb-4">แต่ถ้าไม่อยากยุ่งยากกับการยืนยันพาสปอร์ตใน 12306 หรืออยากกดจองล่วงหน้าก่อนถึงกำหนดเปิดขาย 15 วัน สามารถใช้บริการ <a href="https://www.trip.com/trains/china/?locale=en-XX&curr=USD&Allianceid=9227653&SID=323956697&trip_sub1=china-public-holidays" rel="nofollow sponsored noopener" target="_blank" class="text-blue-600 hover:underline font-medium">จองตั๋วรถไฟจีนผ่าน Trip.com</a> ที่รับบัตรเครดิต/เดบิตต่างประเทศและช่วยต่อคิวจองตั๋วให้โดยอัตโนมัติทันทีที่ระบบเปิดขายครับ</p>
+    <p class="text-gray-700 mb-4">ดูขั้นตอนการจองและวิธีขึ้นรถไฟแบบละเอียดได้ที่ <a href="/th/transport/high-speed-rail/" class="text-blue-600 hover:underline">คู่มือจองและนั่งรถไฟความเร็วสูงจีนทีละขั้นตอน</a></p>
+    <div class="bg-blue-50 border-l-4 border-blue-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-gray-800"><strong>อยากให้ช่วยดูเรื่องจองตั๋วไหม?</strong> ส่งเส้นทางและวันเดินทางมาที่ <a href="mailto:hello@chinastarterhub.com?subject=12306%20booking%20help" class="text-blue-700 underline">hello@chinastarterhub.com</a> เรายินดีแนะนำขั้นตอนการจองผ่าน 12306 ให้ครับ</p>
+    </div>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">2. เลือกประเภทของเมืองให้เหมาะกับช่วงเวลา</h3>
+    <ul class="space-y-4 text-gray-700 mb-10">
+      <li><strong>เมืองใหญ่ที่คนทำงานเดินทางกลับบ้าน:</strong> ปักกิ่ง เซี่ยงไฮ้ กว่างโจว และเซินเจิ้น จะเงียบลงอย่างชัดเจนในช่วง 2–3 วันแรกของวันหยุด เพราะคนทำงานหลายล้านคนเดินทางกลับบ้านเกิด ถนนหนทางเดินสบายขึ้น ร้านอาหารที่ปกติต้องจองคิวยาวสามารถเดินเข้าไปนั่งได้ง่ายขึ้น ส่วนการใช้งาน <a href="/th/payment/payment-guide/" class="text-blue-600 hover:underline">แอปชำระเงิน (Alipay และ WeChat Pay)</a> กับ <a href="/th/transport/transport-guide/" class="text-blue-600 hover:underline">ระบบขนส่งสาธารณะ</a> ก็ลื่นไหลขึ้นมาก ข้อควรระวังอย่างเดียวคือแลนด์มาร์กดังในเมือง (เช่น กำแพงเมืองจีน เดอะบันด์ หรือแคนตันทาวเวอร์) ยังคงแน่นเพราะนักท่องเที่ยวจากต่างเมืองเข้ามาแทนที่ ดังนั้นให้ใช้ความสบายของตัวเมืองให้คุ้ม แต่เวลาไปจุดท่องเที่ยวหลักยังต้องไปตั้งแต่เวลาเปิดเหมือนเดิมครับ</li>
+      <li><strong>เมืองที่ช่วงนั้นไม่ใช่หน้าไฮซีซันของตัวเอง:</strong> นี่คือตัวกรองที่ได้ผลแน่นอนที่สุด เช่น เมืองชายทะเลอย่างชิงเต่าหรือต้าเหลียนจะเงียบสงบในฤดูหนาว แม้จะลงเล่นน้ำทะเลไม่ได้ แต่ทางเดินริมทะเล อาหารทะเลสด ๆ และสถาปัตยกรรมยุโรปเก่าแก่ก็ยังรอให้เดินชมได้แบบไม่ต้องเบียดใคร</li>
+      <li><strong>เมืองเอกระดับภูมิภาคที่มีของดีแต่ไม่ได้ฮิตในหมู่ทัวร์:</strong> เช่น ไท่หยวน (วัดจิ้นฉือ), จี่หนาน (น้ำพุเป่าทู — น้ำพุธรรมชาติที่รักษาอุณหภูมิคงที่ 18°C ตลอดปี จึงไม่เคยกลายเป็นน้ำแข็งและมีไอน้ำลอยขึ้นมาให้เห็นชัดเจนในวันอากาศหนาว ถือเป็นไฮไลต์ฤดูหนาวของเมือง) และกุ้ยหยาง (ประตูสู่น้ำตกหวงกั่วซู่) เมืองเหล่านี้มีคนเดินทางในระดับพอดี ๆ ไม่แน่นจนอึดอัด</li>
+      <li><strong>แผนสวนกระแส: ปักหลักอยู่ในเมืองใหญ่ช่วงคลื่นคนกลับบ้าน:</strong> ถ้าทริปของคุณคาบเกี่ยวช่วง 3 วันก่อนตรุษจีน หรือ 2 วันแรกของวันชาติจีน การอยู่ในปักกิ่งหรือเซี่ยงไฮ้จะทำให้ได้สัมผัสบรรยากาศถนนโล่งผิดปกติ พร้อมร้านอาหารและโรงแรมที่หาได้ไม่ยาก แล้วค่อยวางแผนเก็บแลนด์มาร์กใหญ่ ๆ ในช่วงท้ายวันหยุดก่อนที่คลื่นคนเดินทางกลับเข้าเมืองจะมาถึง</li>
+    </ul>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">3. จัดเวลาเที่ยวตามจังหวะคลื่นคน ไม่ใช่แค่ไปเช้าอย่างเดียว</h3>
+    <p class="text-gray-700 mb-4">คำแนะนำว่า "ไปให้เช้าที่สุด" ถูกต้องแต่ยังไม่ครบทั้งหมดครับ จังหวะความหนาแน่นภายในหนึ่งวันของแหล่งท่องเที่ยวมักเป็นแบบนี้:</p>
+    <ul class="space-y-3 text-gray-700 mb-10">
+      <li><strong>60–90 นาทีแรกหลังประตูเปิด:</strong> คนประมาณ 30–40% ของช่วงพีค นี่คือนาทีทองสำหรับเก็บแลนด์มาร์กสำคัญ 1–2 แห่งที่คุณตั้งใจมาดูจริง ๆ</li>
+      <li><strong>สาย ๆ ไปจนถึงบ่ายแก่ ๆ:</strong> แน่นเต็มความจุ คิวตรวจตั๋ว สแกนกระเป๋า และจุดถ่ายรูปยอดนิยมอาจต้องรอ 45–90 นาที</li>
+      <li><strong>2 ชั่วโมงสุดท้ายก่อนปิด:</strong> ช่วงโล่งรอบที่สอง กรุ๊ปทัวร์จะเริ่มทยอยออกราว 15:00–16:00 น. เพื่อไปกินข้าวเย็นหรือขึ้นรถไฟ ถ้ายังมีแรงเดินต่อช่วงบ่ายคล้อย คุณจะเจอคนน้อยกว่าตอนกลางวันอย่างเห็นได้ชัด</li>
+    </ul>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">4. จองที่พักแบบที่ยกเลิกฟรีได้เสมอ</h3>
+    <p class="text-gray-700 mb-4">ราคาโรงแรมในเมืองท่องเที่ยวช่วง Golden Week อาจพุ่งขึ้น 2–3 เท่า และห้องราคาประหยัดจะหมดก่อนใคร แนะนำให้รีบจองทันทีที่กำหนดวันได้ แต่เลือกที่พักที่มีนโยบายยกเลิกฟรีล่วงหน้า 24–48 ชั่วโมงก่อนเช็กอิน คุณสามารถกรองหาที่พักแบบยกเลิกฟรีและรองรับนักท่องเที่ยวต่างชาติได้โดยตรงที่ <a href="https://www.trip.com/hotels/?locale=en-XX&curr=USD&Allianceid=9227653&SID=323956697&trip_sub1=china-public-holidays" rel="nofollow sponsored noopener" target="_blank" class="text-blue-600 hover:underline font-medium">Trip.com Hotels</a> เหตุผลมีสองข้อครับ: บางครั้งราคาห้องพักอาจขยับลงเล็กน้อยในช่วง 48 ชั่วโมงสุดท้ายเมื่อโรงแรมอยากปล่อยห้องที่ยังว่าง และแผนรถไฟหรือเที่ยวบินของคุณอาจต้องขยับหากคิวสำรองตั๋วรถไฟหลุดมาในเวลาที่ไม่คาดคิด</p>
+    <p class="text-gray-700 mb-12">การคุมงบรวมทั้งทริปให้ลงตัวสำคัญกว่าการประหยัดแค่รายการเดียว ลองดูรายละเอียดค่าใช้จ่ายจริงช่วงพีคได้ที่ <a href="/th/payment/china-travel-budget/" class="text-blue-600 hover:underline">สรุปงบประมาณเที่ยวจีนแบบละเอียด</a></p>
+
+    <h2 id="when-to-go" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🌤️ แล้วช่วงไหนน่าไปเที่ยวจีนที่สุด?</h2>
+    <p class="text-gray-700 mb-4">ช่วงเวลาทองที่ทั้งอากาศดีและคนไม่แน่นสำหรับนักท่องเที่ยวต่างชาติ ได้แก่:</p>
+    <ul class="space-y-3 text-gray-700 mb-12">
+      <li><strong>ปลายมีนาคมถึงต้นเมษายน</strong> (ก่อนเช็งเม้ง): อากาศใบไม้ผลิกำลังสบาย ดอกท้อบาน คนไม่เยอะเกินไป</li>
+      <li><strong>ปลายเมษายน</strong> (ช่วงคั่นกลางระหว่างเช็งเม้งกับวันแรงงาน): สงบและเที่ยวสบายก่อนคลื่นวันหยุดใหญ่</li>
+      <li><strong>ปลายพฤษภาคมถึงกลางมิถุนายน</strong>: อากาศดี คนท่องเที่ยวไม่หนาแน่น</li>
+      <li><strong>กันยายน</strong> (หลังไหว้พระจันทร์ ก่อน Golden Week): เดือนที่ดีที่สุดสำหรับการเที่ยวแทบทุกภูมิภาคของจีน</li>
+      <li><strong>พฤศจิกายน</strong>: ใบไม้เปลี่ยนสี ค่าตั๋วเครื่องบินถูกลง สถานที่ท่องเที่ยวเงียบสงบ</li>
+    </ul>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-14">❓ คำถามที่พบบ่อย (FAQ)</h2>
+    <div class="space-y-6 mb-12">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">วันหยุดนักขัตฤกษ์ของจีนตรงกับวันเดิมทุกปีไหม?</h3>
+        <p class="text-gray-700">ไม่ตรงครับ วันหยุดส่วนใหญ่ยึดตามปฏิทินจันทรคติ และคณะรัฐมนตรีจีนจะประกาศกำหนดการอย่างเป็นทางการใหม่ทุกปี แต่สองช่วงหลักที่ยังไงก็ต้องเช็กก่อนวางแผนทริปเสมอคือเทศกาลตรุษจีน และช่วง Golden Week วันชาติจีน (1–7 ตุลาคม)</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">มีวันหยุดจีนช่วงไหนที่ควรเลี่ยงถ้าไม่อยากเจอคนเยอะ?</h3>
+        <p class="text-gray-700">ตรุษจีนและ Golden Week วันชาติจีนคือสองช่วงพีคที่สุดของปี รองลงมาคือวันแรงงานช่วงต้นเดือนพฤษภาคม ช่วงเหล่านี้ค่าตั๋วเครื่องบินมักพุ่งขึ้น 2–3 เท่าจากราคาปกติ และสถานที่ท่องเที่ยวดัง ๆ จะแน่นขนัดมาก</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">ถ้าล็อกวันลาไว้ช่วง Golden Week ไปแล้ว ยังเที่ยวเมืองจีนได้ไหม?</h3>
+        <p class="text-gray-700">เที่ยวได้ครับ แค่ต้องวางแผนให้รัดกุมขึ้น รีบจองตั๋วเดินทางและโรงแรมก่อนเป็นอันดับแรก เลือกเดินทางข้ามเมืองในช่วงวันหัวท้ายก่อนหรือหลังวันหยุด และวางโปรแกรมเที่ยวแลนด์มาร์กดัง ๆ ไว้ช่วงต้นทริปหรือท้ายทริปแทนที่จะไปเบียดกันช่วงกลางวันหยุด</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">วันทำงานชดเชย (调休) ของจีนคืออะไร?</h3>
+        <p class="text-gray-700">เพื่อให้เชื่อมวันหยุดสุดสัปดาห์กลายเป็นวันหยุดยาว 5–8 วัน คณะรัฐมนตรีจีนจะกำหนดให้วันเสาร์หรือวันอาทิตย์บางวันก่อนหรือหลังวันหยุดกลายเป็นวันทำงานตามปกติ สำหรับนักท่องเที่ยวถือเป็นข้อมูลที่มีประโยชน์มาก เพราะสถานที่ท่องเที่ยวดัง ๆ ในวันเหล่านี้จะเงียบกว่าวันเสาร์-อาทิตย์ทั่วไป แต่อย่าลืมว่ารถไฟฟ้าในเมืองจะแน่นเหมือนชั่วโมงเร่งด่วนวันธรรมดาครับ</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">ช่วงตรุษจีน ร้านอาหาร ร้านค้า และสถานที่ท่องเที่ยวจะปิดหมดไหม?</h3>
+        <p class="text-gray-700">ไม่ปิดหมดครับ ห้างสรรพสินค้า ร้านอาหารเชน โรงแรม และสถานที่ท่องเที่ยวหลักในเมืองใหญ่ยังเปิดให้บริการตามปกติ แต่ร้านอาหารท้องถิ่นเล็ก ๆ แบบครอบครัวมักปิดในคืนวันไหว้และเช้าวันเที่ยว (วันแรกของตรุษจีน) รวมถึงพิพิธภัณฑ์ใหญ่บางแห่ง (เช่น <a href="/th/cities/forbidden-city/" class="text-blue-600 hover:underline">พระราชวังต้องห้าม</a>) ก็ปิดในวันไหว้เช่นกัน จึงควรเช็กเวลาเปิด-ปิดช่วงวันหยุดล่วงหน้าเสมอ</p>
+      </div>
+    </div>
+
+    <ConsultingCTA lang="th" />
+
+    <div class="border-t border-gray-100 pt-8 mt-8 not-prose">
+      <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5">
+        <div class="flex items-center justify-between gap-4 flex-wrap">
+          <h3 class="text-sm font-bold text-gray-900">📚 บทความน่าอ่านต่อ</h3>
+          <div class="flex flex-wrap gap-2">
+            <a href="/th/transport/high-speed-rail/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              🚄 วิธีจองรถไฟความเร็วสูงจีน
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+            <a href="/th/payment/china-travel-budget/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              💰 ค่าใช้จ่ายเที่ยวจีน — สรุปงบแบบละเอียด
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+            <a href="/th/visa/visa-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              🛂 คู่มือวีซ่าและการเข้าประเทศจีน
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-10 pt-6 border-t border-gray-100">
+      <h3 class="text-sm font-bold text-gray-500 uppercase tracking-wide mb-2">แหล่งข้อมูลอ้างอิง</h3>
+      <ul class="text-sm text-gray-600 space-y-1">
+        <li>คณะรัฐมนตรีจีน (gov.cn) — การแถลงข่าวเทศกาลเดินทางชุนยวิ่น 2026: <a href="https://www.gov.cn/zhengce/202601/content_7056557.htm" class="text-blue-600 hover:underline" target="_blank" rel="noopener">gov.cn</a></li>
+        <li>การรถไฟจีน 12306 — คำถามที่พบบ่อยเกี่ยวกับระบบจองตั๋วสำรอง (候补购票): <a href="https://kyfw.12306.cn/otn/gonggao/alternate.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">12306.cn</a></li>
+        <li>CCTV News — การแถลงข่าวกระทรวงคมนาคมเรื่องชุนยวิ่น 2026: <a href="https://news.cctv.com/2026/01/31/ARTIBXHeCcjtaCQpElRO11nU260131.shtml" class="text-blue-600 hover:underline" target="_blank" rel="noopener">news.cctv.com</a></li>
+        <li>Guangming Daily — "ออกเดินทาง! นับพันลี้กลับบ้านเพื่อวันรวมญาติ" (5 ก.พ. 2026): <a href="https://news.gmw.cn/2026-02/05/content_38578952.htm" class="text-blue-600 hover:underline" target="_blank" rel="noopener">news.gmw.cn</a></li>
+      </ul>
+    </section>
+  </article>
+
+  <FAQPage items={faqs} />
+</Layout>

@@ -1,0 +1,271 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = "العطلات الرسمية في الصين 2026–2027: دليل التعامل مع الأسبوع الذهبي";
+const description = "مواعيد العطلات الرسمية في الصين لعامي 2026–2027 (رأس السنة الصينية 6 فبراير 2027 والأسبوع الذهبي 1–7 أكتوبر)، واقع ارتفاع الأسعار، حيل قائمة الانتظار في 12306 والمدن الأهدأ.";
+
+const faqs = [
+  {
+    question: "هل تأتي العطلات الرسمية في الصين في التواريخ نفسها كل عام؟",
+    answer: "لا. تتبع معظم العطلات التقويم القمري، ويعلن مجلس الدولة الصيني الجدول الرسمي سنوياً. يظل عيد الربيع والأسبوع الذهبي للعيد الوطني (1–7 أكتوبر) هما المحطتان الأبرز اللتان تحكمان أي تخطيط للسفر."
+  },
+  {
+    question: "ما العطلات التي يُفضل تجنّب السفر إلى الصين خلالها؟",
+    answer: "عيد الربيع والأسبوع الذهبي للعيد الوطني هما أكبر ذروتين للسفر في العام، تليهما موجة أصغر حول عيد العمال في مايو. خلال هذه الأسابيع ترتفع أسعار تذاكر الطيران إلى ضعفين أو ثلاثة أضعاف المعتاد، وتصل المعالم الشهيرة إلى ذروة ازدحامها."
+  },
+  {
+    question: "هل يمكنني السفر داخل الصين خلال الأسبوع الذهبي؟",
+    answer: "نعم، إذا كانت مواعيد إجازتك ثابتة لا تقبل التغيير. احجز المواصلات والفنادق أولاً، واجعل تنقلاتك في الأيام الطرفية قبل العطلة مباشرة أو في نهايتها، وضع المعالم الكبرى في بداية الرحلة أو آخرها بدلاً من منتصف الإجازة."
+  },
+  {
+    question: "ما هي «أيام العمل التعويضية» (调休) في الصين؟",
+    answer: "لدمج عطلات نهاية الأسبوع المعتادة في إجازات وطنية تمتد من 5 إلى 8 أيام، يحدد مجلس الدولة أيام سبت أو أحد معينة قبل العطلة أو بعدها كأيام عمل رسمية («أيام تعويض»). بالنسبة للمسافر، هذه المعلومة مفيدة جداً: تكون المعالم السياحية الكبرى أهدأ في تلك الأيام مقارنة بنهايات الأسبوع العادية، بينما يشهد مترو المدن ازدحام ساعات الذروة المعتاد لأيام الدوام."
+  },
+  {
+    question: "هل تُغلق المطاعم والمتاجر والمعالم السياحية خلال رأس السنة الصينية؟",
+    answer: "لا — تبقى المولات وسلاسل المطاعم والفنادق ومعظم المعالم الكبرى في المدن الرئيسية مفتوحة. غالباً ما تغلق المطاعم العائلية الصغيرة ليلة رأس السنة القمرية وصباح اليوم الأول، كما تغلق بعض المتاحف الكبرى (مثل المدينة المحرمة) في ليلة رأس السنة، لذا احرص دائماً على التحقق من ساعات العمل الرسمية مسبقاً."
+  }
+];
+---
+
+<Layout title={title} description={description} lang="ar" type="Article">
+  <nav class="mb-8 not-prose">
+    <a href="/ar/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group">
+      <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+      </svg>
+      العودة إلى أدلة المدن
+    </a>
+  </nav>
+
+  <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">🎏 العطلات الرسمية</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">العطلات الرسمية والأسابيع الذهبية في الصين: التواريخ تتغير والزحام ثابت</h1>
+      <p class="text-xl text-gray-600 mb-6">مواعيد العطلات الرسمية في الصين لعامي 2026–2027 (رأس السنة الصينية 6 فبراير 2027 والأسبوع الذهبي 1–7 أكتوبر)، واقع ارتفاع الأسعار، حيل قائمة الانتظار في 12306 والمدن الأهدأ.</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 آخر تحديث: نوفمبر 2026</span>
+        <span>⏱️ 10 دقائق للقراءة</span>
+      </div>
+    </header>
+
+    <img
+      src="/images/china-public-holidays/spring-festival-fireworks.webp"
+      alt="طفلان صينيان يرتديان معطفين شتويين ويبتسمان وهما يحملان ألعاباً نارية متوهجة في زقاق تقليدي مضاء بالفوانيس تحت ألعاب نارية لاحتفالات رأس السنة الصينية"
+      width="1000"
+      height="750"
+      class="w-full rounded-2xl mb-10 not-prose"
+    />
+
+    <div class="bg-gradient-to-r from-red-50 to-orange-50 border-r-4 border-red-500 rounded-l-2xl p-8 mb-12 not-prose">
+      <h2 class="text-2xl font-bold text-red-900 mb-4">⚡ الخلاصة السريعة</h2>
+      <p class="text-lg leading-relaxed text-gray-700">تشهد الصين ذروتين ضخمتين للسفر كل عام — عيد الربيع (رأس السنة الصينية، 6 فبراير 2027) والأسبوع الذهبي للعيد الوطني (1–7 أكتوبر) — إلى جانب موجة أصغر لخمسة أيام حول عيد العمال. تتبدل التواريخ الدقيقة سنوياً، لكن الأثر ثابت: أسعار الطيران تتضاعف مرتين إلى ثلاث مرات، وتذاكر القطارات تنفد خلال ساعات، والمعالم الشهيرة تعمل بأقصى طاقتها الاستيعابية.</p>
+    </div>
+
+    <div class="bg-yellow-50 border-r-4 border-yellow-400 rounded-l-2xl p-6 mb-12 not-prose">
+      <p class="text-lg leading-relaxed text-yellow-900"><strong>بصراحة تامة:</strong> لا يمكنك الهروب من الذروة بالكامل، بل يمكنك فقط التحرك بذكاء مع إيقاعها. يحدد مجلس الدولة الصيني مواعيد العطلات وتتغير من سنة لأخرى، لذا فإن النافذة «الهادئة» الحقيقية هي اليوم الذي يسبق الزحام واليوم الذي ينتهي فيه. رحلات الطيران والفنادق في أول وآخر 48 ساعة هي الأغلى والأسرع نفاداً؛ أهدأ استراتيجية هي أن تكون موجوداً بالفعل في وجهتك قبل بدء العطلة، لا أن تسافر إليها مع بدء الموجة. وتذكّر أن المدن الكبرى تفرغ من سكانها بينما تبقى المعالم الشهيرة مكتظة — استثمر هدوء البنية التحتية في المدينة دون أن تتوقع هدوءاً مماثلاً داخل المعالم.</p>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-8 mb-12 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 محتويات هذا الدليل</h3>
+      <ul class="space-y-3">
+        <li><a href="#how-holidays-work" class="text-blue-600 hover:underline">🗓️ كيف يعمل نظام العطلات في الصين فعلياً؟</a></li>
+        <li><a href="#calendar" class="text-blue-600 hover:underline">📅 تقويم العطلات الرسمية في الصين 2027</a></li>
+        <li><a href="#why-crowds" class="text-blue-600 hover:underline">👥 لماذا يصل زحام عيد الربيع إلى هذا الحد؟</a></li>
+        <li><a href="#prices" class="text-blue-600 hover:underline">💸 ماذا يفعل الأسبوعان الذهبيان بالأسعار؟</a></li>
+        <li><a href="#survive" class="text-blue-600 hover:underline">🛡️ كيف تتعامل مع موسم الذروة في الصين؟</a></li>
+        <li><a href="#when-to-go" class="text-blue-600 hover:underline">🌤️ ما أفضل وقت فعلي للزيارة؟</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ الأسئلة الشائعة</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="how-holidays-work" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🗓️ كيف يعمل نظام العطلات في الصين فعلياً؟</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">تنقسم العطلات الرسمية في الصين إلى نوعين، والفرق بينهما مهم جداً عند التخطيط:</p>
+    <ul class="space-y-4 text-gray-700 mb-10">
+      <li><strong>رأس السنة الصينية (عيد الربيع)</strong> — أكبر عطلة في العام وهي التي تتحرك مواعيدها. تقع في اليوم الأول من السنة القمرية الجديدة، فينتقل تاريخها بين <strong>أواخر يناير وأواخر فبراير</strong>، وتصادف يوماً مختلفاً من الأسبوع كل سنة. وعادةً ما تدمج الحكومة عطلات نهاية الأسبوع معها لتكوين إجازة وطنية تمتد من 7 إلى 9 أيام. هذا هو أكبر موسم هجرة بشرية سنوي في العالم: تُسجّل نحو <strong>9.5 مليار رحلة بين المناطق</strong> داخل الصين (بما فيها 540 مليون رحلة بالقطار و95 مليون رحلة جوية) خلال موسم السفر الممتد 40 يوماً المعروف باسم «تشونيون» (Chunyun)، وفق إحصاءات النقل الرسمية.</li>
+      <li><strong>الأسبوع الذهبي للعيد الوطني</strong> — دائماً من <strong>1 إلى 7 أكتوبر</strong>، وقد يُدمج أحياناً مع مهرجان منتصف الخريف لتصبح الإجازة من 1 إلى 8 أكتوبر.</li>
+      <li><strong>عيد العمال</strong> — الأول من مايو، وقد جرى توسيعه في السنوات الأخيرة إلى إجازة من 5 أيام مع عطلات نهاية الأسبوع المجاورة. وهو موجة سفر أصغر تتركز غالباً على السياحة الداخلية.</li>
+      <li><strong>عيد تشينغمينغ (الصفاء والنقاء)، ومهرجان قوارب التنين، ومهرجان منتصف الخريف</strong> — عطلات نهاية أسبوع طويلة من 3 أيام مرتبطة بالتقويم القمري؛ تسبب ذروات قصيرة ومحدودة غالباً داخل الصين.</li>
+    </ul>
+    <p class="text-gray-700 mb-12">يُعلن مجلس الدولة الصيني التقويم الدقيق سنوياً (عادةً في ديسمبر)، لذا تأكد دائماً من التواريخ النهائية قبل حجز تذاكر الطيران.</p>
+
+    <h2 id="calendar" class="text-3xl font-bold text-gray-900 mb-6 mt-14">📅 تقويم العطلات الرسمية في الصين 2027 (أهم التواريخ للمسافرين)</h2>
+    <p class="text-gray-600 italic mb-6">العطلات الرسمية المتوقعة لعام 2027 ومستوى الازدحام (تأكد من أيام العمل التعويضية النهائية فور نشر إعلان مجلس الدولة أواخر 2026)</p>
+    <div class="overflow-x-auto mb-12 not-prose">
+      <table class="w-full text-right border-collapse bg-white rounded-xl overflow-hidden">
+        <caption class="text-sm text-gray-500 text-right mb-2">التواريخ الأساسية للعطلات الرسمية الصينية في 2027، والمدة المعتادة للإجازة، وتأثيرها على المسافرين الأجانب</caption>
+        <thead>
+          <tr class="bg-gray-50 text-gray-900">
+            <th class="p-3 border border-gray-200 text-sm font-bold">العطلة</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">التاريخ الأساسي في 2027</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">مدة الإجازة المعتادة</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">الأثر على السفر للأجانب</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 text-sm">
+          <tr><td class="p-3 border border-gray-200"><strong>رأس السنة الميلادية</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">1 يناير 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">1–3 أيام</td><td class="p-3 border border-gray-200">منخفض إلى متوسط — مدن حيوية والقطارات ميسّرة</td></tr>
+          <tr class="bg-red-50"><td class="p-3 border border-gray-200"><strong>عيد الربيع (رأس السنة الصينية)</strong></td><td class="p-3 border border-gray-200"><strong>6 فبراير 2027</strong> (عام الماعز)</td><td class="p-3 border border-gray-200 whitespace-nowrap">~7–8 أيام (5–12 فبراير)</td><td class="p-3 border border-gray-200"><strong>ذروة قصوى</strong> — احجز الطيران والقطار مبكراً جداً أو ابقَ في مدينة واحدة</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>عيد تشينغمينغ</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">5 أبريل 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">3 أيام</td><td class="p-3 border border-gray-200">متوسط — ازدحام في حدائق الربيع وقطارات دلتا اليانغتسي</td></tr>
+          <tr class="bg-orange-50"><td class="p-3 border border-gray-200"><strong>عيد العمال</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap"><strong>1 مايو 2027</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">5 أيام (1–5 مايو)</td><td class="p-3 border border-gray-200"><strong>ذروة مرتفعة</strong> — تدفق قوي للسياح المحليين نحو المعالم الكبرى</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>مهرجان قوارب التنين</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">9 يونيو 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">3 أيام</td><td class="p-3 border border-gray-200">متوسط — ازدحام إقليمي قصير لعطلة نهاية الأسبوع</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>مهرجان منتصف الخريف</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">15 سبتمبر 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">3 أيام</td><td class="p-3 border border-gray-200">متوسط — ازدحام في مواقع تأمل القمر والقطارات</td></tr>
+          <tr class="bg-red-50"><td class="p-3 border border-gray-200"><strong>الأسبوع الذهبي للعيد الوطني</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap"><strong>1–7 أكتوبر 2027</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">7 أيام</td><td class="p-3 border border-gray-200"><strong>ذروة قصوى</strong> — أشد ازدحام في المعالم الشهيرة على مستوى البلاد</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="why-crowds" class="text-3xl font-bold text-gray-900 mb-6 mt-14">👥 لماذا يصل زحام عيد الربيع إلى هذا الحد؟</h2>
+    <p class="text-gray-700 mb-4">إليك التشبيه الذي يقرّب هذه الأرقام إلى الذهن. عيد الربيع في الصين يشبه العيدين الكبيرين في العالم العربي أو عيد الميلاد في أوروبا وأمريكا الشمالية: أهم مناسبة في السنة للمّ شمل العائلة. الموظف الذي انتقل للعمل على بُعد ألف كيلومتر من مدينته يقضي يوماً كاملاً في الطريق ليحضر عشاءً عائلياً واحداً، ثم يعود أدراجه.</p>
+    <p class="text-gray-700 mb-4">أضف الآن عنصر الحجم. مئات الملايين في الصين غادروا مدنهم الأصلية للعمل أو الدراسة، وجميعهم يندفعون للعودة في الوقت ذاته. تخيّل أن كل شخص مغترب داخل بلده يحاول السفر للعودة إلى أهله خلال الأيام الثلاثة نفسها — هذه صورة قريبة جداً لما يحدث في موسم سفر عيد الربيع.</p>
+    <p class="text-gray-700 mb-4">ويتراكب فوق لمّ الشمل العائلي عاملان إضافيان:</p>
+    <ul class="space-y-3 text-gray-700 mb-6">
+      <li><strong>الجميع يسافر في الأيام نفسها.</strong> الإجازة موحّدة على مستوى الدولة وليست باختيار فردي، لذا ينضغط السفر في نحو ثلاثة أيام للذهاب وثلاثة أيام للعودة.</li>
+      <li><strong>إنها عطلة أيضاً لمن لم يغادروا مدنهم.</strong> العائلات المقيمة بالفعل في مدنها تستغل الإجازة للسفر السياحي، فتبقى المدن السياحية ممتلئة حتى بعد انحسار موجة العودة إلى الأهل.</li>
+    </ul>
+    <p class="text-gray-700 mb-4">لهذا السبب لا يشبه هذا النمط مواسم الإجازات في الغرب. المسألة ليست أن المعالم السياحية أكثر ازدحاماً بقليل، بل إن شبكة النقل الوطنية بأكملها تعمل بكامل طاقتها لأسبوعين متواصلين.</p>
+    <p class="text-gray-700 mb-12">ومع ذلك هناك جانب إيجابي حقيقي إذا زرت الصين في هذه الفترة. في أول يومين أو ثلاثة من الإجازة، تفرغ بكين وشنغهاي بشكل لافت: تغلق كثير من المطاعم والمتاجر العائلية، لكن بعض المعالم تكون أهدأ لفترة وجيزة. كما تحتفظ كل منطقة بعاداتها الخاصة برأس السنة — مثل مواكب الآلهة الشعبية في الجنوب وأسواق المعابد الاحتفالية في الشمال — وهي أجواء احتفالية فريدة لا تُشاهد إلا في هذا التوقيت من العام.</p>
+
+    <h2 id="prices" class="text-3xl font-bold text-gray-900 mb-6 mt-14">💸 ماذا يفعل الأسبوعان الذهبيان بالأسعار؟</h2>
+    <p class="text-gray-700 mb-4">ببساطة، يضع عيد الربيع سقف الأسعار للعام بأكمله. خلال أيام الإجازة الفعلية:</p>
+    <ul class="space-y-3 text-gray-700 mb-6">
+      <li><strong>الرحلات الجوية الداخلية</strong> تصل غالباً إلى ضعفين أو ثلاثة أضعاف أسعار المواسم المعتدلة</li>
+      <li><strong>تذاكر القطارات فائقة السرعة</strong> المنطلقة من المدن الكبرى تنفد فور طرحها للبيع</li>
+      <li><strong>الفنادق</strong> في مدن الدرجة الأولى والمدن السياحية تكون محجوزة بالكامل أو بأسعار مرتفعة جداً</li>
+      <li><strong>أبرز المعالم</strong> (المدينة المحرمة، سور الصين العظيم، البحيرة الغربية) تعمل بأقصى طاقة مع طوابير طويلة</li>
+    </ul>
+    <p class="text-gray-700 mb-12">الأسبوع الذهبي للعيد الوطني نسخة مصغّرة من القصة نفسها: يتدفق السياح المحليون إلى الوجهات الـ 10 إلى 20 الأشهر في البلاد، فيتركز الزحام بشدة. ويقع عيد العمال في منطقة وسطى بين الاثنين.</p>
+
+    <h2 id="survive" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🛡️ كيف تتعامل مع موسم الذروة في الصين؟</h2>
+    <p class="text-gray-700 mb-8">إذا كانت مواعيد رحلتك محصورة داخل إحدى هذه الفترات، لا داعي للقلق — لا يزال بإمكانك إنجاح الرحلة. تحتاج فقط إلى تعديل خطتك في أربع نقاط محددة.</p>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">1. احسم المواصلات مبكراً، واعرف أي وسيلة تحل أي مشكلة.</h3>
+    <p class="text-gray-700 mb-6">يتصرف الطيران والقطار السريع بشكل مختلف تماماً في موسم الذروة، واختيار الوسيلة الخطأ للسبب الخطأ يكلّفك مالاً بلا داعٍ.</p>
+    <div class="overflow-x-auto mb-6 not-prose">
+      <table class="w-full text-right border-collapse bg-white rounded-xl overflow-hidden">
+        <caption class="text-sm text-gray-500 text-right mb-2">القطار فائق السرعة مقابل الطيران خلال موسم الذروة في الصين: السعر، التوفر، وأفضل خطوة</caption>
+        <thead>
+          <tr class="bg-gray-50 text-gray-900">
+            <th class="p-3 border border-gray-200 text-sm font-bold">العامل</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">القطار فائق السرعة</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">الطيران</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 text-sm">
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">السعر</td>
+            <td class="p-3 border border-gray-200">ثابت — تذكرة الدرجة الثانية بين بكين وشنغهاي في فبراير بالسعر نفسه في يوليو</td>
+            <td class="p-3 border border-gray-200">يرتفع إلى ضعفين أو ثلاثة أضعاف خلال الأسابيع الذهبية</td>
+          </tr>
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">التوفر</td>
+            <td class="p-3 border border-gray-200">هو العقبة الحقيقية. المسارات المطلوبة تنفد خلال ساعات من فتح الحجز (قبل 15 يوماً)</td>
+            <td class="p-3 border border-gray-200">المقاعد متوفرة عادةً إذا كنت مستعداً لدفع السعر المرتفع</td>
+          </tr>
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">أفضل خطوة</td>
+            <td class="p-3 border border-gray-200">اضبط تنبيهاً في التقويم للحظة فتح البيع بالضبط، ثم سجّل فوراً في <strong>قائمة الانتظار الرسمية (候补)</strong> — فلها الأولوية على الحجوزات الجديدة عند إلغاء أي تذكرة</td>
+            <td class="p-3 border border-gray-200">احجز فور تثبيت تواريخك. وإذا بدت الأسعار مبالغاً فيها، افحص المطارات القريبة أو قسّم الحجز إلى تذكرتي ذهاب منفصلتين (قد تكونان أرخص من تذكرة ذهاب وعودة في الذروة)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-gray-700 mb-4">نظام قائمة الانتظار للقطارات هو أكثر أداة يغفل عنها المسافرون الأجانب رغم فاعليتها العالية. النظام مدمج داخل تطبيق وموقع 12306 الرسمي ويعمل بكفاءة: تُخصّص التذاكر الملغاة تلقائياً للمسجلين في قائمة الانتظار قبل عودتها للبيع العام. أضف نفسك إلى القائمة لكل مواعيد القطارات التي تناسبك، لا لخيارك الأول فقط.</p>
+    <p class="text-gray-700 mb-4">وإذا كنت تفضّل تجاوز خطوات توثيق جواز السفر في 12306 أو الحجز المسبق قبل فتح نافذة الـ 15 يوماً، فإن <a href="https://www.trip.com/trains/china/?locale=en-XX&curr=USD&Allianceid=9227653&SID=323956697&trip_sub1=china-public-holidays" rel="nofollow sponsored noopener" target="_blank" class="text-blue-600 hover:underline font-medium">حجز قطارات الصين عبر Trip.com</a> يقبل البطاقات الدولية ويضع طلبك في الطابور تلقائياً لحظة فتح المبيعات.</p>
+    <p class="text-gray-700 mb-4">راجع <a href="/ar/transport/high-speed-rail/" class="text-blue-600 hover:underline">دليلنا المصوّر خطوة بخطوة لحجز وركوب القطار السريع في الصين</a> للتفاصيل الكاملة.</p>
+    <div class="bg-blue-50 border-r-4 border-blue-400 rounded-l-xl p-5 mb-12 not-prose">
+      <p class="text-gray-800"><strong>تحتاج مساعدة في الحجز؟</strong> أرسل مسارك وتواريخك إلى <a href="mailto:hello@chinastarterhub.com?subject=12306%20booking%20help" class="text-blue-700 underline">hello@chinastarterhub.com</a> وسنرشدك خطوة بخطوة خلال الحجز على 12306.</p>
+    </div>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">2. اختر نوع المدينة المناسب.</h3>
+    <ul class="space-y-4 text-gray-700 mb-10">
+      <li><strong>المدن التي يغادرها الموظفون.</strong> تفرغ بكين وشنغهاي وقوانغتشو وشنتشن بشكل واضح في أول يومين إلى ثلاثة أيام من الإجازة لأن ملايين المقيمين يسافرون إلى مقاطعات أخرى. تصبح الشوارع أهدأ، وتدخل المطاعم التي تتطلب عادةً حجزاً مسبقاً بسهولة، وتعمل <a href="/ar/payment/payment-guide/" class="text-blue-600 hover:underline">تطبيقات الدفع</a> و<a href="/ar/transport/transport-guide/" class="text-blue-600 hover:underline">المواصلات</a> بسلاسة أكبر مع قلة الضغط. الملاحظة الوحيدة: المعالم الشهيرة داخل هذه المدن (سور الصين العظيم، البوند، برج كانتون) تبقى مزدحمة لأن السياح القادمين من خارجها يملؤون الفراغ. استفد من هدوء المدينة في الفنادق والأكل والتنقل، لكن احرص على الوصول إلى المعالم الكبرى وقت الافتتاح.</li>
+      <li><strong>المدن التي تمرّ خارج موسمها السياحي.</strong> هذا أضمن معيار على الإطلاق. المدن الساحلية مثل تشينغداو وداليان تهدأ في الشتاء: الكورنيش والمأكولات البحرية والعمارة التاريخية كلها موجودة كما هي، والفرق الوحيد أنك لن تسبح.</li>
+      <li><strong>عواصم المقاطعات المتوسطة ذات المعالم الأصيلة بعيداً عن الضجيج السياحي.</strong> تايوان (معبد جينتسي)، وجينان (نبع باوتو — نبع طبيعي يحافظ على حرارة ثابتة عند 18 درجة مئوية طوال العام فلا يتجمد أبداً ويتصاعد منه البخار في الأيام الباردة كأحد أجمل مشاهد الشتاء في المدينة)، وغوييانغ (البوابة إلى شلال هوانغقوشو) تشهد حركة سياحية معتدلة بدل الزحام الخانق.</li>
+      <li><strong>الخيار غير المتوقع: البقاء في مدينة من الدرجة الأولى أثناء موجة العودة إلى الأهل.</strong> إذا تداخلت رحلتك مع الأيام الثلاثة التي تسبق عيد الربيع أو أول يومين من العيد الوطني، فإن وجودك في بكين أو شنغهاي يمنحك شوارع هادئة على غير العادة مع توفر كامل للفنادق والمطاعم. خطّط لزيارة المعالم الكبرى في أواخر الإجازة قبل بدء موجة العودة.</li>
+    </ul>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">3. وقّت جولاتك وفق إيقاع الزحام اليومي، لا ساعة الافتتاح فقط.</h3>
+    <p class="text-gray-700 mb-4">نصيحة «اذهب مبكراً» صحيحة لكنها غير مكتملة. يتوزع الزحام خلال اليوم الواحد على النحو التالي:</p>
+    <ul class="space-y-3 text-gray-700 mb-10">
+      <li><strong>أول 60 إلى 90 دقيقة بعد الافتتاح:</strong> 30–40% من طاقة الذروة. هذه نافذتك الذهبية لأهم مَعْلَمَين في جدولك.</li>
+      <li><strong>من منتصف الصباح حتى منتصف بعد الظهر:</strong> طاقة استيعابية كاملة. قد تصل طوابير فحص التذاكر والتفتيش ونقاط التصوير الشهيرة إلى 45–90 دقيقة.</li>
+      <li><strong>آخر ساعتين قبل الإغلاق:</strong> انخفاض ثانٍ ملحوظ. تبدأ الأفواج السياحية بالانسحاب بين الساعة 15:00 و16:00 للحاق بحجوزات العشاء أو القطارات. إذا بقيت لديك طاقة لجولة مسائية مبكرة، ستجد الزحام أخف بكثير من منتصف النهار.</li>
+    </ul>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">4. احجز إقامة بسياسة إلغاء مرنة.</h3>
+    <p class="text-gray-700 mb-4">قد تتضاعف أسعار الفنادق في المدن السياحية مرتين أو ثلاثاً خلال الأسابيع الذهبية، وتختفي الغرف الأرخص أولاً. احجز بمجرد تثبيت تواريخك، لكن اختر فنادق تتيح الإلغاء المجاني قبل 24–48 ساعة من تسجيل الوصول — ويمكنك التصفية مباشرةً حسب الإلغاء المجاني والفنادق التي تستقبل النزلاء الأجانب على <a href="https://www.trip.com/hotels/?locale=en-XX&curr=USD&Allianceid=9227653&SID=323956697&trip_sub1=china-public-holidays" rel="nofollow sponsored noopener" target="_blank" class="text-blue-600 hover:underline font-medium">Trip.com Hotels</a>. والسبب مزدوج: أحياناً تنخفض الأسعار قليلاً في آخر 48 ساعة حين تحاول الفنادق ملء الغرف الشاغرة، كما أن مواعيد قطارك أو طيرانك قد تتغير إذا تأكد حجزك في قائمة الانتظار بشكل مفاجئ.</p>
+    <p class="text-gray-700 mb-12">ضبط الميزانية الإجمالية أهم من أي حجز منفرد — ويغطي <a href="/ar/payment/china-travel-budget/" class="text-blue-600 hover:underline">دليلنا الكامل لميزانية السفر إلى الصين</a> التكلفة الفعلية للرحلة في أسابيع الذروة.</p>
+
+    <h2 id="when-to-go" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🌤️ ما أفضل وقت فعلي للزيارة؟</h2>
+    <p class="text-gray-700 mb-4">أفضل الفترات للمسافرين الأجانب هي:</p>
+    <ul class="space-y-3 text-gray-700 mb-12">
+      <li><strong>أواخر مارس إلى أوائل أبريل</strong> (قبل عيد تشينغمينغ): طقس ربيعي، أزهار الخوخ، وزحام معتدل</li>
+      <li><strong>أواخر أبريل</strong> (بين تشينغمينغ وعيد العمال): الهدوء الذي يسبق العاصفة</li>
+      <li><strong>أواخر مايو إلى منتصف يونيو</strong>: درجات حرارة لطيفة وزحام قليل</li>
+      <li><strong>سبتمبر</strong> (بعد مهرجان منتصف الخريف وقبل الأسبوع الذهبي): أفضل شهر لمعظم مناطق الصين</li>
+      <li><strong>نوفمبر</strong>: ألوان الخريف، تذاكر طيران أرخص، ومعالم هادئة</li>
+    </ul>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-14">❓ الأسئلة الشائعة</h2>
+    <div class="space-y-6 mb-12">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">هل تأتي العطلات الرسمية في الصين في التواريخ نفسها كل عام؟</h3>
+        <p class="text-gray-700">لا. تتبع معظم العطلات التقويم القمري، ويعلن مجلس الدولة الصيني الجدول الرسمي سنوياً. يظل عيد الربيع والأسبوع الذهبي للعيد الوطني (1–7 أكتوبر) هما المحطتان الأبرز اللتان تحكمان أي تخطيط للسفر.</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">ما العطلات التي يُفضل تجنّب السفر إلى الصين خلالها؟</h3>
+        <p class="text-gray-700">عيد الربيع والأسبوع الذهبي للعيد الوطني هما أكبر ذروتين للسفر في العام، تليهما موجة أصغر حول عيد العمال في مايو. خلال هذه الأسابيع ترتفع أسعار تذاكر الطيران إلى ضعفين أو ثلاثة أضعاف المعتاد، وتصل المعالم الشهيرة إلى ذروة ازدحامها.</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">هل يمكنني السفر داخل الصين خلال الأسبوع الذهبي؟</h3>
+        <p class="text-gray-700">نعم، إذا كانت مواعيد إجازتك ثابتة لا تقبل التغيير. احجز المواصلات والفنادق أولاً، واجعل تنقلاتك في الأيام الطرفية قبل العطلة مباشرة أو في نهايتها، وضع المعالم الكبرى في بداية الرحلة أو آخرها بدلاً من منتصف الإجازة.</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">ما هي «أيام العمل التعويضية» (调休) في الصين؟</h3>
+        <p class="text-gray-700">لدمج عطلات نهاية الأسبوع المعتادة في إجازات وطنية تمتد من 5 إلى 8 أيام، يحدد مجلس الدولة أيام سبت أو أحد معينة قبل العطلة أو بعدها كأيام عمل رسمية («أيام تعويض»). بالنسبة للمسافر، هذه المعلومة مفيدة جداً: تكون المعالم السياحية الكبرى أهدأ في تلك الأيام مقارنة بنهايات الأسبوع العادية، بينما يشهد مترو المدن ازدحام ساعات الذروة المعتاد لأيام الدوام.</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">هل تُغلق المطاعم والمتاجر والمعالم السياحية خلال رأس السنة الصينية؟</h3>
+        <p class="text-gray-700">لا — تبقى المولات وسلاسل المطاعم والفنادق ومعظم المعالم الكبرى في المدن الرئيسية مفتوحة. غالباً ما تغلق المطاعم العائلية الصغيرة ليلة رأس السنة القمرية وصباح اليوم الأول، كما تغلق بعض المتاحف الكبرى (مثل <a href="/ar/cities/forbidden-city/" class="text-blue-600 hover:underline">المدينة المحرمة</a>) في ليلة رأس السنة، لذا احرص دائماً على التحقق من ساعات العمل الرسمية مسبقاً.</p>
+      </div>
+    </div>
+
+    <ConsultingCTA lang="ar" />
+
+    <div class="border-t border-gray-100 pt-8 mt-8 not-prose">
+      <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5">
+        <div class="flex items-center justify-between gap-4 flex-wrap">
+          <h3 class="text-sm font-bold text-gray-900">📚 اقرأ أيضاً</h3>
+          <div class="flex flex-wrap gap-2">
+            <a href="/ar/transport/high-speed-rail/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              🚄 كيفية حجز القطار فائق السرعة في الصين
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            </a>
+            <a href="/ar/payment/china-travel-budget/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              💰 تكلفة السفر إلى الصين — تفصيل الميزانية الكامل
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            </a>
+            <a href="/ar/visa/visa-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              🛂 دليل تأشيرة الصين وإجراءات الدخول
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-10 pt-6 border-t border-gray-100">
+      <h3 class="text-sm font-bold text-gray-500 uppercase tracking-wide mb-2">المصادر</h3>
+      <ul class="text-sm text-gray-600 space-y-1">
+        <li>مجلس الدولة الصيني (gov.cn) — الإحاطة الصحفية لموسم «تشونيون» 2026: <a href="https://www.gov.cn/zhengce/202601/content_7056557.htm" class="text-blue-600 hover:underline" target="_blank" rel="noopener">gov.cn</a></li>
+        <li>السكك الحديدية الصينية 12306 — الأسئلة الشائعة الرسمية لقائمة الانتظار (候补购票): <a href="https://kyfw.12306.cn/otn/gonggao/alternate.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">12306.cn</a></li>
+        <li>CCTV News — إحاطة وزارة النقل الصينية لموسم «تشونيون» 2026: <a href="https://news.cctv.com/2026/01/31/ARTIBXHeCcjtaCQpElRO11nU260131.shtml" class="text-blue-600 hover:underline" target="_blank" rel="noopener">news.cctv.com</a></li>
+        <li>Guangming Daily — «الانطلاق! رحلة ألف ميل إلى الديار للمّ الشمل» (5 فبراير 2026): <a href="https://news.gmw.cn/2026-02/05/content_38578952.htm" class="text-blue-600 hover:underline" target="_blank" rel="noopener">news.gmw.cn</a></li>
+      </ul>
+    </section>
+  </article>
+
+  <FAQPage items={faqs} />
+</Layout>

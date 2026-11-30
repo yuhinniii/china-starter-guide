@@ -1,0 +1,271 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = "【2026–2027年最新】中国の祝日・春節・国慶節カレンダーと混雑回避ガイド";
+const description = "2026–2027年の中国祝日カレンダー（2027年春節は2月6日、国慶節は10月1〜7日）、繁忙期の航空券・ホテル高騰の実態、12306キャンセル待ち（候补）の活用法、混雑を避けやすい都市をわかりやすく解説します。";
+
+const faqs = [
+  {
+    question: "中国の祝日は毎年同じ日付ですか？",
+    answer: "いいえ、毎年変わります。多くの祝日が旧暦に基づいているうえ、振替出勤日を含めた正式なカレンダーが毎年国務院から発表されます。旅行計画で特に押さえておくべき2大ピークは、春節（旧正月）と国慶節の大型連休（10月1〜7日）です。"
+  },
+  {
+    question: "中国旅行で避けるべき祝日はどれですか？",
+    answer: "年間最大のピークは春節と国慶節の2つで、次いで労働節（5月1日前後）にも大きな混雑が発生します。これらの期間中は中国国内線の航空券が通常の2〜3倍に跳ね上がり、主要観光地も終日大混雑します。"
+  },
+  {
+    question: "中国の大型連休（ゴールデンウィーク）中でも旅行できますか？",
+    answer: "日程を変更できない場合でも旅行は可能です。まず交通手段とホテルを早めに押さえ、都市間の移動は連休前後の端の日に寄せ、有名観光地は連休の中日ではなく最初か最後に組み込むのがコツです。"
+  },
+  {
+    question: "中国の「振替出勤日（调休）」とは何ですか？",
+    answer: "通常の週末と祝日をつなげて5〜8連休を作るため、国務院が連休前後の特定の土曜日や日曜日を公式な出勤日（振替出勤日）に指定する制度です。旅行者にとっては、この振替出勤日は通常の週末よりも観光地が空いている一方、市内の地下鉄は平日通りの通勤ラッシュになる点を知っておくと便利です。"
+  },
+  {
+    question: "春節の期間中、レストランやお店、観光地は閉まりますか？",
+    answer: "大都市のショッピングモール、チェーンの飲食店、ホテル、主要な観光地の多くは通常通り営業しています。ただし、個人経営の小さな飲食店は大晦日と元日の午前中に休業することが多く、故宮などの主要博物館も大晦日は休館となるため、連休中の営業時間は必ず事前に確認してください。"
+  }
+];
+---
+
+<Layout title={title} description={description} lang="ja" type="Article">
+  <nav class="mb-8 not-prose">
+    <a href="/ja/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group">
+      <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+      </svg>
+      都市ガイド一覧に戻る
+    </a>
+  </nav>
+
+  <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">🎏 中国の祝日</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">中国の祝日と大型連休：日付は毎年変わっても、混雑の激しさは変わりません</h1>
+      <p class="text-xl text-gray-600 mb-6">2026–2027年の中国祝日カレンダー（2027年春節は2月6日、国慶節は10月1〜7日）、繁忙期の航空券・ホテル高騰の実態、12306キャンセル待ち（候补）の活用法、混雑を避けやすい都市をわかりやすく解説します。</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 最終更新：2026年11月</span>
+        <span>⏱️ 読了目安：約10分</span>
+      </div>
+    </header>
+
+    <img
+      src="/images/china-public-holidays/spring-festival-fireworks.webp"
+      alt="春節の花火が上がる夜、提灯が灯る中庭の路地で冬服を着た中国の子どもたち2人が笑顔で手持ち花火を持っている様子"
+      width="1000"
+      height="750"
+      class="w-full rounded-2xl mb-10 not-prose"
+    />
+
+    <div class="bg-gradient-to-r from-red-50 to-orange-50 border-l-4 border-red-500 rounded-r-2xl p-8 mb-12 not-prose">
+      <h2 class="text-2xl font-bold text-red-900 mb-4">⚡ 結論（クイックまとめ）</h2>
+      <p class="text-lg leading-relaxed text-gray-700">中国には年間2回の超大型旅行ピーク——春節（旧正月・2027年は2月6日）と国慶節の大型連休（10月1〜7日）——があり、さらに労働節（5月1日前後）にも5日間の混雑期があります。正確な日付は毎年動きますが、影響は毎年同じです。航空券は通常の2〜3倍、高速鉄道は発売数時間で完売、主要観光地は入場上限に達します。</p>
+    </div>
+
+    <div class="bg-yellow-50 border-l-4 border-yellow-400 rounded-r-2xl p-6 mb-12 not-prose">
+      <p class="text-lg leading-relaxed text-yellow-900"><strong>正直なところ：</strong>ピークを完全に避け切ることは難しく、人の流れに合わせて動くしかありません。祝日は国務院が毎年決定して日付が変わるため、本当に落ち着いているのは「ラッシュの前日」と「連休最終日」くらいです。連休の最初と最後の48時間は航空券もホテルも最も高く、真っ先に埋まります。一番ストレスが少ないのは、連休が始まる前に目的地へ到着しておくこと。また、大都市の市街地自体は空きますが、有名観光地だけは満員のままです。空いた市内交通やレストランを上手に活かしつつ、観光地だけは混雑前提で動くのがポイントです。</p>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-8 mb-12 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 この記事の内容</h3>
+      <ul class="space-y-3">
+        <li><a href="#how-holidays-work" class="text-blue-600 hover:underline">🗓️ 中国の祝日・連休はどう決まる？</a></li>
+        <li><a href="#calendar" class="text-blue-600 hover:underline">📅 2027年 中国祝日カレンダー</a></li>
+        <li><a href="#why-crowds" class="text-blue-600 hover:underline">👥 なぜ春節の混雑はそこまで激しいのか？</a></li>
+        <li><a href="#prices" class="text-blue-600 hover:underline">💸 2大大型連休で旅行費用はどう変わる？</a></li>
+        <li><a href="#survive" class="text-blue-600 hover:underline">🛡️ 中国の繁忙期を乗り切る4つの対策</a></li>
+        <li><a href="#when-to-go" class="text-blue-600 hover:underline">🌤️ 中国旅行のベストシーズンはいつ？</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ よくある質問（FAQ）</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="how-holidays-work" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🗓️ 中国の祝日・連休はどう決まる？</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">中国の祝日は大きく分けて次の種類があり、日程を組むうえで違いを押さえておくことが大切です。</p>
+    <ul class="space-y-4 text-gray-700 mb-10">
+      <li><strong>春節（旧正月）</strong>——年間最大の祝日で、毎年日付が動きます。旧暦の元日にあたるため<strong>1月下旬〜2月下旬</strong>の間で変動し、曜日も毎年異なります。前後の週末と振替出勤日を組み合わせて7〜9連休になるのが一般的です。これは世界最大規模の年間人口移動を生み出し、公式の交通統計によれば、春節前後40日間の「春運（しゅんうん）」期間中には中国国内で延べ約<strong>95億回</strong>の地域間移動（鉄道5.4億回、航空9,500万回を含む）が発生します。</li>
+      <li><strong>国慶節の大型連休（ゴールデンウィーク）</strong>——毎年<strong>10月1〜7日</strong>で固定されています。中秋節と重なる年は10月1〜8日の8連休になることもあります。</li>
+      <li><strong>労働節（メーデー）</strong>——5月1日。近年は前後の週末とつなげて5連休になることが多く、中国国内の旅行需要が一気に高まります。</li>
+      <li><strong>清明節・端午節・中秋節</strong>——旧暦に基づく3連休です。主に中国国内の近距離旅行で混み合います。</li>
+    </ul>
+    <p class="text-gray-700 mb-12">正式な祝日カレンダーは毎年（通常12月頃）国務院から発表されます。航空券を予約する前に、必ず最新の公式日程を確認してください。</p>
+
+    <h2 id="calendar" class="text-3xl font-bold text-gray-900 mb-6 mt-14">📅 2027年 中国祝日カレンダー（旅行者向け重要日程）</h2>
+    <p class="text-gray-600 italic mb-6">2027年の主な祝日予定と混雑度（最終的な振替出勤日は2026年末の国務院公式発表で確認してください）</p>
+    <div class="overflow-x-auto mb-12 not-prose">
+      <table class="w-full text-left border-collapse bg-white rounded-xl overflow-hidden">
+        <caption class="text-sm text-gray-500 text-left mb-2">2027年の中国主要祝日、一般的な連休日数、および外国人旅行者への影響</caption>
+        <thead>
+          <tr class="bg-gray-50 text-gray-900">
+            <th class="p-3 border border-gray-200 text-sm font-bold">祝日</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">2027年の中心日</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">一般的な連休</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">旅行者への影響</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 text-sm">
+          <tr><td class="p-3 border border-gray-200"><strong>元旦（新年）</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">2027年1月1日</td><td class="p-3 border border-gray-200 whitespace-nowrap">1〜3日</td><td class="p-3 border border-gray-200">小〜中——市街地は賑わうが、鉄道は比較的取りやすい</td></tr>
+          <tr class="bg-red-50"><td class="p-3 border border-gray-200"><strong>春節（旧正月）</strong></td><td class="p-3 border border-gray-200"><strong>2027年2月6日</strong>（未年）</td><td class="p-3 border border-gray-200 whitespace-nowrap">約7〜8日（2月5〜12日）</td><td class="p-3 border border-gray-200"><strong>最大ピーク</strong>——航空券・鉄道は早期予約必須。1都市滞在がおすすめ</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>清明節</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">2027年4月5日</td><td class="p-3 border border-gray-200 whitespace-nowrap">3日</td><td class="p-3 border border-gray-200">中——春の公園や長江デルタ方面の高速鉄道が混雑</td></tr>
+          <tr class="bg-orange-50"><td class="p-3 border border-gray-200"><strong>労働節（メーデー）</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap"><strong>2027年5月1日</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">5日（5月1〜5日）</td><td class="p-3 border border-gray-200"><strong>高ピーク</strong>——有名観光地に国内旅行客が集中</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>端午節</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">2027年6月9日</td><td class="p-3 border border-gray-200 whitespace-nowrap">3日</td><td class="p-3 border border-gray-200">中——近隣エリア中心の短期的な連休混雑</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>中秋節</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">2027年9月15日</td><td class="p-3 border border-gray-200 whitespace-nowrap">3日</td><td class="p-3 border border-gray-200">中——お月見スポットや中距離鉄道が混み合う</td></tr>
+          <tr class="bg-red-50"><td class="p-3 border border-gray-200"><strong>国慶節（大型連休）</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap"><strong>2027年10月1〜7日</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">7日</td><td class="p-3 border border-gray-200"><strong>最大ピーク</strong>——全国の定番観光地で年間最悪の混雑</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="why-crowds" class="text-3xl font-bold text-gray-900 mb-6 mt-14">👥 なぜ春節の混雑はそこまで激しいのか？</h2>
+    <p class="text-gray-700 mb-4">イメージしやすいように例えると、中国にとっての春節は欧米のクリスマス、日本でいえばお正月と帰省ラッシュを合わせたような、1年で最も大切な家族団らんの日です。1,000キロ離れた都市で働いている人でも、たった1回の年越しディナーのために丸1日かけて帰省し、数日後にまた戻っていきます。</p>
+    <p class="text-gray-700 mb-4">ここに人口規模が掛け合わされます。中国では何億人もの人々が仕事や進学のために地元を離れており、春節に合わせて一斉に故郷へ帰ります。欧米で実家を離れたすべての大人が、同じ3日間のうちにクリスマス・イブの帰省便へ殺到する光景を想像すると、「春運」の凄まじさが伝わります。</p>
+    <p class="text-gray-700 mb-4">さらに帰省だけでなく、次の2つの要因が重なります。</p>
+    <ul class="space-y-3 text-gray-700 mb-6">
+      <li><strong>全国一斉に同じ日程で動く。</strong>各自で有給をずらすのではなく国全体で一斉に休むため、移動が行きの約3日間と帰りの約3日間にギュッと集中します。</li>
+      <li><strong>帰省しない家族も旅行に出かける。</strong>もともと地元に住んでいる家族も大型連休を利用して観光に出かけるため、帰省ラッシュが落ち着いた後も観光地はずっと満員です。</li>
+    </ul>
+    <p class="text-gray-700 mb-4">これが、欧米のホリデーシーズンとはまったく別物になる理由です。単に観光地が少し混むというレベルではなく、国全体の交通インフラが2週間ぶっ続けでフル稼働します。</p>
+    <p class="text-gray-700 mb-12">一方で、この時期に訪れるメリットも確かにあります。連休の最初の2〜3日間、北京や上海は驚くほど人が減ります。個人経営の飲食店や商店は閉まる場所もありますが、街中や一部スポットは一時的に静かになります。また、南部の「遊神（神様の練り歩き）」や北部の「廟会（縁日）」など、春節ならではの華やかな伝統行事を体感できるのもこの時期だけの魅力です。</p>
+
+    <h2 id="prices" class="text-3xl font-bold text-gray-900 mb-6 mt-14">💸 2大大型連休で旅行費用はどう変わる？</h2>
+    <p class="text-gray-700 mb-4">端的に言えば、春節は1年で最も旅行費が高くなる時期です。連休本番には次のような状況になります。</p>
+    <ul class="space-y-3 text-gray-700 mb-6">
+      <li><strong>中国国内線の航空券</strong>は、通常期の2〜3倍になるのが一般的です</li>
+      <li><strong>高速鉄道の切符</strong>は、主要都市発の人気路線だと発売直後に売り切れます</li>
+      <li><strong>ホテル</strong>は一線都市や人気観光地で満室続出、空いていても割高な特別料金になります</li>
+      <li><strong>定番観光地</strong>（故宮、万里の長城、西湖など）は入場上限に達し、長い待ち行列が発生します</li>
+    </ul>
+    <p class="text-gray-700 mb-12">国慶節の大型連休も構造は同じです。国内旅行客が定番の10〜20エリアに一気に集中するため、観光地の混雑密度が極端に高まります。労働節はその中間くらいの規模感です。</p>
+
+    <h2 id="survive" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🛡️ 中国の繁忙期を乗り切る4つの対策</h2>
+    <p class="text-gray-700 mb-8">旅行日程がどうしても連休に重なってしまっても、慌てる必要はありません。次の4つの対策を押さえれば、十分に楽しめます。</p>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">1. 交通手段は早めに確保し、鉄道と飛行機を正しく使い分ける</h3>
+    <p class="text-gray-700 mb-6">繁忙期の高速鉄道と飛行機は仕組みが大きく異なります。特徴を知らずに選ぶと、余計な出費や手配ミスにつながります。</p>
+    <div class="overflow-x-auto mb-6 not-prose">
+      <table class="w-full text-left border-collapse bg-white rounded-xl overflow-hidden">
+        <caption class="text-sm text-gray-500 text-left mb-2">中国繁忙期における高速鉄道と飛行機の比較：料金、取りやすさ、おすすめの動き方</caption>
+        <thead>
+          <tr class="bg-gray-50 text-gray-900">
+            <th class="p-3 border border-gray-200 text-sm font-bold">比較項目</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">高速鉄道</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">飛行機</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 text-sm">
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">料金</td>
+            <td class="p-3 border border-gray-200">原則固定——北京〜上海の二等席は2月の春節でも7月の通常期でも同額です</td>
+            <td class="p-3 border border-gray-200">大型連休中は通常の2〜3倍に高騰します</td>
+          </tr>
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">予約のしやすさ</td>
+            <td class="p-3 border border-gray-200">最大の難関。人気路線は発売開始（15日前）から数時間で完売します</td>
+            <td class="p-3 border border-gray-200">料金さえ許容できれば、席自体は残っていることが多いです</td>
+          </tr>
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">ベストな対策</td>
+            <td class="p-3 border border-gray-200">発売時刻に合わせてアラームを設定し、売り切れていたら即座に公式の<strong>キャンセル待ち（候补）</strong>に登録しましょう。キャンセル席が出ると一般販売に戻る前に優先配分されます</td>
+            <td class="p-3 border border-gray-200">日程が決まった瞬間に予約してください。高すぎる場合は近隣空港も検索し、往復ではなく片道2枚に分けて買うと安くなることもあります</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-gray-700 mb-4">鉄道のキャンセル待ち（候补）機能は、外国人旅行者が最も見落としがちな強力なツールです。公式の 12306 アプリ・公式サイトに組み込まれており、誰かが払い戻した切符は一般画面に戻る前にキャンセル待ちリストへ自動割り当てされます。第1希望の列車だけでなく、乗れる時間帯の列車を複数まとめて登録しておくのがコツです。</p>
+    <p class="text-gray-700 mb-4">12306 のパスポート認証の手間を省きたい場合や、15日前の発売開始前に事前予約を済ませておきたい場合は、<a href="https://www.trip.com/trains/china/?locale=en-XX&curr=USD&Allianceid=9227653&SID=323956697&trip_sub1=china-public-holidays" rel="nofollow sponsored noopener" target="_blank" class="text-blue-600 hover:underline font-medium">Trip.com の中国鉄道予約</a>を利用すれば国際クレジットカードで決済でき、発売開始と同時に自動で手配を進めてくれます。</p>
+    <p class="text-gray-700 mb-4">詳しい予約手順と乗車方法は、<a href="/ja/transport/high-speed-rail/" class="text-blue-600 hover:underline">中国高速鉄道の予約・乗車完全ガイド</a>をご覧ください。</p>
+    <div class="bg-blue-50 border-l-4 border-blue-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-gray-800"><strong>予約でお困りですか？</strong>ルートと日程を <a href="mailto:hello@chinastarterhub.com?subject=12306%20booking%20help" class="text-blue-700 underline">hello@chinastarterhub.com</a> までお送りいただければ、12306 での予約手順をご案内します。</p>
+    </div>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">2. 混雑を避けやすい都市を選ぶ</h3>
+    <ul class="space-y-4 text-gray-700 mb-10">
+      <li><strong>地方出身者が帰省する大都市。</strong>北京、上海、広州、深圳は、連休の最初の2〜3日間は数百万人の住民が帰省するため目に見えて静かになります。街歩きがしやすく、普段は予約必須のレストランにふらっと入れたり、<a href="/ja/payment/payment-guide/" class="text-blue-600 hover:underline">キャッシュレス決済</a>や<a href="/ja/transport/transport-guide/" class="text-blue-600 hover:underline">市内交通</a>もスムーズに使えます。ただし、万里の長城・外灘・広州タワーといった超有名スポットは他省からの観光客で満員のままです。快適なホテルやグルメ、移動環境を活かしつつ、主要スポットだけは開園直後に向かいましょう。</li>
+      <li><strong>ちょうどオフシーズンにあたる都市。</strong>最も確実な選び方です。青島や大連などの海辺の都市は冬場になると一気に落ち着きます。海で泳ぐことはできなくても、海沿いの散策路や海鮮グルメ、歴史的な洋風建築はそのまま楽しめます。</li>
+      <li><strong>見どころはあるのに過度な観光ブームになっていない省都。</strong>太原（晋祠）、済南（趵突泉——年間を通じて水温約18℃を保つ天然の湧水で、冬でも凍らず寒い日には湯気が立ち上る名物風景が見られます）、貴陽（黄果樹の滝への玄関口）などは、連休中でも国内客の集中が比較的穏やかです。</li>
+      <li><strong>あえての逆張り：帰省ラッシュ中は一線都市に留まる。</strong>旅行日程が春節前の3日間や国慶節の最初の2日間と重なるなら、北京や上海に滞在しておくと、普段よりずっと歩きやすい街並みと充実したホテル・飲食店を満喫できます。大型観光地めぐりはUターンラッシュが本格化する前の連休終盤に回すのがおすすめです。</li>
+    </ul>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">3. 開園時間だけでなく、1日の混雑リズムに合わせて動く</h3>
+    <p class="text-gray-700 mb-4">「朝早く行く」は基本ですが、それだけでは不十分です。1日の混雑パターンは次のように推移します。</p>
+    <ul class="space-y-3 text-gray-700 mb-10">
+      <li><strong>開園から最初の60〜90分：</strong>ピーク時の30〜40%程度の混み具合です。一番見たいメインスポット1〜2か所を回るベストタイムです。</li>
+      <li><strong>午前中盤〜午後中盤：</strong>終日ピーク。チケット確認や保安検査、人気フォトスポットで45〜90分待ちになることもあります。</li>
+      <li><strong>閉園前のラスト2時間：</strong>2度目の穴場タイムです。団体ツアーは夕食や列車の時間に合わせて15:00〜16:00頃に引き揚げ始めます。体力が残っていれば夕方に回るだけで、昼間よりはるかに快適に見学できます。</li>
+    </ul>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">4. ホテルは「無料キャンセル可」のプランで押さえる</h3>
+    <p class="text-gray-700 mb-4">大型連休中の人気観光地では、ホテル料金が通常の2〜3倍になり、手頃な部屋から真っ先に埋まります。日程が決まったらすぐ予約しつつ、チェックイン24〜48時間前まで無料キャンセル可能なプランを選んでください。<a href="https://www.trip.com/hotels/?locale=en-XX&curr=USD&Allianceid=9227653&SID=323956697&trip_sub1=china-public-holidays" rel="nofollow sponsored noopener" target="_blank" class="text-blue-600 hover:underline font-medium">Trip.com のホテル予約</a>なら、無料キャンセル対応かつ外国人宿泊可のホテルを直接絞り込めます。理由は2つあります。直前48時間に空室を埋めるため少し値下げされるケースがあること、そして鉄道のキャンセル待ちが想定外に取れて移動日程が変わる可能性があるためです。</p>
+    <p class="text-gray-700 mb-12">個別の予約より全体の予算バランスを掴むことが大切です。繁忙期のリアルな出費目安は<a href="/ja/payment/china-travel-budget/" class="text-blue-600 hover:underline">中国旅行の費用・予算完全ガイド</a>で詳しく解説しています。</p>
+
+    <h2 id="when-to-go" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🌤️ 中国旅行のベストシーズンはいつ？</h2>
+    <p class="text-gray-700 mb-4">外国人旅行者にとって気候・価格・混雑のバランスが良い狙い目の時期はこちらです。</p>
+    <ul class="space-y-3 text-gray-700 mb-12">
+      <li><strong>3月下旬〜4月上旬</strong>（清明節の前）：春の陽気で桃や桜が咲き、混雑も控えめ</li>
+      <li><strong>4月下旬</strong>（清明節と労働節の間）：大型連休前の静かな谷間</li>
+      <li><strong>5月下旬〜6月中旬</strong>：過ごしやすい気温で観光地も空きやすい</li>
+      <li><strong>9月</strong>（中秋節の後、国慶節の前）：中国各地で最も快適なベストシーズン</li>
+      <li><strong>11月</strong>：紅葉が美しく、航空券も手頃で観光地が静か</li>
+    </ul>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-14">❓ よくある質問（FAQ）</h2>
+    <div class="space-y-6 mb-12">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">中国の祝日は毎年同じ日付ですか？</h3>
+        <p class="text-gray-700">いいえ、毎年変わります。多くの祝日が旧暦に基づいているうえ、振替出勤日を含めた正式なカレンダーが毎年国務院から発表されます。旅行計画で特に押さえておくべき2大ピークは、春節（旧正月）と国慶節の大型連休（10月1〜7日）です。</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">中国旅行で避けるべき祝日はどれですか？</h3>
+        <p class="text-gray-700">年間最大のピークは春節と国慶節の2つで、次いで労働節（5月1日前後）にも大きな混雑が発生します。これらの期間中は中国国内線の航空券が通常の2〜3倍に跳ね上がり、主要観光地も終日大混雑します。</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">中国の大型連休（ゴールデンウィーク）中でも旅行できますか？</h3>
+        <p class="text-gray-700">日程を変更できない場合でも旅行は可能です。まず交通手段とホテルを早めに押さえ、都市間の移動は連休前後の端の日に寄せ、有名観光地は連休の中日ではなく最初か最後に組み込むのがコツです。</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">中国の「振替出勤日（调休）」とは何ですか？</h3>
+        <p class="text-gray-700">通常の週末と祝日をつなげて5〜8連休を作るため、国務院が連休前後の特定の土曜日や日曜日を公式な出勤日（振替出勤日）に指定する制度です。旅行者にとって知っておくと役立つのが、この振替出勤日は通常の週末よりも主要観光地が空いているという点です。ただし、市内の地下鉄は平日通りの通勤ラッシュになります。</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">春節の期間中、レストランやお店、観光地は閉まりますか？</h3>
+        <p class="text-gray-700">大都市のショッピングモール、チェーンの飲食店、ホテル、主要な観光地の多くは通常通り営業しています。ただし、個人経営の小さな飲食店は大晦日と元日の午前中に休業することが多く、<a href="/ja/cities/forbidden-city/" class="text-blue-600 hover:underline">故宮</a>などの主要博物館も大晦日は休館となるため、連休中の正確な営業時間は必ず事前に確認してください。</p>
+      </div>
+    </div>
+
+    <ConsultingCTA lang="ja" />
+
+    <div class="border-t border-gray-100 pt-8 mt-8 not-prose">
+      <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5">
+        <div class="flex items-center justify-between gap-4 flex-wrap">
+          <h3 class="text-sm font-bold text-gray-900">📚 次に読みたい記事</h3>
+          <div class="flex flex-wrap gap-2">
+            <a href="/ja/transport/high-speed-rail/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              🚄 中国高速鉄道の予約・乗り方ガイド
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+            <a href="/ja/payment/china-travel-budget/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              💰 中国旅行の費用・予算完全ガイド
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+            <a href="/ja/visa/visa-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              🛂 中国ビザ・入国手続きガイド
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-10 pt-6 border-t border-gray-100">
+      <h3 class="text-sm font-bold text-gray-500 uppercase tracking-wide mb-2">参考情報・出典</h3>
+      <ul class="text-sm text-gray-600 space-y-1">
+        <li>中国国務院（gov.cn）——2026年春運記者会見：<a href="https://www.gov.cn/zhengce/202601/content_7056557.htm" class="text-blue-600 hover:underline" target="_blank" rel="noopener">gov.cn</a></li>
+        <li>中国鉄路 12306——公式キャンセル待ち（候补购票）FAQ：<a href="https://kyfw.12306.cn/otn/gonggao/alternate.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">12306.cn</a></li>
+        <li>CCTVニュース——交通運輸部 2026年春運発表：<a href="https://news.cctv.com/2026/01/31/ARTIBXHeCcjtaCQpElRO11nU260131.shtml" class="text-blue-600 hover:underline" target="_blank" rel="noopener">news.cctv.com</a></li>
+        <li>光明網——「出発！千里の帰路で家族団らんへ」（2026年2月5日）：<a href="https://news.gmw.cn/2026-02/05/content_38578952.htm" class="text-blue-600 hover:underline" target="_blank" rel="noopener">news.gmw.cn</a></li>
+      </ul>
+    </section>
+  </article>
+
+  <FAQPage items={faqs} />
+</Layout>

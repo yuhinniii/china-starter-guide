@@ -1,0 +1,271 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = "China Public Holidays 2026–2027: Golden Week Survival Guide";
+const description = "2026–2027 China public holiday dates (Chinese New Year Feb 6, 2027 & Oct 1–7 Golden Week), price surge reality, 12306 rail waitlist tips, and quieter cities.";
+
+const faqs = [
+  {
+    question: "Do Chinese public holidays fall on the same dates every year?",
+    answer: "No. The dates follow the lunar calendar and the State Council publishes them annually. The Spring Festival and National Day Golden Week (Oct 1–7) are the two fixed points that dominate any trip planning."
+  },
+  {
+    question: "Which holidays should I avoid travelling in China?",
+    answer: "The Spring Festival and National Day Golden Week are the two biggest travel peaks of the year, with a smaller wave around May Day. In those weeks flights run 2–3× normal prices and the headline sights are at their busiest."
+  },
+  {
+    question: "Can I still travel in China during Golden Week?",
+    answer: "Yes, if your dates are locked in. Book transport and hotels first, move on the shoulder days either side of the holiday, and put the headline sights at the start or end of the trip rather than the middle."
+  },
+  {
+    question: "What are 'adjusted workdays' (调休) in China?",
+    answer: "To stitch regular weekends into 5-to-8-day national breaks, the State Council designates specific Saturdays or Sundays before or after a holiday as official working days ('make-up workdays'). For travelers, major attractions are quieter on those days than on normal weekends, though city metros see regular weekday rush-hour crowds."
+  },
+  {
+    question: "Are restaurants, shops, and attractions closed during Chinese New Year?",
+    answer: "No — malls, chain restaurants, hotels, and most major sights in big cities stay open. Small family-run restaurants often close on Lunar New Year's Eve and the morning of Day 1, and some major museums (such as the Forbidden City) close on New Year's Eve, so always check exact holiday opening hours in advance."
+  }
+];
+---
+
+<Layout title={title} description={description} lang="en" type="Article">
+  <nav class="mb-8 not-prose">
+    <a href="/en/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group">
+      <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+      </svg>
+      Back to City Guides
+    </a>
+  </nav>
+
+  <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">🎏 Public Holidays</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">China Public Holidays &amp; Golden Weeks: The Dates Change, the Crowds Don't</h1>
+      <p class="text-xl text-gray-600 mb-6">2026–2027 China public holiday dates (Chinese New Year Feb 6, 2027 &amp; Oct 1–7 Golden Week), price surge reality, 12306 rail waitlist tips, and quieter cities.</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 Last updated: November 2026</span>
+        <span>⏱️ 10 min read</span>
+      </div>
+    </header>
+
+    <img
+      src="/images/china-public-holidays/spring-festival-fireworks.webp"
+      alt="Two Chinese children in winter jackets smiling while holding glowing sparklers in a lantern-lit courtyard alley under Chinese New Year fireworks"
+      width="1000"
+      height="750"
+      class="w-full rounded-2xl mb-10 not-prose"
+    />
+
+    <div class="bg-gradient-to-r from-red-50 to-orange-50 border-l-4 border-red-500 rounded-r-2xl p-8 mb-12 not-prose">
+      <h2 class="text-2xl font-bold text-red-900 mb-4">⚡ Quick Answer</h2>
+      <p class="text-lg leading-relaxed text-gray-700">China has two massive annual travel peaks — Spring Festival (Chinese New Year, Feb 6, 2027) and National Day Golden Week (Oct 1–7) — plus a smaller 5-day surge around May Day. Exact dates shift yearly, but the impact stays constant: flights run 2–3x normal prices, rail tickets sell out in hours, and headline sights hit full capacity.</p>
+    </div>
+
+    <div class="bg-yellow-50 border-l-4 border-yellow-400 rounded-r-2xl p-6 mb-12 not-prose">
+      <p class="text-lg leading-relaxed text-yellow-900"><strong>The honest version:</strong> you cannot fully escape the peak — you can only move with it. The holiday dates are fixed by the State Council and shift year to year, so the "quiet" window is really the day before the rush and the day it ends. Flights and hotels in the first and last 48 hours cost the most and sell out first; the calmest strategy is to be already where you want to be when the holiday starts, rather than travelling into it. And note that big cities empty out while the famous sights stay packed — the trick is to use the calm infrastructure without expecting the attractions to be calm too.</p>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-8 mb-12 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 In This Guide</h3>
+      <ul class="space-y-3">
+        <li><a href="#how-holidays-work" class="text-blue-600 hover:underline">🗓️ How do China's holidays actually work?</a></li>
+        <li><a href="#calendar" class="text-blue-600 hover:underline">📅 2027 China Public Holidays Calendar</a></li>
+        <li><a href="#why-crowds" class="text-blue-600 hover:underline">👥 Why do Spring Festival crowds get so extreme?</a></li>
+        <li><a href="#prices" class="text-blue-600 hover:underline">💸 What do the two Golden Weeks do to prices?</a></li>
+        <li><a href="#survive" class="text-blue-600 hover:underline">🛡️ How Do You Survive China's Peak Season?</a></li>
+        <li><a href="#when-to-go" class="text-blue-600 hover:underline">🌤️ When Should You Actually Go?</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ Frequently Asked Questions</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="how-holidays-work" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🗓️ How do China's holidays actually work?</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">China's holidays fall into two kinds, and the difference matters for planning:</p>
+    <ul class="space-y-4 text-gray-700 mb-10">
+      <li><strong>Chinese New Year (Spring Festival)</strong> — the biggest holiday of the year and the one that moves around. It falls on the first day of the lunar new year, so the date drifts between <strong>late January and late February</strong>, landing on a different weekday every year. The government usually stitches weekends around it into a 7–9 day national break. This is the world's largest annual human migration: roughly <strong>9.5 billion cross-regional trips</strong> (including 540 million rail journeys and 95 million flights) are made inside China during the 40-day travel rush ("Chunyun") that surrounds it, according to official transport statistics.</li>
+      <li><strong>National Day Golden Week</strong> — always <strong>October 1–7</strong>, and sometimes it may be combined with the Mid-Autumn Festival, resulting in a holiday period from October 1–8.</li>
+      <li><strong>May Day (Labor Day)</strong> — May 1, expanded in recent years into a 5-day break with adjacent weekends. A smaller, domestic-heavy travel wave.</li>
+      <li><strong>Qingming (Tomb-Sweeping), Dragon Boat, and Mid-Autumn</strong> — three-day weekends tied to the lunar calendar; they create short domestic travel peaks, mostly within China.</li>
+    </ul>
+    <p class="text-gray-700 mb-12">The exact calendar is published by the State Council every year (usually announced in December), so always confirm the precise dates before you lock in flights.</p>
+
+    <h2 id="calendar" class="text-3xl font-bold text-gray-900 mb-6 mt-14">📅 2027 China Public Holidays Calendar (Key Dates for Travelers)</h2>
+    <p class="text-gray-600 italic mb-6">Expected 2027 public holidays and crowd impact (confirm final adjusted workdays once the State Council publishes the official notice in late 2026)</p>
+    <div class="overflow-x-auto mb-12 not-prose">
+      <table class="w-full text-left border-collapse bg-white rounded-xl overflow-hidden">
+        <caption class="text-sm text-gray-500 text-left mb-2">2027 Chinese public holiday core dates, typical break length, and travel impact for foreign visitors</caption>
+        <thead>
+          <tr class="bg-gray-50 text-gray-900">
+            <th class="p-3 border border-gray-200 text-sm font-bold">Holiday</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">2027 Core Date</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">Typical Break</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">Travel Impact for Foreigners</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 text-sm">
+          <tr><td class="p-3 border border-gray-200"><strong>New Year's Day</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">Jan 1, 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">1–3 days</td><td class="p-3 border border-gray-200">Low–Moderate — cities lively, trains manageable</td></tr>
+          <tr class="bg-red-50"><td class="p-3 border border-gray-200"><strong>Spring Festival (Chinese New Year)</strong></td><td class="p-3 border border-gray-200"><strong>Feb 6, 2027</strong> (Year of the Goat)</td><td class="p-3 border border-gray-200 whitespace-nowrap">~7–8 days (Feb 5–12)</td><td class="p-3 border border-gray-200"><strong>Extreme Peak</strong> — book flights/rail early or stay put in one city</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>Qingming Festival</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">Apr 5, 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">3 days</td><td class="p-3 border border-gray-200">Moderate — busy spring parks &amp; Yangtze Delta trains</td></tr>
+          <tr class="bg-orange-50"><td class="p-3 border border-gray-200"><strong>Labor Day (May Day)</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap"><strong>May 1, 2027</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">5 days (May 1–5)</td><td class="p-3 border border-gray-200"><strong>High Peak</strong> — domestic tourist rush at headline sights</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>Dragon Boat Festival</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">Jun 9, 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">3 days</td><td class="p-3 border border-gray-200">Moderate — short regional weekend crowds</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>Mid-Autumn Festival</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">Sep 15, 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">3 days</td><td class="p-3 border border-gray-200">Moderate — busy moon-viewing spots &amp; trains</td></tr>
+          <tr class="bg-red-50"><td class="p-3 border border-gray-200"><strong>National Day Golden Week</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap"><strong>Oct 1–7, 2027</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">7 days</td><td class="p-3 border border-gray-200"><strong>Extreme Peak</strong> — worst crowding at famous attractions nationwide</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="why-crowds" class="text-3xl font-bold text-gray-900 mb-6 mt-14">👥 Why do Spring Festival crowds get so extreme?</h2>
+    <p class="text-gray-700 mb-4">Here is the comparison that makes those numbers land. Spring Festival is to China what Christmas is to Europe and North America: the most important day of the year for Chinese people to reunite with their families. People who have moved a thousand kilometres away for work will spend a full day travelling home for a single dinner, then turn around and go back.</p>
+    <p class="text-gray-700 mb-4">Now add scale. Hundreds of millions of people in China have left their hometowns to work or attend school elsewhere, and they all rush back home for this special holiday. It's as if every adult in the West who has ever left home were trying to fly back to celebrate Christmas Eve within the same three days—that would give you a rough idea of what the "Spring Festival travel rush" looks like.</p>
+    <p class="text-gray-700 mb-4">Two things stack on top of the family reunion itself:</p>
+    <ul class="space-y-3 text-gray-700 mb-6">
+      <li><strong>Everyone travels on the same days.</strong> The break is set nationally rather than chosen individually, so the rush compresses into roughly three days out and three days back.</li>
+      <li><strong>It is also a holiday for people who never left.</strong> Families already living at home travel for pleasure too, so tourist cities stay full even after the homecoming wave has passed.</li>
+    </ul>
+    <p class="text-gray-700 mb-4">This is why the pattern looks nothing like a Western holiday season. It is not that attractions are somewhat busier; it is that the entire national transport system runs at capacity for two solid weeks.</p>
+    <p class="text-gray-700 mb-12">There is a genuine upside if you do come during this window. For the first two or three days of the break, Beijing and Shanghai empty out: many family-run restaurants and shops close, but the tourist sites are briefly quiet. During the Chinese New Year, different regions have their own unique customs—such as the "God Processions" in the south and the "temple fairs" in the north—and you can come and join in the festive fun that's unique to this time of year.</p>
+
+    <h2 id="prices" class="text-3xl font-bold text-gray-900 mb-6 mt-14">💸 What do the two Golden Weeks do to prices?</h2>
+    <p class="text-gray-700 mb-4">Put simply, the Spring Festival sets the price ceiling for the entire year. During the actual break:</p>
+    <ul class="space-y-3 text-gray-700 mb-6">
+      <li><strong>Domestic flights</strong> commonly run 2–3x the shoulder-season fare</li>
+      <li><strong>High-speed rail tickets</strong> on all trains departing from major cities sell out as soon as tickets go on sale</li>
+      <li><strong>Hotels</strong> in first-tier cities and tourist towns are booked solid or priced at premium rates</li>
+      <li><strong>Top attractions</strong> (Forbidden City, Great Wall, West Lake) operate at maximum capacity with long queues</li>
+    </ul>
+    <p class="text-gray-700 mb-12">National Day Golden Week is a smaller version of the same story: domestic tourists flood the same 10–20 famous destinations, so the crowds concentrate hard. May Day sits somewhere in between.</p>
+
+    <h2 id="survive" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🛡️ How Do You Survive China's Peak Season?</h2>
+    <p class="text-gray-700 mb-8">If your dates are locked into one of these windows, do not panic — you can still make it work. You just need to adjust your strategy in four specific ways.</p>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">1. Lock down transport early, and know which tool solves which problem.</h3>
+    <p class="text-gray-700 mb-6">Flights and high-speed rail behave very differently during peak season, and picking the wrong one for the wrong reason wastes money.</p>
+    <div class="overflow-x-auto mb-6 not-prose">
+      <table class="w-full text-left border-collapse bg-white rounded-xl overflow-hidden">
+        <caption class="text-sm text-gray-500 text-left mb-2">High-speed rail vs flights during China's peak season: price, availability, and what to do</caption>
+        <thead>
+          <tr class="bg-gray-50 text-gray-900">
+            <th class="p-3 border border-gray-200 text-sm font-bold">Factor</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">High-Speed Rail</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">Flights</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 text-sm">
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">Price</td>
+            <td class="p-3 border border-gray-200">Fixed — a Beijing–Shanghai second-class ticket costs the same in February as it does in July</td>
+            <td class="p-3 border border-gray-200">Surges 2–3x during Golden Weeks</td>
+          </tr>
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">Availability</td>
+            <td class="p-3 border border-gray-200">The real bottleneck. Popular routes sell out within hours of going on sale (15 days ahead)</td>
+            <td class="p-3 border border-gray-200">Seats usually exist if you are willing to pay</td>
+          </tr>
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">Your best move</td>
+            <td class="p-3 border border-gray-200">Set a calendar alert for the exact moment tickets go on sale, then put yourself on the official <strong>waitlist (候补)</strong> immediately — it has priority over new bookings when cancellations come through</td>
+            <td class="p-3 border border-gray-200">Book the moment you confirm your dates. If prices look insane, check nearby airports or split your ticket into two one-ways (sometimes cheaper than a round-trip during peaks)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-gray-700 mb-4">The rail waitlist system is the single most underused tool by foreign travellers. It is built into the official 12306 app and website, and it works: cancelled tickets are automatically allocated to waitlisted users before they go back on sale. Put yourself on the list for every train time you could possibly take, not just your first choice.</p>
+    <p class="text-gray-700 mb-4">If you would rather skip 12306's passport setup or pre-book before the 15-day window opens, <a href="https://www.trip.com/trains/china/?locale=en-XX&curr=USD&Allianceid=9227653&SID=323956697&trip_sub1=china-public-holidays" rel="nofollow sponsored noopener" target="_blank" class="text-blue-600 hover:underline font-medium">Trip.com's China train booking</a> accepts international cards and queues your ticket automatically when sales open.</p>
+    <p class="text-gray-700 mb-4">See our <a href="/en/transport/high-speed-rail/" class="text-blue-600 hover:underline">step-by-step guide to booking and riding China's high-speed rail</a> for the full booking flow.</p>
+    <div class="bg-blue-50 border-l-4 border-blue-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-gray-800"><strong>Need help booking?</strong> Email <a href="mailto:hello@chinastarterhub.com?subject=12306%20booking%20help" class="text-blue-700 underline">hello@chinastarterhub.com</a> with your route and dates — we'll walk you through the 12306 booking.</p>
+    </div>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">2. Pick the right kind of city.</h3>
+    <ul class="space-y-4 text-gray-700 mb-10">
+      <li><strong>Cities that working professionals leave.</strong> Beijing, Shanghai, Guangzhou, and Shenzhen empty out noticeably in the first 2–3 days of the break because millions of residents travel home to other provinces. Streets feel calmer, restaurants that usually need reservations walk in, and <a href="/en/payment/payment-guide/" class="text-blue-600 hover:underline">payment apps</a> and <a href="/en/transport/transport-guide/" class="text-blue-600 hover:underline">transport</a> run smoother with less load. The catch: the famous sights inside these cities (the Great Wall, the Bund, Canton Tower) remain packed because tourists from elsewhere fill the gap. Use the quieter city infrastructure (hotels, food, getting around) to your advantage, but still arrive at major attractions at opening time.</li>
+      <li><strong>Cities whose own peak season is not now.</strong> This is the most reliable filter of all. Beach cities like Qingdao and Dalian go quiet in winter: the promenades, seafood, and colonial-era architecture are all still there, you just cannot swim.</li>
+      <li><strong>Mid-tier regional capitals with real sights but no tourist fame.</strong> Taiyuan (Jinci Temple), Jinan (Baotu Spring — a natural spring that holds a steady 18°C all year, so it never freezes and visibly steams on cold days, one of the city's signature winter sights), and Guiyang (gateway to the Huangguoshu Waterfall) get modest domestic traffic rather than holiday crowds.</li>
+      <li><strong>The counterintuitive play: stay put in a first-tier city during the homecoming wave.</strong> If your trip overlaps the 3 days before Spring Festival or the first 2 days of National Day, being in Beijing or Shanghai means you get unusually light street crowds plus full restaurant/hotel availability. Plan your big sightseeing for the tail end of the break when the return wave has not yet arrived.</li>
+    </ul>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">3. Time your sightseeing around the crowd rhythm, not just the opening hour.</h3>
+    <p class="text-gray-700 mb-4">"Arrive early" is correct but incomplete. The crowd pattern inside a single day looks like this:</p>
+    <ul class="space-y-3 text-gray-700 mb-10">
+      <li><strong>First 60–90 minutes after opening:</strong> 30–40% of peak capacity. This is your window for the one or two headline sights that matter most to you.</li>
+      <li><strong>Mid-morning to mid-afternoon:</strong> Full capacity. Queues for ticket checks, security, and popular photo spots can run 45–90 minutes.</li>
+      <li><strong>Last 2 hours before closing:</strong> A second mini-dip. Group tours start filing out around 15:00–16:00 to make dinner reservations or catch trains. If you have the energy for a late afternoon round, you will find significantly thinner crowds than midday.</li>
+    </ul>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">4. Book accommodation with a cancellation policy.</h3>
+    <p class="text-gray-700 mb-4">Hotel prices in tourist towns can double or triple during Golden Weeks, and the cheapest rooms vanish first. Book as soon as your dates are set, but choose properties that offer free cancellation up to 24–48 hours before check-in — you can filter directly for free-cancellation, foreign-guest-friendly stays on <a href="https://www.trip.com/hotels/?locale=en-XX&curr=USD&Allianceid=9227653&SID=323956697&trip_sub1=china-public-holidays" rel="nofollow sponsored noopener" target="_blank" class="text-blue-600 hover:underline font-medium">Trip.com Hotels</a>. Two reasons: prices sometimes dip slightly in the final 48 hours as hotels try to fill last-minute gaps, and your train or flight plans may shift if waitlists come through unexpectedly.</p>
+    <p class="text-gray-700 mb-12">Getting the total right matters more than any single booking — our <a href="/en/payment/china-travel-budget/" class="text-blue-600 hover:underline">full budget breakdown for a trip to China</a> covers what a peak-week trip actually costs.</p>
+
+    <h2 id="when-to-go" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🌤️ When Should You Actually Go?</h2>
+    <p class="text-gray-700 mb-4">The sweet spots for foreign visitors are:</p>
+    <ul class="space-y-3 text-gray-700 mb-12">
+      <li><strong>Late March to early April</strong> (before Qingming): spring weather, peach blossoms, moderate crowds</li>
+      <li><strong>Late April</strong> (between Qingming and May Day): the calm before the storm</li>
+      <li><strong>Late May to mid-June</strong>: pleasant temperatures, low crowds</li>
+      <li><strong>September</strong> (after Mid-Autumn, before Golden Week): the best month for most of China</li>
+      <li><strong>November</strong>: autumn colors, cheap flights, quiet attractions</li>
+    </ul>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-14">❓ Frequently Asked Questions</h2>
+    <div class="space-y-6 mb-12">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">Do Chinese public holidays fall on the same dates every year?</h3>
+        <p class="text-gray-700">No. The dates follow the lunar calendar and the State Council publishes them annually. The Spring Festival and National Day Golden Week (Oct 1–7) are the two fixed points that dominate any trip planning.</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">Which holidays should I avoid travelling in China?</h3>
+        <p class="text-gray-700">The Spring Festival and National Day Golden Week are the two biggest travel peaks of the year, with a smaller wave around May Day. In those weeks flights run 2–3× normal prices and the headline sights are at their busiest.</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">Can I still travel in China during Golden Week?</h3>
+        <p class="text-gray-700">Yes, if your dates are locked in. Book transport and hotels first, move on the shoulder days either side of the holiday, and put the headline sights at the start or end of the trip rather than the middle.</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">What are "adjusted workdays" (调休) in China?</h3>
+        <p class="text-gray-700">To stitch regular weekends into 5-to-8-day national breaks, the State Council designates specific Saturdays or Sundays before or after a holiday as official working days ("make-up workdays"). For travelers, this is useful to know: major attractions are quieter on those days than on normal weekends, though city metros see regular weekday rush-hour crowds.</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">Are restaurants, shops, and attractions closed during Chinese New Year?</h3>
+        <p class="text-gray-700">No — malls, chain restaurants, hotels, and most major sights in big cities stay open. Small family-run restaurants often close on Lunar New Year's Eve and the morning of Day 1, and some major museums (such as the <a href="/en/cities/forbidden-city/" class="text-blue-600 hover:underline">Forbidden City</a>) close on New Year's Eve, so always check exact holiday opening hours in advance.</p>
+      </div>
+    </div>
+
+    <ConsultingCTA lang="en" />
+
+    <div class="border-t border-gray-100 pt-8 mt-8 not-prose">
+      <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5">
+        <div class="flex items-center justify-between gap-4 flex-wrap">
+          <h3 class="text-sm font-bold text-gray-900">📚 Next Reads</h3>
+          <div class="flex flex-wrap gap-2">
+            <a href="/en/transport/high-speed-rail/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              🚄 How to Book China High-Speed Rail
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+            <a href="/en/payment/china-travel-budget/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              💰 Trip to China Cost — Full Budget Breakdown
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+            <a href="/en/visa/visa-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              🛂 China Visa &amp; Entry Guide
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-10 pt-6 border-t border-gray-100">
+      <h3 class="text-sm font-bold text-gray-500 uppercase tracking-wide mb-2">Sources</h3>
+      <ul class="text-sm text-gray-600 space-y-1">
+        <li>State Council (gov.cn) — 2026 Chunyun press briefing: <a href="https://www.gov.cn/zhengce/202601/content_7056557.htm" class="text-blue-600 hover:underline" target="_blank" rel="noopener">gov.cn</a></li>
+        <li>China Railway 12306 — official waitlist (候补购票) FAQ: <a href="https://kyfw.12306.cn/otn/gonggao/alternate.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">12306.cn</a></li>
+        <li>CCTV News — Ministry of Transport 2026 Chunyun briefing: <a href="https://news.cctv.com/2026/01/31/ARTIBXHeCcjtaCQpElRO11nU260131.shtml" class="text-blue-600 hover:underline" target="_blank" rel="noopener">news.cctv.com</a></li>
+        <li>Guangming Daily — "Setting Off! A Thousand Miles Homeward for Reunion" (Feb 5, 2026): <a href="https://news.gmw.cn/2026-02/05/content_38578952.htm" class="text-blue-600 hover:underline" target="_blank" rel="noopener">news.gmw.cn</a></li>
+      </ul>
+    </section>
+  </article>
+
+  <FAQPage items={faqs} />
+</Layout>

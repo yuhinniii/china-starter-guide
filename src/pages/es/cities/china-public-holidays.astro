@@ -1,0 +1,271 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = "Festivos en China 2026–2027: guía para sobrevivir a la Semana Dorada";
+const description = "Fechas de los festivos en China 2026–2027 (Año Nuevo Chino el 6 de febrero de 2027 y Semana Dorada del 1 al 7 de octubre), subida real de precios, trucos para la lista de espera de 12306 y ciudades más tranquilas.";
+
+const faqs = [
+  {
+    question: "¿Los festivos en China caen en las mismas fechas cada año?",
+    answer: "No. Se rigen por el calendario lunar y el Consejo de Estado publica las fechas oficiales cada año. La Fiesta de la Primavera y la Semana Dorada del Día Nacional (del 1 al 7 de octubre) son las dos citas fijas que condicionan cualquier viaje."
+  },
+  {
+    question: "¿Qué festivos conviene evitar al viajar a China?",
+    answer: "La Fiesta de la Primavera y la Semana Dorada del Día Nacional son los dos grandes picos de viajes del año, seguidos de una oleada menor en torno al 1 de mayo. En esas semanas los vuelos cuestan el doble o el triple y los lugares más famosos están a rebosar."
+  },
+  {
+    question: "¿Se puede viajar igualmente por China durante la Semana Dorada?",
+    answer: "Sí, si tus fechas son inamovibles. Reserva primero transporte y hoteles, desplázate en los días de margen antes y después del festivo y deja los monumentos imprescindibles para el principio o el final del viaje, nunca para los días centrales."
+  },
+  {
+    question: "¿Qué son los «días laborables de ajuste» (调休) en China?",
+    answer: "Para enlazar los fines de semana normales y formar puentes nacionales de entre 5 y 8 días, el Consejo de Estado declara laborables determinados sábados o domingos anteriores o posteriores al festivo. Para el viajero es un dato útil: esos días las atracciones turísticas están más despejadas que un fin de semana habitual, aunque el metro vuelve a tener la hora punta de cualquier día laborable."
+  },
+  {
+    question: "¿Cierran los restaurantes, tiendas y monumentos durante el Año Nuevo Chino?",
+    answer: "No: los centros comerciales, las cadenas de restaurantes, los hoteles y la mayoría de los grandes atractivos de las ciudades principales siguen abiertos. Los pequeños negocios familiares suelen cerrar en Nochevieja lunar y la mañana del primer día, y algunos grandes museos (como la Ciudad Prohibida) cierran en Nochevieja, así que conviene comprobar los horarios festivos con antelación."
+  }
+];
+---
+
+<Layout title={title} description={description} lang="es" type="Article">
+  <nav class="mb-8 not-prose">
+    <a href="/es/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group">
+      <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+      </svg>
+      Volver a Guías de Ciudades
+    </a>
+  </nav>
+
+  <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">🎏 Festivos nacionales</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">Festivos en China y Semanas Doradas: las fechas cambian, las multitudes no</h1>
+      <p class="text-xl text-gray-600 mb-6">Fechas de los festivos en China 2026–2027 (Año Nuevo Chino el 6 de febrero de 2027 y Semana Dorada del 1 al 7 de octubre), subida real de precios, trucos para la lista de espera de 12306 y ciudades más tranquilas.</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 Última actualización: noviembre de 2026</span>
+        <span>⏱️ 10 min de lectura</span>
+      </div>
+    </header>
+
+    <img
+      src="/images/china-public-holidays/spring-festival-fireworks.webp"
+      alt="Dos niños chinos con abrigos de invierno sonriendo con bengalas encendidas en un callejón iluminado por farolillos bajo los fuegos artificiales del Año Nuevo Chino"
+      width="1000"
+      height="750"
+      class="w-full rounded-2xl mb-10 not-prose"
+    />
+
+    <div class="bg-gradient-to-r from-red-50 to-orange-50 border-l-4 border-red-500 rounded-r-2xl p-8 mb-12 not-prose">
+      <h2 class="text-2xl font-bold text-red-900 mb-4">⚡ Respuesta rápida</h2>
+      <p class="text-lg leading-relaxed text-gray-700">China tiene dos grandes picos de desplazamientos al año — la Fiesta de la Primavera (Año Nuevo Chino, 6 de febrero de 2027) y la Semana Dorada del Día Nacional (del 1 al 7 de octubre) — además de una oleada más corta de 5 días por el Día del Trabajo. Las fechas exactas varían cada año, pero el resultado se repite siempre: los vuelos suben al doble o al triple, los billetes de tren vuelan en cuestión de horas y los monumentos más famosos alcanzan su aforo máximo.</p>
+    </div>
+
+    <div class="bg-yellow-50 border-l-4 border-yellow-400 rounded-r-2xl p-6 mb-12 not-prose">
+      <p class="text-lg leading-relaxed text-yellow-900"><strong>La versión honesta:</strong> no puedes esquivar del todo la temporada pico, solo moverte a favor de la corriente. El calendario lo fija el Consejo de Estado y cambia cada año, así que el único respiro real es el día previo a la estampida y el día en que termina. Los vuelos y hoteles de las primeras y últimas 48 horas son los más caros y los primeros en agotarse; la jugada más sensata es estar ya en tu destino cuando arranque el festivo, en lugar de desplazarte justo ese día. Y ten presente una paradoja: las grandes ciudades se vacían mientras sus monumentos estrella siguen abarrotados. La clave está en aprovechar esa infraestructura más despejada sin esperar que las atracciones también estén vacías.</p>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-8 mb-12 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 En esta guía</h3>
+      <ul class="space-y-3">
+        <li><a href="#how-holidays-work" class="text-blue-600 hover:underline">🗓️ ¿Cómo funcionan realmente los festivos en China?</a></li>
+        <li><a href="#calendar" class="text-blue-600 hover:underline">📅 Calendario de festivos en China 2027</a></li>
+        <li><a href="#why-crowds" class="text-blue-600 hover:underline">👥 ¿Por qué son tan extremas las multitudes en el Año Nuevo Chino?</a></li>
+        <li><a href="#prices" class="text-blue-600 hover:underline">💸 ¿Cómo afectan las dos Semanas Doradas a los precios?</a></li>
+        <li><a href="#survive" class="text-blue-600 hover:underline">🛡️ ¿Cómo sobrevivir a la temporada pico en China?</a></li>
+        <li><a href="#when-to-go" class="text-blue-600 hover:underline">🌤️ ¿Cuándo conviene ir de verdad?</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ Preguntas frecuentes</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="how-holidays-work" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🗓️ ¿Cómo funcionan realmente los festivos en China?</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">Los festivos chinos se dividen en dos categorías, y entender la diferencia ahorra muchos quebraderos de cabeza al planificar:</p>
+    <ul class="space-y-4 text-gray-700 mb-10">
+      <li><strong>Año Nuevo Chino (Fiesta de la Primavera)</strong> — el mayor festivo del país y el que se mueve en el calendario. Cae el primer día del año nuevo lunar, por lo que oscila entre <strong>finales de enero y finales de febrero</strong> y cambia de día de la semana cada año. El gobierno suele enlazar los fines de semana adyacentes para crear un descanso nacional de 7 a 9 días. Es la mayor migración humana anual del planeta: durante los 40 días de éxodo («Chunyun») que la rodean se registran unos <strong>9.500 millones de desplazamientos interregionales</strong> dentro de China (incluidos 540 millones de viajes en tren y 95 millones en avión), según las estadísticas oficiales de transporte.</li>
+      <li><strong>Semana Dorada del Día Nacional</strong> — siempre del <strong>1 al 7 de octubre</strong>, y en los años en que coincide con el Festival del Medio Otoño se alarga del 1 al 8 de octubre.</li>
+      <li><strong>Día del Trabajo (1 de mayo)</strong> — ampliado en los últimos años a un puente de 5 días combinando fines de semana. Genera una oleada más contenida, sobre todo de turismo nacional.</li>
+      <li><strong>Qingming (Día de los Difuntos), Festival del Bote del Dragón y Medio Otoño</strong> — puentes de tres días ligados al calendario lunar; provocan picos breves de escapadas internas.</li>
+    </ul>
+    <p class="text-gray-700 mb-12">El Consejo de Estado publica el calendario definitivo cada año (normalmente en diciembre), así que confirma siempre las fechas exactas antes de emitir tus vuelos.</p>
+
+    <h2 id="calendar" class="text-3xl font-bold text-gray-900 mb-6 mt-14">📅 Calendario de festivos en China 2027 (fechas clave para viajeros)</h2>
+    <p class="text-gray-600 italic mb-6">Festivos previstos para 2027 e impacto en las multitudes (confirma los días laborables compensatorios definitivos cuando el Consejo de Estado publique el aviso oficial a finales de 2026)</p>
+    <div class="overflow-x-auto mb-12 not-prose">
+      <table class="w-full text-left border-collapse bg-white rounded-xl overflow-hidden">
+        <caption class="text-sm text-gray-500 text-left mb-2">Fechas clave de los festivos chinos de 2027, duración habitual del puente e impacto para viajeros extranjeros</caption>
+        <thead>
+          <tr class="bg-gray-50 text-gray-900">
+            <th class="p-3 border border-gray-200 text-sm font-bold">Festivo</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">Fecha clave 2027</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">Duración habitual</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">Impacto para extranjeros</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 text-sm">
+          <tr><td class="p-3 border border-gray-200"><strong>Año Nuevo</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">1 ene 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">1–3 días</td><td class="p-3 border border-gray-200">Bajo–Moderado — ciudades animadas, trenes manejables</td></tr>
+          <tr class="bg-red-50"><td class="p-3 border border-gray-200"><strong>Fiesta de la Primavera (Año Nuevo Chino)</strong></td><td class="p-3 border border-gray-200"><strong>6 feb 2027</strong> (Año de la Cabra)</td><td class="p-3 border border-gray-200 whitespace-nowrap">~7–8 días (5–12 feb)</td><td class="p-3 border border-gray-200"><strong>Pico extremo</strong> — reserva vuelos y trenes pronto o quédate en una sola ciudad</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>Festival Qingming</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">5 abr 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">3 días</td><td class="p-3 border border-gray-200">Moderado — parques primaverales llenos y mucha demanda de trenes en el delta del Yangtsé</td></tr>
+          <tr class="bg-orange-50"><td class="p-3 border border-gray-200"><strong>Día del Trabajo (1 de mayo)</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap"><strong>1 may 2027</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">5 días (1–5 may)</td><td class="p-3 border border-gray-200"><strong>Pico alto</strong> — avalancha de turismo nacional en los lugares más conocidos</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>Festival del Bote del Dragón</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">9 jun 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">3 días</td><td class="p-3 border border-gray-200">Moderado — escapadas regionales de fin de semana</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>Festival del Medio Otoño</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">15 sep 2027</td><td class="p-3 border border-gray-200 whitespace-nowrap">3 días</td><td class="p-3 border border-gray-200">Moderado — trenes llenos y zonas clásicas para ver la luna muy concurridas</td></tr>
+          <tr class="bg-red-50"><td class="p-3 border border-gray-200"><strong>Semana Dorada del Día Nacional</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap"><strong>1–7 oct 2027</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">7 días</td><td class="p-3 border border-gray-200"><strong>Pico extremo</strong> — las mayores aglomeraciones del año en monumentos de todo el país</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="why-crowds" class="text-3xl font-bold text-gray-900 mb-6 mt-14">👥 ¿Por qué son tan extremas las multitudes en el Año Nuevo Chino?</h2>
+    <p class="text-gray-700 mb-4">Para hacerse una idea real de esas cifras, basta una comparación. La Fiesta de la Primavera es para China lo que la Navidad para Europa o Norteamérica: la fecha más importante del año para reunirse con la familia. Quienes viven a mil kilómetros de su ciudad por trabajo pasan un día entero de viaje para llegar a una sola cena, y pocos días después hacen el camino inverso.</p>
+    <p class="text-gray-700 mb-4">Ahora súmale la escala. Cientos de millones de chinos han dejado su lugar de origen para trabajar o estudiar en otra provincia, y todos emprenden el regreso al mismo tiempo. Imagina que cada adulto en Occidente que alguna vez se mudó de casa intentara volar de vuelta para cenar en Nochebuena en un margen de tres días: así es, a grandes rasgos, el éxodo de la Fiesta de la Primavera.</p>
+    <p class="text-gray-700 mb-4">A esa reunión familiar se le suman dos factores:</p>
+    <ul class="space-y-3 text-gray-700 mb-6">
+      <li><strong>Todo el país se mueve los mismos días.</strong> Al ser un descanso fijado a escala nacional y no elegido de forma individual, la salida se concentra en unos tres días y el regreso en otros tres.</li>
+      <li><strong>Quienes ya viven en su ciudad también aprovechan para viajar.</strong> Muchas familias hacen turismo interno durante el puente, así que las ciudades turísticas siguen llenas incluso cuando ya ha pasado la gran oleada de regreso a casa.</li>
+    </ul>
+    <p class="text-gray-700 mb-4">Por eso el fenómeno no se parece en nada a unas vacaciones occidentales. No es que los monumentos estén algo más llenos: es que toda la red nacional de transportes opera al límite de su capacidad durante dos semanas seguidas.</p>
+    <p class="text-gray-700 mb-12">Aun así, viajar en esas fechas tiene su cara positiva. Durante los dos o tres primeros días del festivo, Pekín y Shanghái se vacían: muchos negocios familiares cierran, pero las calles y algunos enclaves turísticos disfrutan de una calma poco habitual. Además, cada región celebra sus propias tradiciones —como las «procesiones de deidades» en el sur o las «ferias de templos» en el norte—, una oportunidad única de vivir de cerca el ambiente festivo de esta época.</p>
+
+    <h2 id="prices" class="text-3xl font-bold text-gray-900 mb-6 mt-14">💸 ¿Cómo afectan las dos Semanas Doradas a los precios?</h2>
+    <p class="text-gray-700 mb-4">Dicho sin rodeos, la Fiesta de la Primavera marca el techo de precios de todo el año. Durante el puente:</p>
+    <ul class="space-y-3 text-gray-700 mb-6">
+      <li><strong>Los vuelos domésticos</strong> suelen costar entre 2 y 3 veces la tarifa de temporada media</li>
+      <li><strong>Los billetes de tren de alta velocidad</strong> con salida desde las grandes ciudades se agotan nada más abrirse la venta</li>
+      <li><strong>Los hoteles</strong> en ciudades de primer nivel y localidades turísticas cuelgan el cartel de completo o disparan sus tarifas</li>
+      <li><strong>Los grandes monumentos</strong> (Ciudad Prohibida, Gran Muralla, Lago del Oeste) operan al máximo de aforo con colas largas</li>
+    </ul>
+    <p class="text-gray-700 mb-12">La Semana Dorada del Día Nacional reproduce el mismo guion a menor escala: el turismo interno se vuelca en los mismos 10 o 20 destinos icónicos, concentrando muchísimo las multitudes. El puente del 1 de mayo se queda en un punto intermedio.</p>
+
+    <h2 id="survive" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🛡️ ¿Cómo sobrevivir a la temporada pico en China?</h2>
+    <p class="text-gray-700 mb-8">Si tus fechas coinciden inevitablemente con uno de estos festivos, no hace falta cancelar el viaje: funciona bien si ajustas tu estrategia en cuatro frentes concretos.</p>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">1. Asegura el transporte cuanto antes y elige la herramienta adecuada.</h3>
+    <p class="text-gray-700 mb-6">Los vuelos y el tren de alta velocidad se comportan de formas opuestas en temporada alta, y equivocarse de opción cuesta dinero.</p>
+    <div class="overflow-x-auto mb-6 not-prose">
+      <table class="w-full text-left border-collapse bg-white rounded-xl overflow-hidden">
+        <caption class="text-sm text-gray-500 text-left mb-2">Tren de alta velocidad frente a vuelos en temporada alta en China: precio, disponibilidad y estrategia</caption>
+        <thead>
+          <tr class="bg-gray-50 text-gray-900">
+            <th class="p-3 border border-gray-200 text-sm font-bold">Factor</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">Tren de alta velocidad</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">Vuelos</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 text-sm">
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">Precio</td>
+            <td class="p-3 border border-gray-200">Fijo — un billete de segunda clase Pekín–Shanghái cuesta lo mismo en febrero que en julio</td>
+            <td class="p-3 border border-gray-200">Se multiplica por 2 o 3 durante las Semanas Doradas</td>
+          </tr>
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">Disponibilidad</td>
+            <td class="p-3 border border-gray-200">El verdadero cuello de botella. Las rutas populares se agotan en horas tras abrirse la venta (15 días antes)</td>
+            <td class="p-3 border border-gray-200">Casi siempre quedan plazas si estás dispuesto a pagar el sobreprecio</td>
+          </tr>
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">Tu mejor jugada</td>
+            <td class="p-3 border border-gray-200">Pon una alarma para el minuto exacto en que se abre la venta y apúntate enseguida a la <strong>lista de espera oficial (候补)</strong>: tiene prioridad sobre nuevas compras cuando entra una cancelación</td>
+            <td class="p-3 border border-gray-200">Reserva en cuanto tengas fechas cerradas. Si los precios parecen disparatados, revisa aeropuertos cercanos o divide el trayecto en dos billetes solo de ida (a veces sale más barato que ida y vuelta en pico)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-gray-700 mb-4">El sistema de lista de espera ferroviaria es la herramienta más infravalorada por los viajeros extranjeros. Viene integrado en la app y web oficial de 12306 y funciona de verdad: cualquier billete cancelado se asigna automáticamente a quienes están en espera antes de volver a salir a la venta. Apúntate a todos los horarios que te encajen, no solo a tu primera opción.</p>
+    <p class="text-gray-700 mb-4">Si prefieres ahorrarte la verificación de pasaporte en 12306 o dejar tu solicitud hecha antes de que se abra la ventana de 15 días, <a href="https://www.trip.com/trains/china/?locale=en-XX&curr=USD&Allianceid=9227653&SID=323956697&trip_sub1=china-public-holidays" rel="nofollow sponsored noopener" target="_blank" class="text-blue-600 hover:underline font-medium">la reserva de trenes en China de Trip.com</a> acepta tarjetas internacionales y pone tu billete en cola automáticamente en cuanto se abre la venta.</p>
+    <p class="text-gray-700 mb-4">Consulta nuestra <a href="/es/transport/high-speed-rail/" class="text-blue-600 hover:underline">guía paso a paso para reservar y viajar en tren de alta velocidad en China</a> si quieres ver todo el proceso.</p>
+    <div class="bg-blue-50 border-l-4 border-blue-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-gray-800"><strong>¿Necesitas ayuda para reservar?</strong> Escríbenos a <a href="mailto:hello@chinastarterhub.com?subject=12306%20booking%20help" class="text-blue-700 underline">hello@chinastarterhub.com</a> con tu ruta y fechas y te guiamos paso a paso en 12306.</p>
+    </div>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">2. Elige bien el tipo de ciudad.</h3>
+    <ul class="space-y-4 text-gray-700 mb-10">
+      <li><strong>Ciudades que los residentes abandonan.</strong> Pekín, Shanghái, Cantón y Shenzhen se vacían visiblemente los 2 o 3 primeros días del puente porque millones de trabajadores regresan a sus provincias. Las calles están más tranquilas, consigues mesa sin reserva en restaurantes que normalmente exigen espera y tanto las <a href="/es/payment/payment-guide/" class="text-blue-600 hover:underline">apps de pago</a> (Alipay, WeChat Pay) como el <a href="/es/transport/transport-guide/" class="text-blue-600 hover:underline">transporte urbano</a> van mucho más desahogados. La trampa: los iconos turísticos dentro de esas ciudades (la Gran Muralla, el Bund, la Torre de Cantón) siguen llenos por los visitantes de otras regiones. Aprovecha la calma de la ciudad en hoteles, comidas y traslados, pero llega a primera hora a los monumentos principales.</li>
+      <li><strong>Ciudades que están fuera de su propia temporada alta.</strong> Es el filtro más fiable. Destinos de costa como Qingdao o Dalian se quedan muy tranquilos en invierno: los paseos marítimos, el marisco y la arquitectura de época siguen ahí, simplemente no te bañarás en el mar.</li>
+      <li><strong>Capitales regionales de tamaño medio con mucho interés y poca fama turística.</strong> Taiyuan (Templo Jinci), Jinan (el manantial Baotu, que brota a 18 °C constantes todo el año, nunca se congela y desprende vapor visible en los días fríos, una de las estampas invernales de la ciudad) o Guiyang (puerta de entrada a la cascada de Huangguoshu) reciben un flujo moderado en lugar de avalanchas festivas.</li>
+      <li><strong>La jugada contraintuitiva: quédate quieto en una gran metrópoli durante el éxodo.</strong> Si tu viaje coincide con los 3 días previos al Año Nuevo Chino o los 2 primeros del Día Nacional, alojarte en Pekín o Shanghái te da calles sorprendentemente despejadas y plena disponibilidad hotelera y gastronómica. Deja las visitas grandes para la recta final del puente, justo antes de que arranque la operación retorno.</li>
+    </ul>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">3. Planifica las visitas según el ritmo de las multitudes, no solo la hora de apertura.</h3>
+    <p class="text-gray-700 mb-4">«Llega temprano» es un buen consejo, pero se queda corto. Así evoluciona la afluencia a lo largo del día:</p>
+    <ul class="space-y-3 text-gray-700 mb-10">
+      <li><strong>Los primeros 60–90 minutos tras la apertura:</strong> entre un 30 % y un 40 % del aforo pico. Es tu ventana para el monumento o dos que más te importan.</li>
+      <li><strong>De media mañana a media tarde:</strong> aforo completo. Las colas en taquillas, controles de seguridad y miradores fotográficos pueden llegar a 45–90 minutos.</li>
+      <li><strong>Las últimas 2 horas antes del cierre:</strong> un segundo respiro. Los grupos organizados empiezan a marcharse entre las 15:00 y las 16:00 para llegar a cenar o coger trenes. Si te quedan fuerzas al final de la tarde, encontrarás bastante menos gente que al mediodía.</li>
+    </ul>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">4. Reserva alojamiento con cancelación gratuita.</h3>
+    <p class="text-gray-700 mb-4">En localidades turísticas los hoteles duplican o triplican sus tarifas en Semana Dorada, y las habitaciones económicas son las primeras en desaparecer. Reserva en cuanto fijes tus fechas, pero elige alojamientos con cancelación gratuita hasta 24–48 horas antes de la llegada: puedes filtrar directamente hoteles con cancelación gratuita que aceptan huéspedes extranjeros en <a href="https://www.trip.com/hotels/?locale=en-XX&curr=USD&Allianceid=9227653&SID=323956697&trip_sub1=china-public-holidays" rel="nofollow sponsored noopener" target="_blank" class="text-blue-600 hover:underline font-medium">Trip.com Hoteles</a>. Hay dos motivos: a veces los precios bajan un poco en las últimas 48 horas cuando los hoteles intentan cubrir huecos, y tus trenes o vuelos pueden cambiar si se confirma una lista de espera de repente.</p>
+    <p class="text-gray-700 mb-12">Cuadrar el presupuesto total importa más que cualquier reserva suelta: nuestro <a href="/es/payment/china-travel-budget/" class="text-blue-600 hover:underline">desglose completo de cuánto cuesta viajar a China</a> detalla el coste real de una semana en temporada pico.</p>
+
+    <h2 id="when-to-go" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🌤️ ¿Cuándo conviene ir de verdad?</h2>
+    <p class="text-gray-700 mb-4">Las mejores ventanas del año para visitantes extranjeros son:</p>
+    <ul class="space-y-3 text-gray-700 mb-12">
+      <li><strong>Finales de marzo a principios de abril</strong> (antes de Qingming): tiempo primaveral, melocotoneros en flor y afluencia moderada</li>
+      <li><strong>Finales de abril</strong> (entre Qingming y el 1 de mayo): la calma antes de la tormenta</li>
+      <li><strong>Finales de mayo a mediados de junio</strong>: temperaturas agradables y poca masificación</li>
+      <li><strong>Septiembre</strong> (después del Medio Otoño y antes de la Semana Dorada): el mejor mes para casi toda China</li>
+      <li><strong>Noviembre</strong>: colores de otoño, vuelos baratos y monumentos tranquilos</li>
+    </ul>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-14">❓ Preguntas frecuentes</h2>
+    <div class="space-y-6 mb-12">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">¿Los festivos en China caen en las mismas fechas cada año?</h3>
+        <p class="text-gray-700">No. Se rigen por el calendario lunar y el Consejo de Estado publica las fechas oficiales cada año. La Fiesta de la Primavera y la Semana Dorada del Día Nacional (del 1 al 7 de octubre) son las dos citas fijas que condicionan cualquier viaje.</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">¿Qué festivos conviene evitar al viajar a China?</h3>
+        <p class="text-gray-700">La Fiesta de la Primavera y la Semana Dorada del Día Nacional son los dos grandes picos de viajes del año, seguidos de una oleada menor en torno al 1 de mayo. En esas semanas los vuelos cuestan el doble o el triple y los lugares más famosos están a rebosar.</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">¿Se puede viajar igualmente por China durante la Semana Dorada?</h3>
+        <p class="text-gray-700">Sí, si tus fechas son inamovibles. Reserva primero transporte y hoteles, desplázate en los días de margen antes y después del festivo y deja los monumentos imprescindibles para el principio o el final del viaje, nunca para los días centrales.</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">¿Qué son los «días laborables de ajuste» (调休) en China?</h3>
+        <p class="text-gray-700">Para enlazar los fines de semana normales y formar puentes nacionales de entre 5 y 8 días, el Consejo de Estado declara laborables determinados sábados o domingos anteriores o posteriores al festivo. Para el viajero es un dato útil: esos días las atracciones turísticas están más despejadas que un fin de semana habitual, aunque el metro vuelve a tener la hora punta de cualquier día laborable.</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">¿Cierran los restaurantes, tiendas y monumentos durante el Año Nuevo Chino?</h3>
+        <p class="text-gray-700">No: los centros comerciales, las cadenas de restaurantes, los hoteles y la mayoría de los grandes atractivos de las ciudades principales siguen abiertos. Los pequeños negocios familiares suelen cerrar en Nochevieja lunar y la mañana del primer día, y algunos grandes museos (como la <a href="/es/cities/forbidden-city/" class="text-blue-600 hover:underline">Ciudad Prohibida</a>) cierran en Nochevieja, así que conviene comprobar los horarios festivos con antelación.</p>
+      </div>
+    </div>
+
+    <ConsultingCTA lang="es" />
+
+    <div class="border-t border-gray-100 pt-8 mt-8 not-prose">
+      <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5">
+        <div class="flex items-center justify-between gap-4 flex-wrap">
+          <h3 class="text-sm font-bold text-gray-900">📚 Siguientes lecturas</h3>
+          <div class="flex flex-wrap gap-2">
+            <a href="/es/transport/high-speed-rail/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              🚄 Cómo reservar el tren de alta velocidad en China
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+            <a href="/es/payment/china-travel-budget/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              💰 Presupuesto para viajar a China — desglose completo
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+            <a href="/es/visa/visa-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              🛂 Guía de visado y entrada a China
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-10 pt-6 border-t border-gray-100">
+      <h3 class="text-sm font-bold text-gray-500 uppercase tracking-wide mb-2">Fuentes</h3>
+      <ul class="text-sm text-gray-600 space-y-1">
+        <li>Consejo de Estado (gov.cn) — rueda de prensa sobre el Chunyun 2026: <a href="https://www.gov.cn/zhengce/202601/content_7056557.htm" class="text-blue-600 hover:underline" target="_blank" rel="noopener">gov.cn</a></li>
+        <li>China Railway 12306 — preguntas frecuentes oficiales de la lista de espera (候补购票): <a href="https://kyfw.12306.cn/otn/gonggao/alternate.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">12306.cn</a></li>
+        <li>CCTV News — informe del Ministerio de Transporte sobre el Chunyun 2026: <a href="https://news.cctv.com/2026/01/31/ARTIBXHeCcjtaCQpElRO11nU260131.shtml" class="text-blue-600 hover:underline" target="_blank" rel="noopener">news.cctv.com</a></li>
+        <li>Guangming Daily — «¡En marcha! Mil millas de regreso a casa para reunirse» (5 de febrero de 2026): <a href="https://news.gmw.cn/2026-02/05/content_38578952.htm" class="text-blue-600 hover:underline" target="_blank" rel="noopener">news.gmw.cn</a></li>
+      </ul>
+    </section>
+  </article>
+
+  <FAQPage items={faqs} />
+</Layout>

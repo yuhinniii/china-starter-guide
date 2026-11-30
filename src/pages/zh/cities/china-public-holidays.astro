@@ -1,0 +1,271 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = "2026–2027中国法定节假日日历：春节与国庆黄金周避坑指南";
+const description = "2026–2027年中国法定节假日日期（2027年春节2月6日、国庆10月1–7日）、旺季机酒涨价实况、12306候补抢票技巧，以及节假日人少的错峰城市推荐。";
+
+const faqs = [
+  {
+    question: "中国的法定节假日每年日期都一样吗？",
+    answer: "不一样。大部分传统节日按农历推算，具体放假和调休安排由国务院每年年底统一公布。规划行程时，最需要盯紧的是春节和国庆黄金周（10月1日—7日）这两大固定高峰。"
+  },
+  {
+    question: "去中国旅游最应该避开哪些节假日？",
+    answer: "春节和国庆黄金周是全年规模最大的两次出行高峰，五一劳动节则紧随其后。这几个时间段内，国内机票普遍涨到平时的2至3倍，热门景点也会全天饱和。"
+  },
+  {
+    question: "如果只能在黄金周期间来中国，还能玩吗？",
+    answer: "可以，只要策略调整到位。先锁死大交通和酒店，尽量把跨城移动安排在假期前后的边缘日期，热门景点则放在行程最前面或最后面，避开假期中段的人流顶峰。"
+  },
+  {
+    question: "中国的“调休”是什么意思？",
+    answer: "为了把普通周末和法定假日拼成5到8天的长假，国务院会把假期前后的某些周六或周日指定为正常工作日（即“调休补班日”）。对游客来说，调休补班日反而比普通周末更适合逛景点，不过市区地铁仍会有正常的早晚通勤高峰。"
+  },
+  {
+    question: "春节期间中国的餐厅、商场和景点会关门吗？",
+    answer: "不会全关——大城市的商场、连锁餐厅、酒店和绝大多数知名景点都会照常营业。不过不少家庭经营的小餐馆会在除夕和大年初一上午歇业，部分大型博物馆（如故宫）除夕当天也会闭馆，出发前务必核对各景点的春节开放时间。"
+  }
+];
+---
+
+<Layout title={title} description={description} lang="zh" type="Article">
+  <nav class="mb-8 not-prose">
+    <a href="/zh/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group">
+      <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+      </svg>
+      返回城市指南
+    </a>
+  </nav>
+
+  <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">🎏 法定节假日</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">中国法定节假日与黄金周：日期年年变，人潮从不缺席</h1>
+      <p class="text-xl text-gray-600 mb-6">2026–2027年中国法定节假日日期（2027年春节2月6日、国庆10月1–7日）、旺季机酒涨价实况、12306候补抢票技巧，以及节假日人少的错峰城市推荐。</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 最后更新：2026年11月</span>
+        <span>⏱️ 阅读约需 10 分钟</span>
+      </div>
+    </header>
+
+    <img
+      src="/images/china-public-holidays/spring-festival-fireworks.webp"
+      alt="两个穿着冬装的中国孩子在挂满灯笼的胡同院落里笑着挥舞仙女棒，夜空中绽放着春节烟花"
+      width="1000"
+      height="750"
+      class="w-full rounded-2xl mb-10 not-prose"
+    />
+
+    <div class="bg-gradient-to-r from-red-50 to-orange-50 border-l-4 border-red-500 rounded-r-2xl p-8 mb-12 not-prose">
+      <h2 class="text-2xl font-bold text-red-900 mb-4">⚡ 核心速览</h2>
+      <p class="text-lg leading-relaxed text-gray-700">中国每年有两次超大规模出行高峰——春节（2027年为2月6日）和国庆黄金周（10月1日—7日），外加五一前后一波5天的小高峰。每年具体放假日期都会微调，但体感几乎不变：机票涨到平时的2—3倍，高铁票开售几小时即空，热门景点全天限流排队。</p>
+    </div>
+
+    <div class="bg-yellow-50 border-l-4 border-yellow-400 rounded-r-2xl p-6 mb-12 not-prose">
+      <p class="text-lg leading-relaxed text-yellow-900"><strong>说句实在话：</strong>高峰期你是躲不掉的，只能顺着人流节奏错开走。放假日期由国务院统一划定，每年都不太一样，真正相对安静的窗口其实只有“高峰前一天”和“假期最后一天”。节前节后的48小时机票和酒店最贵、也最先售罄；最稳妥的办法，是在假期开始前就已经到达目的地，而不是踩着点往里赶。另外，大城市市区在假期里会明显变空，但知名景点照样人山人海——聪明的玩法是享受顺畅的城市交通和餐饮，别指望热门景区也能清净。</p>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-8 mb-12 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 本文目录</h3>
+      <ul class="space-y-3">
+        <li><a href="#how-holidays-work" class="text-blue-600 hover:underline">🗓️ 中国的节假日到底是怎么安排的？</a></li>
+        <li><a href="#calendar" class="text-blue-600 hover:underline">📅 2027年中国法定节假日日历</a></li>
+        <li><a href="#why-crowds" class="text-blue-600 hover:underline">👥 为什么春节人流会夸张到这种程度？</a></li>
+        <li><a href="#prices" class="text-blue-600 hover:underline">💸 两大黄金周对物价和机酒的影响有多大？</a></li>
+        <li><a href="#survive" class="text-blue-600 hover:underline">🛡️ 撞上中国旅游旺季，怎么玩才不崩？</a></li>
+        <li><a href="#when-to-go" class="text-blue-600 hover:underline">🌤️ 一年里什么时候去中国最舒服？</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ 常见问题解答</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="how-holidays-work" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🗓️ 中国的节假日到底是怎么安排的？</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">中国的公共假期主要分几类，排行程前一定要分清它们的体量差别：</p>
+    <ul class="space-y-4 text-gray-700 mb-10">
+      <li><strong>春节（农历新年）</strong>——全年最重磅、日期每年都会变动的节日。正月初一落在<strong>1月下旬到2月下旬</strong>之间，每年对应的星期几都不同，官方通常会结合前后周末调休成7—9天长假。这也带来了全球规模最大的年度人口迁徙：根据官方交通统计，围绕春节前后40天的“春运”期间，全社会跨区域人员流动量高达约<strong>95亿人次</strong>（其中铁路约5.4亿人次、民航约9500万人次）。</li>
+      <li><strong>国庆黄金周</strong>——固定在<strong>10月1日—7日</strong>；如果恰逢中秋节临近，有时会合并连休，变成10月1日—8日的8天长假。</li>
+      <li><strong>五一劳动节</strong>——5月1日，近年来通常会结合周末调休拼成5天小长假，以国内短途及跨省出游为主，热度仅次于春节和国庆。</li>
+      <li><strong>清明节、端午节、中秋节</strong>——均按农历计算，通常放假3天，主要引发省内及周边地区的短途出行小高峰。</li>
+    </ul>
+    <p class="text-gray-700 mb-12">每年的具体放假和调休表由国务院统一发布（通常在前一年年底公布），买机票前务必核对当年的正式通知。</p>
+
+    <h2 id="calendar" class="text-3xl font-bold text-gray-900 mb-6 mt-14">📅 2027年中国法定节假日日历（出行必看日期）</h2>
+    <p class="text-gray-600 italic mb-6">2027年预计节假日日期与客流影响（最终调休安排请以2026年底国务院正式通知为准）</p>
+    <div class="overflow-x-auto mb-12 not-prose">
+      <table class="w-full text-left border-collapse bg-white rounded-xl overflow-hidden">
+        <caption class="text-sm text-gray-500 text-left mb-2">2027年中国法定节假日核心日期、常见假期长度及对游客的出行影响</caption>
+        <thead>
+          <tr class="bg-gray-50 text-gray-900">
+            <th class="p-3 border border-gray-200 text-sm font-bold">节假日</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">2027年核心日期</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">常见放假天数</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">对境外游客的出行影响</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 text-sm">
+          <tr><td class="p-3 border border-gray-200"><strong>元旦</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">2027年1月1日</td><td class="p-3 border border-gray-200 whitespace-nowrap">1–3天</td><td class="p-3 border border-gray-200">中低——城市热闹，火车票相对好买</td></tr>
+          <tr class="bg-red-50"><td class="p-3 border border-gray-200"><strong>春节（农历新年）</strong></td><td class="p-3 border border-gray-200"><strong>2027年2月6日</strong>（羊年）</td><td class="p-3 border border-gray-200 whitespace-nowrap">约7–8天（2月5日—12日）</td><td class="p-3 border border-gray-200"><strong>极高高峰</strong>——机票高铁务必早订，或干脆留在同一座城市深度游</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>清明节</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">2027年4月5日</td><td class="p-3 border border-gray-200 whitespace-nowrap">3天</td><td class="p-3 border border-gray-200">中等——踏青公园与长三角高铁较为繁忙</td></tr>
+          <tr class="bg-orange-50"><td class="p-3 border border-gray-200"><strong>五一劳动节</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap"><strong>2027年5月1日</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">5天（5月1日—5日）</td><td class="p-3 border border-gray-200"><strong>高高峰</strong>——国内游客集中涌向各大热门景点</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>端午节</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">2027年6月9日</td><td class="p-3 border border-gray-200 whitespace-nowrap">3天</td><td class="p-3 border border-gray-200">中等——以周边短途和区域性周末人流为主</td></tr>
+          <tr><td class="p-3 border border-gray-200"><strong>中秋节</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">2027年9月15日</td><td class="p-3 border border-gray-200 whitespace-nowrap">3天</td><td class="p-3 border border-gray-200">中等——赏月热门地和短途列车客流偏紧</td></tr>
+          <tr class="bg-red-50"><td class="p-3 border border-gray-200"><strong>国庆黄金周</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap"><strong>2027年10月1日—7日</strong></td><td class="p-3 border border-gray-200 whitespace-nowrap">7天</td><td class="p-3 border border-gray-200"><strong>极高高峰</strong>——全国知名景区全年最拥挤的时段</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="why-crowds" class="text-3xl font-bold text-gray-900 mb-6 mt-14">👥 为什么春节人流会夸张到这种程度？</h2>
+    <p class="text-gray-700 mb-4">打个最直观的比方：春节对中国人的意义，就像圣诞节之于欧美——这是一年里最重要、无论如何都要全家团圆的日子。哪怕离家上千公里在外工作，大家也愿意花一整天在路上赶回去吃一顿年夜饭，过完年再折返。</p>
+    <p class="text-gray-700 mb-4">再把人口基数叠加进来：中国有数以亿计的人离开家乡到外地工作或求学，到了春节前，几乎所有人都要集中返乡。你可以想象一下，如果欧美所有离家在外的成年人都在同一三天里抢着飞回家过平安夜，大概就能体会“春运”是什么阵仗了。</p>
+    <p class="text-gray-700 mb-4">除了返乡团圆本身，还有两个因素叠加在一起：</p>
+    <ul class="space-y-3 text-gray-700 mb-6">
+      <li><strong>所有人都在同一批日期出发和返程。</strong>放假时间全国统一，无法像西方年假那样自由错峰，因此客流被高度压缩在节前三天和节后三天。</li>
+      <li><strong>本地家庭也会趁长假出游。</strong>很多不需要返乡的家庭同样会利用这个难得的长假出去旅游，所以哪怕返乡潮过了，热门旅游城市依然满满当当。</li>
+    </ul>
+    <p class="text-gray-700 mb-4">正因如此，中国长假的体感和欧美假期完全不同。它不只是“景点人多了点”，而是整个国家的交通系统连续两周满负荷运转。</p>
+    <p class="text-gray-700 mb-12">不过，如果你恰好在这个窗口来中国，也有真真切切的好处。假期头两三天，北京、上海这类大城市会罕见地“空城”：虽然不少小馆子和小店歇业了，但市区街道和部分景点反而能短暂安静下来。而且春节期间各地都有独一无二的年俗——比如南方的游神、北方的庙会——那种热闹的年味，平时花多少钱都买不到。</p>
+
+    <h2 id="prices" class="text-3xl font-bold text-gray-900 mb-6 mt-14">💸 两大黄金周对物价和机酒的影响有多大？</h2>
+    <p class="text-gray-700 mb-4">简单来说，春节基本就是全年旅行成本的天花板。到了正式假期里：</p>
+    <ul class="space-y-3 text-gray-700 mb-6">
+      <li><strong>国内机票</strong>普遍飙到淡平季价格的2—3倍</li>
+      <li><strong>高铁票</strong>从大城市出发的热门车次基本开售即秒光</li>
+      <li><strong>酒店</strong>在一线城市和热门旅游古镇要么满房，要么大幅溢价</li>
+      <li><strong>头部景点</strong>（故宫、长城、西湖等）全天满载运转，排队时间拉得很长</li>
+    </ul>
+    <p class="text-gray-700 mb-12">国庆黄金周的逻辑如出一辙：全国游客高度集中在那10—20个最出名的目的地，人流密度极大。五一劳动节则介于两者之间。</p>
+
+    <h2 id="survive" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🛡️ 撞上中国旅游旺季，怎么玩才不崩？</h2>
+    <p class="text-gray-700 mb-8">如果你的假期卡死在这些时间段，也不用慌——照样能玩得顺畅，只要从下面四个方面调整策略。</p>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">1. 尽早锁死大交通，选对工具办对事</h3>
+    <p class="text-gray-700 mb-6">旺季时高铁和飞机的规律截然不同，选错了方式既花冤枉钱又容易买不到票。</p>
+    <div class="overflow-x-auto mb-6 not-prose">
+      <table class="w-full text-left border-collapse bg-white rounded-xl overflow-hidden">
+        <caption class="text-sm text-gray-500 text-left mb-2">中国旅游旺季高铁与飞机对比：价格、余票情况与应对策略</caption>
+        <thead>
+          <tr class="bg-gray-50 text-gray-900">
+            <th class="p-3 border border-gray-200 text-sm font-bold">对比维度</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">高铁</th>
+            <th class="p-3 border border-gray-200 text-sm font-bold">飞机</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700 text-sm">
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">价格</td>
+            <td class="p-3 border border-gray-200">票价固定——北京到上海的二等座，2月春节买和7月平时买是一个价</td>
+            <td class="p-3 border border-gray-200">黄金周期间普遍涨价2—3倍</td>
+          </tr>
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">买票难度</td>
+            <td class="p-3 border border-gray-200">真正的瓶颈在于抢票。热门线路提前15天一开售，几小时内就会售罄</td>
+            <td class="p-3 border border-gray-200">只要预算够，通常都能买到座位</td>
+          </tr>
+          <tr>
+            <td class="p-3 border border-gray-200 font-semibold">最佳做法</td>
+            <td class="p-3 border border-gray-200">提前设好开售闹钟，没抢到就立刻提交官方<strong>候补购票（候补）</strong>——一旦有人退票，系统会优先兑现给候补队列，而不是重新放出公开售卖</td>
+            <td class="p-3 border border-gray-200">行程一定下来就立刻出票。如果票价太离谱，可以查查周边机场，或者把往返拆成两张单程（旺季时有时比往返联程更便宜）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-gray-700 mb-4">官方候补购票是海外游客最容易忽略的神器。它直接内置在官方 12306 App 和官网里，非常靠谱：只要有人退改签，余票会自动优先分配给候补订单。提交候补时，建议把你能接受的多个车次和时段一起勾选，别只押宝最心仪的那一趟。</p>
+    <p class="text-gray-700 mb-4">如果你不想折腾 12306 的护照核验流程，或者想在提前15天开售前先预约占位，可以通过 <a href="https://www.trip.com/trains/china/?locale=en-XX&curr=USD&Allianceid=9227653&SID=323956697&trip_sub1=china-public-holidays" rel="nofollow sponsored noopener" target="_blank" class="text-blue-600 hover:underline font-medium">Trip.com 中国火车票预订页面</a> 下单，支持国际信用卡，开售时会自动帮你排队出票。</p>
+    <p class="text-gray-700 mb-4">完整购票与乘车流程，请查看我们的<a href="/zh/transport/high-speed-rail/" class="text-blue-600 hover:underline">中国高铁购票与乘车全攻略</a>。</p>
+    <div class="bg-blue-50 border-l-4 border-blue-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-gray-800"><strong>购票遇到困难？</strong>把你的出发地、目的地和日期发邮件至 <a href="mailto:hello@chinastarterhub.com?subject=12306%20booking%20help" class="text-blue-700 underline">hello@chinastarterhub.com</a>，我们可以一步步协助你完成 12306 订票。</p>
+    </div>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">2. 挑对城市类型，避开人从众</h3>
+    <ul class="space-y-4 text-gray-700 mb-10">
+      <li><strong>打工人集中返乡的一线城市。</strong>假期头2—3天，北京、上海、广州、深圳会明显“瘦身”，因为上千万常住人口都回老家了。街道安静不少，平时要排长队的餐厅甚至可以直接进门吃，<a href="/zh/payment/payment-guide/" class="text-blue-600 hover:underline">移动支付</a>和<a href="/zh/transport/transport-guide/" class="text-blue-600 hover:underline">城市交通</a>也顺畅得多。但要注意：这些城市里的头部地标（长城、外滩、广州塔）照样爆满，因为外地游客补上了空缺。把舒适的城市基建（酒店、美食、打车地铁）利用起来，热门景点则依旧要赶早去。</li>
+      <li><strong>正值自身淡季的城市。</strong>这是最稳妥的筛选思路。比如青岛、大连这类海滨城市，冬天几乎没有旺季人潮：海滨步道、海鲜和历史老建筑一样不少，只是不能下海游泳而已。</li>
+      <li><strong>有硬核古迹但没被炒成网红的省会城市。</strong>比如太原（晋祠）、济南（趵突泉——常年恒温18℃，冬天永不结冰，天冷时泉面蒸腾着白雾，是当地标志性的冬日奇观），以及贵阳（前往黄果树瀑布的门户），这些城市节假日客流温和得多，体验反而更好。</li>
+      <li><strong>反直觉玩法：返乡高峰期间安心待在一线城市。</strong>如果你的行程正好撞上春节前3天或国庆前2天，留在北京或上海能同时享受难得的清静街景和充足的酒店餐饮选择。把重头戏景点安排在假期尾声、返程大潮还没压境之前去逛。</li>
+    </ul>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">3. 摸准景区一天里的客流节奏，别只知道“早点去”</h3>
+    <p class="text-gray-700 mb-4">“早点到”没错，但只说对了一半。热门景区单日的人流潮汐通常是这样的：</p>
+    <ul class="space-y-3 text-gray-700 mb-10">
+      <li><strong>开门后的前60—90分钟：</strong>客流大概只有峰值的30%—40%。这是你打卡最想看的那一两个核心景点的黄金窗口。</li>
+      <li><strong>上午中段到下午中段：</strong>全天最拥挤的时段。检票、安检以及热门机位排队45—90分钟都是常态。</li>
+      <li><strong>闭园前的最后2小时：</strong>会出现第二波小低谷。很多跟团游会在15:00—16:00陆续撤场去吃晚饭或赶火车。如果你精力允许，傍晚前再进场一趟，体验会比中午舒服得多。</li>
+    </ul>
+
+    <h3 class="text-2xl font-bold text-gray-900 mb-5 mt-10">4. 订房优先选“可免费取消”的政策</h3>
+    <p class="text-gray-700 mb-4">黄金周期间，热门旅游城市的房价翻两三倍很常见，性价比高的房型最快被抢空。行程一确定就要先占位，但务必挑选入住前24—48小时支持免费取消的酒店——你可以在 <a href="https://www.trip.com/hotels/?locale=en-XX&curr=USD&Allianceid=9227653&SID=323956697&trip_sub1=china-public-holidays" rel="nofollow sponsored noopener" target="_blank" class="text-blue-600 hover:underline font-medium">Trip.com 酒店预订</a> 直接筛选支持免费取消且可接待外宾的房源。这样做有两个好处：一是临近入住前48小时，部分酒店为了填满空房反而会小幅降价；二是如果高铁候补意外兑现，你的车次或航班日程可能需要跟着微调。</p>
+    <p class="text-gray-700 mb-12">算清总账比纠结单一订单更重要——可以看看我们的<a href="/zh/payment/china-travel-budget/" class="text-blue-600 hover:underline">中国旅游完整预算拆解</a>，了解旺季出行到底要花多少钱。</p>
+
+    <h2 id="when-to-go" class="text-3xl font-bold text-gray-900 mb-6 mt-14">🌤️ 一年里什么时候去中国最舒服？</h2>
+    <p class="text-gray-700 mb-4">对境外游客来说，性价比和舒适度最高的几个窗口期如下：</p>
+    <ul class="space-y-3 text-gray-700 mb-12">
+      <li><strong>3月下旬至4月初</strong>（清明节之前）：春暖花开，各地桃花樱花盛开，人流适中</li>
+      <li><strong>4月下旬</strong>（清明与五一之间）：五一大潮前的短暂清静期</li>
+      <li><strong>5月下旬至6月中旬</strong>：气温宜人，景区人少</li>
+      <li><strong>9月</strong>（中秋之后、国庆之前）：全国大部分地区全年最舒服的月份</li>
+      <li><strong>11月</strong>：秋色正浓，机票便宜，景点体验极佳</li>
+    </ul>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-14">❓ 常见问题解答</h2>
+    <div class="space-y-6 mb-12">
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">中国的法定节假日每年日期都一样吗？</h3>
+        <p class="text-gray-700">不一样。大部分传统节日按农历推算，具体放假和调休安排由国务院每年年底统一公布。规划行程时，最需要盯紧的是春节和国庆黄金周（10月1日—7日）这两大固定高峰。</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">去中国旅游最应该避开哪些节假日？</h3>
+        <p class="text-gray-700">春节和国庆黄金周是全年规模最大的两次出行高峰，五一劳动节则紧随其后。这几个时间段内，国内机票普遍涨到平时的2至3倍，热门景点也会全天饱和。</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">如果只能在黄金周期间来中国，还能玩吗？</h3>
+        <p class="text-gray-700">可以，只要策略调整到位。先锁死大交通和酒店，尽量把跨城移动安排在假期前后的边缘日期，热门景点则放在行程最前面或最后面，避开假期中段的人流顶峰。</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">中国的“调休”是什么意思？</h3>
+        <p class="text-gray-700">为了把普通周末和法定假日拼成5到8天的长假，国务院会把假期前后的某些周六或周日指定为正常工作日（即“调休补班日”）。对游客来说，了解这一点很实用：调休补班日当天，热门景点往往比普通周末人少，但市区地铁仍会有正常的工作日早晚高峰。</p>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-6">
+        <h3 class="text-lg font-bold text-gray-900 mb-2">春节期间中国的餐厅、商场和景点会关门吗？</h3>
+        <p class="text-gray-700">不会全关——大城市的商场、连锁餐厅、酒店和绝大多数知名景点都会照常营业。不过不少家庭经营的小餐馆会在除夕和大年初一上午歇业，部分大型博物馆（如<a href="/zh/cities/forbidden-city/" class="text-blue-600 hover:underline">故宫</a>）除夕当天也会闭馆，出发前务必提前核对准确的节假日开放时间。</p>
+      </div>
+    </div>
+
+    <ConsultingCTA lang="zh" />
+
+    <div class="border-t border-gray-100 pt-8 mt-8 not-prose">
+      <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5">
+        <div class="flex items-center justify-between gap-4 flex-wrap">
+          <h3 class="text-sm font-bold text-gray-900">📚 延伸阅读</h3>
+          <div class="flex flex-wrap gap-2">
+            <a href="/zh/transport/high-speed-rail/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              🚄 中国高铁购票与乘车攻略
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+            <a href="/zh/payment/china-travel-budget/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              💰 中国旅游费用与完整预算拆解
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+            <a href="/zh/visa/visa-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">
+              🛂 中国签证与入境指南
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-10 pt-6 border-t border-gray-100">
+      <h3 class="text-sm font-bold text-gray-500 uppercase tracking-wide mb-2">参考来源</h3>
+      <ul class="text-sm text-gray-600 space-y-1">
+        <li>国务院（gov.cn）——2026年春运新闻发布会：<a href="https://www.gov.cn/zhengce/202601/content_7056557.htm" class="text-blue-600 hover:underline" target="_blank" rel="noopener">gov.cn</a></li>
+        <li>中国铁路 12306——官方候补购票常见问题：<a href="https://kyfw.12306.cn/otn/gonggao/alternate.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">12306.cn</a></li>
+        <li>央视新闻——交通运输部2026年春运情况通报：<a href="https://news.cctv.com/2026/01/31/ARTIBXHeCcjtaCQpElRO11nU260131.shtml" class="text-blue-600 hover:underline" target="_blank" rel="noopener">news.cctv.com</a></li>
+        <li>光明网——《出发！千里归途赴团圆》（2026年2月5日）：<a href="https://news.gmw.cn/2026-02/05/content_38578952.htm" class="text-blue-600 hover:underline" target="_blank" rel="noopener">news.gmw.cn</a></li>
+      </ul>
+    </section>
+  </article>
+
+  <FAQPage items={faqs} />
+</Layout>

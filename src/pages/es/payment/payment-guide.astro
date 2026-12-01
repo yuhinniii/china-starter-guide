@@ -1,7 +1,26 @@
 ---
 import Layout from '@layouts/Layout.astro';
-const title = 'Cómo pagar en China: guía completa para visitantes extranjeros';
-const description = 'Alipay, WeChat Pay, efectivo o tarjetas de crédito: una visión general completa de las opciones de pago en China para visitantes extranjeros en 2026.';
+import FAQPage from '../../../components/FAQPage.astro';
+const title = 'Cómo pagar en China en 2026: Alipay, WeChat Pay, tarjetas y efectivo';
+const description = 'Guía práctica sobre cómo pagar en China siendo extranjero en 2026: vincula Visa o Mastercard en Alipay y WeChat Pay sin cuenta china, comisiones desde 200 RMB y cuánto efectivo llevar.';
+const faqs = [
+  {
+    question: '¿Cómo se paga en China si soy turista extranjero en 2026?',
+    answer: 'La forma más fácil es instalar Alipay y WeChat Pay antes de viajar y vincular tu tarjeta internacional Visa o Mastercard con tu pasaporte. No necesitas cuenta bancaria china ni número de teléfono chino, y funcionan en casi todos los comercios, restaurantes, taxis y metros.',
+  },
+  {
+    question: '¿Alipay y WeChat Pay cobran comisión con tarjetas extranjeras?',
+    answer: 'Los pagos individuales de hasta 200 RMB (~$28 USD) no tienen comisión de plataforma. En pagos superiores a 200 RMB se aplica una comisión internacional del 3%, además del tipo de cambio de tu banco.',
+  },
+  {
+    question: '¿Aceptan tarjetas Visa o Mastercard físicas en China?',
+    answer: 'Solo en hoteles internacionales, aeropuertos y algunos centros comerciales grandes. La mayoría de restaurantes, tiendas locales, mercados y taxis no tienen datáfono para tarjetas extranjeras; usa tu tarjeta vinculada dentro de Alipay o WeChat Pay.',
+  },
+  {
+    question: '¿Cuánto dinero en efectivo conviene llevar a China?',
+    answer: 'Con ¥500 a ¥1,000 RMB en billetes pequeños suele ser suficiente como respaldo de emergencia para pequeños vendedores o si falla la conexión móvil.',
+  },
+];
 ---
 
 <Layout title={title} description={description} lang="es">
@@ -79,7 +98,7 @@ const description = 'Alipay, WeChat Pay, efectivo o tarjetas de crédito: una vi
 
       <div class="overflow-x-auto mb-12 not-prose">
         <table class="w-full text-left border-collapse bg-white rounded-2xl overflow-hidden shadow-sm">
-<caption class="text-sm text-gray-500 italic mb-2 text-center">Comparación de comisiones de los principales bancos chinos (2026)</caption>
+<caption class="text-sm text-gray-500 italic mb-2 text-center">Comparación de métodos de pago en China para extranjeros (2026)</caption>
           <thead>
             <tr class="bg-gray-900 text-white">
               <th class="px-6 py-4 font-bold"></th>
@@ -178,7 +197,24 @@ const description = 'Alipay, WeChat Pay, efectivo o tarjetas de crédito: una vi
           <p class="text-gray-700 mb-3">Lleva siempre ¥500–1000 en billetes pequeños para vendedores pequeños, emergencias o cuando la aplicación decida fallar.</p>
         </div>
       </div>
+
+      <hr class="border-gray-200 my-12" />
+
+      <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-8 flex items-center gap-3">
+        <span class="text-4xl">❓</span> Preguntas frecuentes sobre cómo pagar en China
+      </h2>
+
+      <div class="space-y-4 mb-10 not-prose">
+        {faqs.map(faq => (
+          <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6">
+            <h3 class="text-lg font-bold text-gray-900 mb-2">{faq.question}</h3>
+            <p class="text-gray-700 leading-relaxed">{faq.answer}</p>
+          </div>
+        ))}
+      </div>
     </div>
+
+    <FAQPage items={faqs} />
 
     <div class="border-t border-gray-100 pt-6 mt-8">
       <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5 not-prose">

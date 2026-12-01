@@ -1,7 +1,26 @@
 ---
 import Layout from '@layouts/Layout.astro';
-const title = 'How to Set Up WeChat Pay as a Foreigner (2026): Step-by-Step Guide';
-const description = 'Step-by-step guide to setting up WeChat Pay as a foreigner. Download WeChat, bind your international credit card, verify your identity, and start paying with QR codes.';
+import FAQPage from '../../../components/FAQPage.astro';
+const title = 'How to Set Up WeChat Pay & WeChat International Account (2026)';
+const description = 'Step-by-step 2026 guide to creating a WeChat international account and setting up WeChat Pay as a foreigner: passport verification, binding Visa/Mastercard, 200 RMB fee rule, and fixing sign-up errors.';
+const faqs = [
+  {
+    question: 'Can foreigners create a WeChat international account without a Chinese phone number?',
+    answer: 'Yes. Download WeChat (not Weixin) and register with your home country mobile number. An international phone number automatically creates a WeChat international account, which still supports WeChat Pay once you verify your passport and add a Visa or Mastercard.',
+  },
+  {
+    question: 'Why does WeChat ask a friend to scan a QR code during sign-up?',
+    answer: 'WeChat occasionally triggers anti-spam security verification on new international numbers. If prompted, ask any existing WeChat user (account older than 6 months) to scan your QR code — or register using a Visa/Mastercard verification option if offered on screen.',
+  },
+  {
+    question: 'What are the fees for using a foreign card on WeChat Pay?',
+    answer: 'Single transactions of 200 RMB or less (~$28 USD) have 0% WeChat Pay platform fee. Transactions over 200 RMB incur a 3% international card fee (waived on the portion or charged per WeChat rules, plus your bank’s normal FX rate).',
+  },
+  {
+    question: 'Can I receive money or send red packets with a foreign card on WeChat Pay?',
+    answer: 'No. International cards linked to WeChat Pay only cover merchant payments (restaurants, shops, taxis, Didi, transit). Person-to-person transfers, red packets, and wallet top-ups require a mainland Chinese bank card.',
+  },
+];
 ---
 
 <Layout title={title} description={description} lang="en">
@@ -118,9 +137,26 @@ const description = 'Step-by-step guide to setting up WeChat Pay as a foreigner.
       </ul>
 
       <p class="text-lg leading-relaxed text-gray-700 mb-6">
-        <strong>Exchange rate:</strong> Determined by your card network (Visa/Mastercard) and issuing bank — same as using your card directly abroad.
+        <strong>Platform fees &amp; exchange rate:</strong> Single merchant payments of <strong>200 RMB or under</strong> carry <strong>0% WeChat Pay fee</strong>; payments over 200 RMB incur a 3% international card fee. The exchange rate is set by your card network (Visa/Mastercard) and issuing bank.
       </p>
+
+      <hr class="border-gray-200 my-12" />
+
+      <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-8 flex items-center gap-3">
+        <span class="text-4xl">❓</span> Frequently Asked Questions
+      </h2>
+
+      <div class="space-y-4 mb-10 not-prose">
+        {faqs.map(faq => (
+          <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6">
+            <h3 class="text-lg font-bold text-gray-900 mb-2">{faq.question}</h3>
+            <p class="text-gray-700 leading-relaxed">{faq.answer}</p>
+          </div>
+        ))}
+      </div>
     </div>
+
+    <FAQPage items={faqs} />
 
         <!-- Sources -->
     <div class="not-prose mt-12 pt-8 border-t border-gray-200">

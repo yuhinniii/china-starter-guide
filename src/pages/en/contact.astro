@@ -1,465 +1,65 @@
 ﻿---
 import Layout from '@layouts/Layout.astro';
-import FAQPage from '../../components/FAQPage.astro';
-
-const title = 'China Trip Planning & Contact — China Starter Hub';
-const description = 'Independent China trip planning by a local who has traveled 50+ cities. Start with a free route or hotel check, or choose a written audit, custom offline PDF handbook, or on-trip Mandarin support.';
-
-const faqs = [
-  {
-    question: 'Is my plan human-made in China, or AI?',
-    answer: 'Built and checked by hand in China on live 12306 rail schedules, Amap transit times, and current 2026 foreign-passport rules.',
-  },
-  {
-    question: 'What if my dates change or I want edits?',
-    answer: 'Custom Handbooks include 2 free rounds of revisions before departure (unlimited pre-trip edits on VIP).',
-  },
-  {
-    question: 'How does VIP Assisted Official Booking work?',
-    answer: 'We log into your own official accounts (12306, Forbidden City, museums) to fill passport details and queue bookings — you verify and tap Pay directly on the official platform.',
-  },
-  {
-    question: 'When do I pay?',
-    answer: 'Never upfront on the form. We confirm we can genuinely help with your route first, then send a PayPal or Wise link.',
-  },
-];
+const title = 'Contact Us — China Starter Hub';
+const description = 'Planning a trip to China or already here and stuck? We help independent travelers with every step — itinerary, hotels, and more.';
 ---
 
 <Layout title={title} description={description} lang="en">
-  <!-- 1. HERO + COMPACT SAMPLE EXCERPT -->
-  <section class="bg-gradient-to-b from-brand-50 to-white border-b border-gray-100 py-12 md:py-14">
-    <div class="max-w-5xl mx-auto px-4">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-        <div class="lg:col-span-7">
-          <p class="text-xs font-bold tracking-wider uppercase text-brand-600 mb-3">
-            Independent Trip Planning · Contact
-          </p>
-          <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 leading-tight tracking-tight mb-4">
-            China trips planned by a local who’s traveled 50+ cities.
-          </h1>
-          <p class="text-base md:text-lg text-gray-600 leading-relaxed mb-5">
-            Independent routes, 12306 rail timing, 240-hour visa checks, and Mandarin on-trip support — built specifically for foreign passports. Start with a free route check before spending a dollar.
-          </p>
-          <div class="flex flex-wrap gap-x-5 gap-y-2 pt-4 mb-6 border-t border-brand-100 text-sm text-gray-600">
-            <span><strong class="text-brand-700">50+</strong> Chinese cities traveled</span>
-            <span><strong class="text-brand-700">100+</strong> foreign visitors helped</span>
-            <span><strong class="text-brand-700">0%</strong> hotel or tour commissions</span>
-          </div>
-          <div class="flex flex-wrap gap-3">
-            <a
-              href="#inquire"
-              data-select-plan="Free — Quick Route & Hotel Check"
-              class="inline-flex items-center justify-center px-5 py-3 bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold rounded-xl transition no-underline"
-            >
-              Request a free route check →
-            </a>
-            <a
-              href="#services"
-              class="inline-flex items-center justify-center px-5 py-3 bg-white hover:border-brand-600 hover:text-brand-600 text-gray-900 text-sm font-semibold rounded-xl border border-gray-200 transition no-underline"
-            >
-              See prices
-            </a>
-          </div>
-        </div>
+  <article class="max-w-2xl mx-auto">
+    <header class="py-12 text-center">
+      <div class="text-sm text-brand-600 font-medium mb-2">💬 CONTACT</div>
+      <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Contact Us</h1>
+      <p class="text-lg text-gray-500">Planning a trip to China, or already here and stuck? We're a one-stop helper for independent travelers.</p>
+    </header>
 
-        <div class="lg:col-span-5">
-          <div class="bg-white border border-gray-200 rounded-2xl p-5 md:p-6 shadow-soft">
-            <div class="flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-gray-500 pb-3 mb-3 border-b border-gray-100">
-              <span>Sample Handbook · Day 02</span>
-              <span class="text-brand-600">Offline PDF</span>
-            </div>
-            <h2 class="text-lg font-bold text-gray-900 mb-2">Beijing — Forbidden City &amp; Hutongs</h2>
-            <p class="text-sm text-gray-600 mb-3 leading-relaxed">
-              <strong class="text-gray-900">08:15 · Meridian Gate (午门 · Sole Entrance):</strong> Walk 8 min along the moat from Donghuamen to skip the Tiananmen Square security queue. Passport is your ticket.
-            </p>
-            <div class="bg-gray-50 border border-gray-200 rounded-xl p-3.5 mb-3">
-              <div class="text-[11px] font-bold uppercase tracking-wider text-brand-600">Show your taxi / Didi driver</div>
-              <div class="text-xl font-extrabold text-gray-900 mt-0.5">故宫博物院 · 东华门</div>
-            </div>
-            <p class="text-sm text-gray-600 m-0 leading-relaxed">
-              <strong class="text-gray-900">Booking deadline:</strong> Closed Mondays. Tickets drop 7 days ahead at 20:00 Beijing Time.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+    <div class="space-y-8 pb-16">
+      <section class="bg-white border border-gray-200 rounded-2xl p-6 md:p-8">
+        <h2 class="text-xl font-bold text-gray-900 mb-4">What we can help with</h2>
+        <ul class="space-y-3 text-lg text-gray-700">
+          <li>✅ Plan your itinerary and pick hotels that fit your budget</li>
+          <li>✅ Sort out visas, payments, transport, and attraction tickets</li>
+          <li>✅ Lend a hand remotely once you've landed</li>
+          <li>✅ Answer any China travel question — food, internet, safety, etiquette, and more</li>
+        </ul>
+      </section>
 
-  <!-- 2. SERVICES & TRANSPARENT RATES -->
-  <section id="services" class="bg-white border-b border-gray-100 py-12">
-    <div class="max-w-5xl mx-auto px-4">
-      <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
-        <div>
-          <p class="text-xs font-bold tracking-wider uppercase text-brand-600 mb-1.5">Services &amp; transparent rates</p>
-          <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight">Choose the level of help you need.</h2>
-        </div>
-        <div class="text-xs md:text-sm text-brand-900 bg-brand-50 border border-brand-200 rounded-xl px-4 py-2">
-          <strong>Founding rate:</strong> 15% off paid plans for our first 10 travelers · Nothing charged before your free route check.
-        </div>
-      </div>
+      <section class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-2xl p-6 md:p-8">
+        <h2 class="text-xl font-bold text-gray-900 mb-2">🎁 Free Hotel Match</h2>
+        <p class="text-lg text-gray-700 mb-3">Tell us your area and nightly budget — we'll compare <strong>2 hotels</strong> for you, free.</p>
+        <ol class="text-sm text-gray-700 list-decimal pl-5 mb-4 space-y-1">
+          <li>City or area</li>
+          <li>Nightly budget</li>
+          <li>Check-in date</li>
+          <li>Number of guests</li>
+        </ol>
+        <a href="mailto:hello@chinastarterhub.com?subject=Hotel%20help&amp;body=Hi%20China%20Starter%20Hub%2C%0A%0AI'd%20like%20a%20free%20hotel%20match.%20Here%20are%20my%20details%3A%0A%0A1.%20City%20or%20area%3A%20%0A2.%20Nightly%20budget%3A%20%0A3.%20Check-in%20date%3A%20%0A4.%20Number%20of%20guests%3A%20%0A%0AThank%20you!" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-600 text-white rounded-xl text-base font-semibold hover:opacity-90 transition no-underline">
+          📧 Email us — pre-filled "Hotel help"
+        </a>
+      </section>
 
-      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden divide-y divide-gray-100">
-        <!-- Tier 1: Free -->
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center p-5 md:px-6">
-          <div class="md:col-span-7">
-            <h3 class="text-lg font-bold text-gray-900 mb-1">Quick Route &amp; Hotel Check</h3>
-            <p class="text-sm text-gray-600 m-0">
-              1–2 specific questions (e.g. 240h visa flight check, rough city order) or 2 foreign-friendly hotel picks matched to your area &amp; budget. Email reply within 48h.
-            </p>
-          </div>
-          <div class="md:col-span-3 md:text-right">
-            <div class="text-xl font-extrabold text-gray-900">Free</div>
-            <div class="text-xs text-gray-500">No obligation</div>
-          </div>
-          <div class="md:col-span-2 md:text-right">
-            <button
-              type="button"
-              data-select-plan="Free — Quick Route & Hotel Check"
-              class="w-full md:w-auto px-4 py-2 bg-white hover:border-brand-600 hover:text-brand-600 text-gray-900 text-sm font-semibold rounded-xl border border-gray-200 transition cursor-pointer"
-            >
-              Select
-            </button>
-          </div>
-        </div>
+      <section class="bg-gray-50 border border-gray-100 rounded-2xl p-6 md:p-8 text-center">
+        <h2 class="text-xl font-bold text-gray-900 mb-4">Get in touch</h2>
+        <p class="text-lg text-gray-700">Email us at <a href="mailto:hello@chinastarterhub.com" class="text-brand-600 font-medium hover:underline">hello@chinastarterhub.com</a></p>
+        <p class="text-sm text-gray-500 mt-2">We usually reply within 1–2 business days.</p>
+      </section>
 
-        <!-- Tier 2: Written Audit -->
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center p-5 md:px-6">
-          <div class="md:col-span-7">
-            <h3 class="text-lg font-bold text-gray-900 mb-1">Online Deep-Dive &amp; Audit</h3>
-            <p class="text-sm text-gray-600 m-0">
-              Written audit of your draft itinerary, 12306 rail transfers, Alipay/WeChat setup &amp; hotel areas — plus 3 days of WhatsApp/WeChat Q&amp;A.
-            </p>
-          </div>
-          <div class="md:col-span-3 md:text-right">
-            <div class="text-xl font-extrabold text-gray-900">US$59</div>
-            <div class="text-xs text-gray-500">One-time · 48h delivery</div>
-          </div>
-          <div class="md:col-span-2 md:text-right">
-            <button
-              type="button"
-              data-select-plan="Online Deep-Dive & Audit ($59)"
-              class="w-full md:w-auto px-4 py-2 bg-white hover:border-brand-600 hover:text-brand-600 text-gray-900 text-sm font-semibold rounded-xl border border-gray-200 transition cursor-pointer"
-            >
-              Select
-            </button>
-          </div>
-        </div>
-
-        <!-- Tier 3: Custom Handbook -->
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center p-5 md:px-6 bg-brand-50/40">
-          <div class="md:col-span-7">
-            <h3 class="text-lg font-bold text-gray-900 mb-1 flex flex-wrap items-center gap-2">
-              <span>Custom China Trip Handbook</span>
-              <span class="text-[11px] font-bold text-brand-700 bg-brand-100 px-2.5 py-0.5 rounded-full">Most chosen</span>
-            </h3>
-            <p class="text-sm text-gray-600 m-0">
-              Offline PDF playbook (5-day min.): day-by-day route, Chinese taxi cards, 20:00 booking calendar, 2 hotel picks/city, rainy-day Plan Bs &amp; 2 free revisions.
-            </p>
-          </div>
-          <div class="md:col-span-3 md:text-right">
-            <div class="text-xl font-extrabold text-gray-900">
-              US$19.90 <span class="text-xs font-medium text-gray-500">/ day</span>
-            </div>
-            <div class="text-xs text-gray-500 mt-0.5">5–9d $19.90 · 10–14d $17.90 · 15d+ $15.90</div>
-            <div class="inline-flex items-center gap-1.5 mt-2 bg-white border border-brand-200 rounded-lg px-2.5 py-1 text-xs text-gray-700">
-              <input
-                id="dayInput"
-                type="number"
-                min="5"
-                max="30"
-                value="10"
-                aria-label="Trip days"
-                class="w-12 border border-gray-200 rounded px-1 py-0.5 text-center font-bold text-gray-900"
-              />
-              <span>days =</span>
-              <strong id="calcTotal" class="text-brand-700">$179.00</strong>
-            </div>
-          </div>
-          <div class="md:col-span-2 md:text-right">
-            <button
-              type="button"
-              data-select-plan="Custom China Trip Handbook ($19.90 / $17.90 / $15.90 per day)"
-              class="w-full md:w-auto px-4 py-2 bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold rounded-xl transition cursor-pointer"
-            >
-              Select
-            </button>
-          </div>
-        </div>
-
-        <!-- Tier 4: On-Trip Remote Assistant -->
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center p-5 md:px-6">
-          <div class="md:col-span-7">
-            <h3 class="text-lg font-bold text-gray-900 mb-1">
-              On-Trip Remote Assistant <span class="text-xs font-medium text-gray-500">(Optional add-on)</span>
-            </h3>
-            <p class="text-sm text-gray-600 m-0">
-              Daily WhatsApp/WeChat backup in China (08:00–22:00 Beijing Time) + direct Mandarin phone calls to hotels, restaurants &amp; drivers. No funds held.
-            </p>
-          </div>
-          <div class="md:col-span-3 md:text-right">
-            <div class="text-xl font-extrabold text-gray-900">
-              US$35 <span class="text-xs font-medium text-gray-500">/ day</span>
-            </div>
-            <div class="text-xs text-gray-500 mt-0.5">1–6d $35 · 7–13d $32 · 14d+ $30</div>
-          </div>
-          <div class="md:col-span-2 md:text-right">
-            <button
-              type="button"
-              data-select-plan="On-Trip Remote Assistant ($35 / $32 / $30 per day)"
-              class="w-full md:w-auto px-4 py-2 bg-white hover:border-brand-600 hover:text-brand-600 text-gray-900 text-sm font-semibold rounded-xl border border-gray-200 transition cursor-pointer"
-            >
-              Select
-            </button>
-          </div>
-        </div>
-
-        <!-- Tier 5: VIP -->
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center p-5 md:px-6">
-          <div class="md:col-span-7">
-            <h3 class="text-lg font-bold text-gray-900 mb-1">
-              VIP Full-Journey Concierge <span class="text-xs font-medium text-gray-500">(Up to 14 days)</span>
-            </h3>
-            <p class="text-sm text-gray-600 m-0">
-              14-day handbook + 14-day priority Mandarin support + 1× 30-min pre-trip call + <strong class="text-gray-900">Assisted Official Bookings</strong> (we fill &amp; queue tickets in your own official accounts; you just tap Pay).
-            </p>
-          </div>
-          <div class="md:col-span-3 md:text-right">
-            <div class="text-xl font-extrabold text-gray-900">US$799</div>
-            <div class="text-xs text-gray-500">All-in · Up to 14 days</div>
-          </div>
-          <div class="md:col-span-2 md:text-right">
-            <button
-              type="button"
-              data-select-plan="VIP Full-Journey Concierge ($799 / up to 14 days)"
-              class="w-full md:w-auto px-4 py-2 bg-white hover:border-brand-600 hover:text-brand-600 text-gray-900 text-sm font-semibold rounded-xl border border-gray-200 transition cursor-pointer"
-            >
-              Select
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3. FORM + 3-STEP PROCESS -->
-  <section id="inquire" class="bg-gray-50 border-b border-gray-100 py-12">
-    <div class="max-w-5xl mx-auto px-4">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-        <div class="lg:col-span-5">
-          <p class="text-xs font-bold tracking-wider uppercase text-brand-600 mb-1.5">Get started</p>
-          <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight mb-5">Tell me about your trip.</h2>
-          <div class="border-t border-gray-200 divide-y divide-gray-200 mb-5">
-            <div class="py-3 text-sm text-gray-600">
-              <strong class="block text-gray-900 mb-0.5">1. Send your brief (free)</strong>
-              Takes 40 seconds. Zero upfront payment.
-            </div>
-            <div class="py-3 text-sm text-gray-600">
-              <strong class="block text-gray-900 mb-0.5">2. Confirm fit within 48h</strong>
-              I review your dates first and only send a PayPal or Wise link if you choose a paid plan.
-            </div>
-            <div class="py-3 text-sm text-gray-600">
-              <strong class="block text-gray-900 mb-0.5">3. Receive &amp; refine</strong>
-              48–72h delivery with free revisions before you fly.
-            </div>
-          </div>
-          <p class="text-sm text-gray-600 m-0">
-            Prefer direct email? Write to <a href="mailto:hello@chinastarterhub.com" class="text-brand-600 font-semibold hover:underline">hello@chinastarterhub.com</a>
-          </p>
-        </div>
-
-        <div class="lg:col-span-7">
-          <form
-            id="consultForm"
-            action="https://formspree.io/f/mqpbzzgk"
-            method="POST"
-            class="bg-white border border-gray-200 rounded-2xl p-6 shadow-soft space-y-4"
-          >
-            <input type="hidden" name="_subject" value="New China Trip Inquiry — China Starter Hub" />
-            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" />
-
-            <div>
-              <label for="planSelect" class="block text-sm font-semibold text-gray-900 mb-1.5">Service</label>
-              <select
-                id="planSelect"
-                name="service"
-                required
-                class="w-full px-3.5 py-2.5 border border-gray-200 rounded-xl text-sm bg-white text-gray-900 focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-100"
-              >
-                <option value="Free — Quick Route & Hotel Check">Free — Quick Route &amp; Hotel Check</option>
-                <option value="Online Deep-Dive & Audit ($59)">Online Deep-Dive &amp; Audit (US$59)</option>
-                <option value="Custom China Trip Handbook ($19.90 / $17.90 / $15.90 per day)">Custom China Trip Handbook (US$19.90 / $17.90 / $15.90 per day)</option>
-                <option value="On-Trip Remote Assistant ($35 / $32 / $30 per day)">On-Trip Remote Assistant (US$35 / $32 / $30 per day)</option>
-                <option value="VIP Full-Journey Concierge ($799 / up to 14 days)">VIP Full-Journey Concierge (US$799 · up to 14 days)</option>
-                <option value="General Question / Other">General Question / Site Feedback</option>
-              </select>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-              <div>
-                <label for="dates" class="block text-sm font-semibold text-gray-900 mb-1.5">Dates &amp; length</label>
-                <input
-                  id="dates"
-                  name="dates"
-                  type="text"
-                  placeholder="e.g., Oct 12–22 (10 days)"
-                  class="w-full px-3.5 py-2.5 border border-gray-200 rounded-xl text-sm text-gray-900 focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-100"
-                />
-              </div>
-              <div>
-                <label for="cities" class="block text-sm font-semibold text-gray-900 mb-1.5">Cities in mind</label>
-                <input
-                  id="cities"
-                  name="cities"
-                  type="text"
-                  placeholder="e.g., Beijing, Xi'an, Chengdu"
-                  class="w-full px-3.5 py-2.5 border border-gray-200 rounded-xl text-sm text-gray-900 focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-100"
-                />
-              </div>
-            </div>
-
-            <div>
-              <span class="block text-sm font-semibold text-gray-900 mb-1.5">Travel style (optional)</span>
-              <div class="flex flex-wrap gap-2">
-                {['Culture', 'Local Food', 'Nature', 'Slow Pace', 'Family / Seniors'].map(tag => (
-                  <label class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-gray-50 border border-gray-200 rounded-lg text-xs font-medium text-gray-700 cursor-pointer hover:border-brand-300">
-                    <input type="checkbox" name="travel_style" value={tag} class="rounded text-brand-600" />
-                    <span>{tag}</span>
-                  </label>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <label for="details" class="block text-sm font-semibold text-gray-900 mb-1.5">Questions or draft route</label>
-              <textarea
-                id="details"
-                name="message"
-                rows="3"
-                required
-                placeholder="Share your flights, budget, or what you're stuck on..."
-                class="w-full px-3.5 py-2.5 border border-gray-200 rounded-xl text-sm text-gray-900 focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-100"
-              ></textarea>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-              <div>
-                <label for="email" class="block text-sm font-semibold text-gray-900 mb-1.5">Email</label>
-                <input
-                  id="email"
-                  name="email"
-                  type="email"
-                  required
-                  placeholder="you@example.com"
-                  class="w-full px-3.5 py-2.5 border border-gray-200 rounded-xl text-sm text-gray-900 focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-100"
-                />
-              </div>
-              <div>
-                <label for="messenger" class="block text-sm font-semibold text-gray-900 mb-1.5">WhatsApp / WeChat (optional)</label>
-                <input
-                  id="messenger"
-                  name="whatsapp_or_wechat"
-                  type="text"
-                  placeholder="+1 ... or WeChat ID"
-                  class="w-full px-3.5 py-2.5 border border-gray-200 rounded-xl text-sm text-gray-900 focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-100"
-                />
-              </div>
-            </div>
-
-            <button
-              id="submitBtn"
-              type="submit"
-              class="w-full py-3 bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold rounded-xl transition cursor-pointer"
-            >
-              Send my trip details →
-            </button>
-
-            <div id="formStatus" class="hidden text-sm rounded-xl px-4 py-3"></div>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. COMPACT COLLAPSIBLE FAQ -->
-  <section class="bg-white py-12">
-    <div class="max-w-5xl mx-auto px-4">
-      <p class="text-xs font-bold tracking-wider uppercase text-brand-600 mb-1.5">FAQ</p>
-      <h2 class="text-2xl font-extrabold text-gray-900 tracking-tight mb-5">Quick answers before you book</h2>
-      <div class="border-t border-gray-200 divide-y divide-gray-200">
-        {faqs.map(faq => (
-          <details class="group py-4">
-            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-semibold text-gray-900 text-base">
-              <span>{faq.question}</span>
-              <span class="text-brand-600 text-xl font-normal group-open:hidden">+</span>
-              <span class="text-brand-600 text-xl font-normal hidden group-open:inline">−</span>
-            </summary>
-            <p class="text-sm text-gray-600 mt-2.5 max-w-3xl leading-relaxed">{faq.answer}</p>
+      <section class="bg-white border border-gray-200 rounded-2xl p-6 md:p-8">
+        <h2 class="text-xl font-bold text-gray-900 mb-4">Quick questions</h2>
+        <div class="space-y-4">
+          <details class="group border border-gray-200 rounded-xl p-4">
+            <summary class="font-semibold text-gray-900 cursor-pointer">Can you help plan my route and pick hotels?</summary>
+            <p class="text-gray-700 mt-2">Yes — share your dates, destinations, and budget, and we'll put together a plan.</p>
           </details>
-        ))}
-      </div>
+          <details class="group border border-gray-200 rounded-xl p-4">
+            <summary class="font-semibold text-gray-900 cursor-pointer">Are you a travel agency?</summary>
+            <p class="text-gray-700 mt-2">No — we're an independent-travel assistant. We help with specific needs, not packaged tours.</p>
+          </details>
+          <details class="group border border-gray-200 rounded-xl p-4">
+            <summary class="font-semibold text-gray-900 cursor-pointer">Where are you based?</summary>
+            <p class="text-gray-700 mt-2">We work remotely, so we can help you anywhere in China.</p>
+          </details>
+        </div>
+      </section>
     </div>
-  </section>
-
-  <FAQPage items={faqs} />
-
-  <script is:inline>
-    (function () {
-      var dayInput = document.getElementById('dayInput');
-      var calcTotal = document.getElementById('calcTotal');
-      if (dayInput && calcTotal) {
-        dayInput.addEventListener('input', function () {
-          var d = parseInt(dayInput.value, 10);
-          if (isNaN(d) || d < 5) d = 5;
-          var rate = d >= 15 ? 15.9 : (d >= 10 ? 17.9 : 19.9);
-          calcTotal.textContent = '$' + (d * rate).toFixed(2);
-        });
-      }
-
-      var planSelect = document.getElementById('planSelect');
-      var inquireEl = document.getElementById('inquire');
-      document.querySelectorAll('[data-select-plan]').forEach(function (el) {
-        el.addEventListener('click', function (e) {
-          var val = el.getAttribute('data-select-plan');
-          if (planSelect && val) planSelect.value = val;
-          if (el.tagName === 'BUTTON' && inquireEl) {
-            e.preventDefault();
-            inquireEl.scrollIntoView({ behavior: 'smooth' });
-            if (planSelect) planSelect.focus();
-          }
-        });
-      });
-
-      var form = document.getElementById('consultForm');
-      var status = document.getElementById('formStatus');
-      var submitBtn = document.getElementById('submitBtn');
-      if (form && status && submitBtn) {
-        form.addEventListener('submit', async function (e) {
-          e.preventDefault();
-          submitBtn.disabled = true;
-          submitBtn.textContent = 'Sending...';
-          status.className = 'hidden';
-          try {
-            var res = await fetch(form.action, {
-              method: 'POST',
-              body: new FormData(form),
-              headers: { 'Accept': 'application/json' }
-            });
-            if (res.ok) {
-              form.reset();
-              status.textContent = 'Thank you! Your trip details have been sent. I will reply within 48 hours.';
-              status.className = 'text-sm rounded-xl px-4 py-3 bg-green-50 border border-green-200 text-green-800';
-            } else {
-              throw new Error('Submit failed');
-            }
-          } catch (err) {
-            status.textContent = 'Something went wrong — please email hello@chinastarterhub.com directly.';
-            status.className = 'text-sm rounded-xl px-4 py-3 bg-red-50 border border-red-200 text-red-800';
-          } finally {
-            submitBtn.disabled = false;
-            submitBtn.textContent = 'Send my trip details →';
-          }
-        });
-      }
-    })();
-  </script>
+  </article>
 </Layout>

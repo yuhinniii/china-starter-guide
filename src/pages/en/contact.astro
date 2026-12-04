@@ -1,65 +1,549 @@
 ﻿---
 import Layout from '@layouts/Layout.astro';
-const title = 'Contact Us — China Starter Hub';
-const description = 'Planning a trip to China or already here and stuck? We help independent travelers with every step — itinerary, hotels, and more.';
+const title = 'Contact & Custom China Trip Planning — China Starter Hub';
+const description = 'Independent China trip planning by a local who has traveled 50+ cities. Custom offline trip handbooks, route audits, and remote China travel support.';
 ---
 
 <Layout title={title} description={description} lang="en">
-  <article class="max-w-2xl mx-auto">
-    <header class="py-12 text-center">
-      <div class="text-sm text-brand-600 font-medium mb-2">💬 CONTACT</div>
-      <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Contact Us</h1>
-      <p class="text-lg text-gray-500">Planning a trip to China, or already here and stuck? We're a one-stop helper for independent travelers.</p>
-    </header>
-
-    <div class="space-y-8 pb-16">
-      <section class="bg-white border border-gray-200 rounded-2xl p-6 md:p-8">
-        <h2 class="text-xl font-bold text-gray-900 mb-4">What we can help with</h2>
-        <ul class="space-y-3 text-lg text-gray-700">
-          <li>✅ Plan your itinerary and pick hotels that fit your budget</li>
-          <li>✅ Sort out visas, payments, transport, and attraction tickets</li>
-          <li>✅ Lend a hand remotely once you've landed</li>
-          <li>✅ Answer any China travel question — food, internet, safety, etiquette, and more</li>
-        </ul>
-      </section>
-
-      <section class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-2xl p-6 md:p-8">
-        <h2 class="text-xl font-bold text-gray-900 mb-2">🎁 Free Hotel Match</h2>
-        <p class="text-lg text-gray-700 mb-3">Tell us your area and nightly budget — we'll compare <strong>2 hotels</strong> for you, free.</p>
-        <ol class="text-sm text-gray-700 list-decimal pl-5 mb-4 space-y-1">
-          <li>City or area</li>
-          <li>Nightly budget</li>
-          <li>Check-in date</li>
-          <li>Number of guests</li>
-        </ol>
-        <a href="mailto:hello@chinastarterhub.com?subject=Hotel%20help&amp;body=Hi%20China%20Starter%20Hub%2C%0A%0AI'd%20like%20a%20free%20hotel%20match.%20Here%20are%20my%20details%3A%0A%0A1.%20City%20or%20area%3A%20%0A2.%20Nightly%20budget%3A%20%0A3.%20Check-in%20date%3A%20%0A4.%20Number%20of%20guests%3A%20%0A%0AThank%20you!" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-600 text-white rounded-xl text-base font-semibold hover:opacity-90 transition no-underline">
-          📧 Email us — pre-filled "Hotel help"
-        </a>
-      </section>
-
-      <section class="bg-gray-50 border border-gray-100 rounded-2xl p-6 md:p-8 text-center">
-        <h2 class="text-xl font-bold text-gray-900 mb-4">Get in touch</h2>
-        <p class="text-lg text-gray-700">Email us at <a href="mailto:hello@chinastarterhub.com" class="text-brand-600 font-medium hover:underline">hello@chinastarterhub.com</a></p>
-        <p class="text-sm text-gray-500 mt-2">We usually reply within 1–2 business days.</p>
-      </section>
-
-      <section class="bg-white border border-gray-200 rounded-2xl p-6 md:p-8">
-        <h2 class="text-xl font-bold text-gray-900 mb-4">Quick questions</h2>
-        <div class="space-y-4">
-          <details class="group border border-gray-200 rounded-xl p-4">
-            <summary class="font-semibold text-gray-900 cursor-pointer">Can you help plan my route and pick hotels?</summary>
-            <p class="text-gray-700 mt-2">Yes — share your dates, destinations, and budget, and we'll put together a plan.</p>
-          </details>
-          <details class="group border border-gray-200 rounded-xl p-4">
-            <summary class="font-semibold text-gray-900 cursor-pointer">Are you a travel agency?</summary>
-            <p class="text-gray-700 mt-2">No — we're an independent-travel assistant. We help with specific needs, not packaged tours.</p>
-          </details>
-          <details class="group border border-gray-200 rounded-xl p-4">
-            <summary class="font-semibold text-gray-900 cursor-pointer">Where are you based?</summary>
-            <p class="text-gray-700 mt-2">We work remotely, so we can help you anywhere in China.</p>
-          </details>
+  <div class="csh-consult">
+    <!-- 1. HERO -->
+    <section class="csh-hero">
+      <div class="csh-hero-grid">
+        <div>
+          <span class="csh-eyebrow">Independent Trip Planning · Contact</span>
+          <h1>China trips planned by a local who’s traveled 50+ cities.</h1>
+          <p class="csh-lead">
+            Skip 20+ hours of conflicting forums and sold-out ticket traps. Get an independent, foreign-passport-tested plan built on live 12306 rail schedules and Chinese apps.
+          </p>
+          <div class="csh-creds">
+            <span class="csh-cred-chip">50+ Chinese cities traveled</span>
+            <span class="csh-cred-chip">100+ foreign visitors helped</span>
+            <span class="csh-cred-chip">0% hotel / tour commissions</span>
+          </div>
+          <div class="csh-hero-actions">
+            <a href="#pricing" class="csh-btn csh-btn-primary">See Plans &amp; Pick Yours →</a>
+            <a href="/en/sample-handbook/" class="csh-btn csh-btn-outline">👀 Preview 4-Day Sample Handbook</a>
+          </div>
+          <p style="margin:12px 0 0;font-size:13.5px;color:#475569;">
+            Just have a quick doubt? <a href="#inquire" class="csh-link-sub" onclick="window.cshSelectPlan('Free — Quick Route & Hotel Check')">Ask 1 free question first →</a>
+          </p>
         </div>
-      </section>
-    </div>
-  </article>
+
+        <div class="csh-sample-slip">
+          <div class="csh-slip-top">
+            <span>Real Excerpt · Day 4 of 4</span>
+            <span class="csh-slip-badge">🎟 Pre-Booked Ticket</span>
+          </div>
+          <h3>Mount Tai — Smart Split &amp; Summit</h3>
+          <div class="csh-mini-logistics">
+            <div><strong>DiDi Pin</strong>天外村游客中心</div>
+            <div><strong>Mode</strong>Bus + Cable Car</div>
+            <div><strong>Pace</strong>60+ Friendly</div>
+          </div>
+          <div class="csh-slip-cn">
+            <div class="csh-slip-cn-label">Show to Taxi / DiDi Driver</div>
+            <div class="csh-slip-cn-big">师傅你好，请去【泰山天外村游客中心】，谢谢！</div>
+            <div class="csh-slip-cn-en">Please take me to Mount Tai Tianwaicun Visitor Center.</div>
+          </div>
+          <div class="csh-slip-row pace"><strong>👴 60+ Pace:</strong> Parent rides cable car up; young adult hikes Shibapan (~3h) → reunite at Nantianmen &amp; ride down together.</div>
+          <div class="csh-slip-row avoid"><strong>⚠️ AVOID:</strong> Waiting past 16:30 to buy downhill cable car tickets (window closes ~17:00).</div>
+          <a href="/en/sample-handbook/" class="csh-slip-link">Open full 4-day Jinan &amp; Mount Tai sample →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FOCUSED 3-COLUMN DECISION + 2 COMPANION STRIPS -->
+    <section id="pricing" class="csh-band-white">
+      <div class="csh-sec-head">
+        <span class="csh-eyebrow">Pick what fits your stage</span>
+        <h2>Simple, transparent China planning.</h2>
+        <p>Already drafted a route? Fix it in 48 hours. Starting from scratch? Let me build your complete offline handbook.</p>
+        <div class="csh-founding-pill">Founding rate: 15% off paid plans for our first 10 travelers · Pay nothing until we confirm fit</div>
+      </div>
+
+      <div class="csh-grid-3">
+        <!-- LEFT: $59 Audit -->
+        <div class="csh-p-card">
+          <span class="csh-fit-tag csh-fit-gray">ALREADY HAVE A DRAFT?</span>
+          <h3>Online Deep-Dive &amp; Audit</h3>
+          <p class="csh-p-who">Best if you already built a route and want a local to catch hidden rail, visa, and timing traps.</p>
+          <div class="csh-p-price-area">
+            <div class="csh-p-price">US$59 <span class="csh-p-unit">/ one-time</span></div>
+            <div class="csh-p-tiers">Written delivery in 48h · WhatsApp / WeChat</div>
+          </div>
+          <ul class="csh-p-list">
+            <li>Full written audit of your draft route &amp; realistic transit buffers</li>
+            <li>Specific fixes for 12306 trains, Alipay/WeChat &amp; hotel neighborhoods</li>
+            <li>3 days of follow-up Q&amp;A in your chat so every link &amp; Chinese address stays saved</li>
+          </ul>
+          <button type="button" class="csh-btn csh-btn-outline" onclick="window.cshSelectPlan('Online Deep-Dive & Audit ($59)')">Fix My Draft Route →</button>
+        </div>
+
+        <!-- CENTER: FOCAL POINT CORE HANDBOOK -->
+        <div class="csh-p-card center">
+          <span class="csh-fit-tag csh-fit-blue">MOST CHOSEN · SAVES 20+ HOURS</span>
+          <h3>Custom China Trip Handbook</h3>
+          <p class="csh-p-who">Best if you haven't locked hotels &amp; trains yet and want a ready-to-use offline playbook.</p>
+          <div class="csh-p-price-area">
+            <div class="csh-p-price">US$19.90 <span class="csh-p-unit">/ day</span></div>
+            <div class="csh-p-tiers">5–9d $19.90 · 10–14d $17.90 · 15d+ $15.90 (5-day min.)</div>
+            <div class="csh-calc-inline">
+              <span><strong>Your trip:</strong></span>
+              <span>
+                <input id="cshDayInput" type="number" min="5" max="30" value="10" oninput="window.cshUpdateCalc()" /> days =
+                <strong id="cshCalcTotal" style="color:#1d4ed8;">$179.00</strong>
+              </span>
+            </div>
+          </div>
+          <ul class="csh-p-list">
+            <li><strong>Day-by-day route</strong> timed on live 12306 rail &amp; Amap transfers</li>
+            <li><strong>Bilingual Chinese cards</strong> for taxis, restaurants &amp; ticket windows</li>
+            <li><strong>Dated 20:00 booking calendar</strong> (Forbidden City, museums, trains)</li>
+            <li><strong>2–3 vetted foreign-friendly hotels per city</strong> + rainy-day Plan Bs</li>
+            <li>Delivered as offline PDF in 48–72h + <strong>2 free revisions</strong></li>
+          </ul>
+          <button type="button" class="csh-btn csh-btn-primary" onclick="window.cshSelectPlan('Custom China Trip Handbook ($19.90 / $17.90 / $15.90 per day)')">Get My Custom Handbook →</button>
+          <a href="/en/sample-handbook/" class="csh-sample-under">👀 See a full 4-day online sample first →</a>
+        </div>
+
+        <!-- RIGHT: VIP ANCHOR -->
+        <div class="csh-p-card vip">
+          <span class="csh-fit-tag csh-fit-gold">ZERO-STRESS · UP TO 14 DAYS</span>
+          <h3>VIP Full-Journey Concierge</h3>
+          <p class="csh-p-who">Best for families, seniors, or busy professionals who want every ticket queued and live backup.</p>
+          <div class="csh-p-price-area">
+            <div class="csh-p-price">US$799 <span class="csh-p-unit">/ up to 14 days</span></div>
+            <div class="csh-p-tiers" style="color:#94a3b8;">All-inclusive planning + live Mandarin support</div>
+          </div>
+          <ul class="csh-p-list">
+            <li>Full 14-day Custom Handbook + unlimited pre-trip revisions</li>
+            <li><strong style="color:#fff;">Assisted Official Bookings:</strong> we log into your own official accounts to fill &amp; queue tickets — you just tap Pay directly</li>
+            <li>14 days of priority WhatsApp/WeChat + Mandarin phone calls in China</li>
+            <li>1× 30-minute pre-trip briefing call before you fly</li>
+          </ul>
+          <button type="button" class="csh-btn csh-btn-gold" onclick="window.cshSelectPlan('VIP Full-Journey Concierge ($799 / up to 14 days)')">Inquire About VIP →</button>
+        </div>
+      </div>
+
+      <!-- TWO COMPANION STRIPS -->
+      <div class="csh-strips">
+        <div class="csh-strip csh-strip-addon">
+          <div>
+            <h4 style="color:#92400e;">Optional Add-On: On-Trip Remote Assistant (US$35 / day · 7–13d $32 · 14d+ $30)</h4>
+            <p>Add daily WhatsApp/WeChat backup in China (08:00–22:00 Beijing Time) + direct Mandarin phone calls to hotels, restaurants &amp; drivers. Available standalone or paired with any plan. No funds held.</p>
+          </div>
+          <button type="button" class="csh-btn csh-btn-amber-outline" onclick="window.cshSelectPlan('On-Trip Remote Assistant ($35 / $32 / $30 per day)')">Add On-Trip Support →</button>
+        </div>
+
+        <div class="csh-strip csh-strip-free">
+          <div>
+            <h4 style="color:#065f46;">Not sure if you even need a paid plan? Start with a Free Quick Check.</h4>
+            <p>Send 1–2 quick questions (e.g. 240h visa flight check or 2 free hotel picks for your budget). I’ll reply within 48h and tell you honestly whether a paid plan is worth it for your trip.</p>
+          </div>
+          <button type="button" class="csh-btn csh-btn-emerald-outline" onclick="window.cshSelectPlan('Free — Quick Route & Hotel Check')">Get a Free Quick Check →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FORM SECTION -->
+    <section id="inquire" class="csh-band-slate">
+      <div class="csh-form-split">
+        <div>
+          <span class="csh-eyebrow">Get started</span>
+          <h2>Tell me about your trip.</h2>
+          <div class="csh-step-cards">
+            <div class="csh-step-card"><strong>1. Send your brief (free)</strong>Takes 40 seconds. Zero upfront payment.</div>
+            <div class="csh-step-card"><strong>2. Confirm fit within 48h</strong>I review your dates first and only send payment details once you confirm you want to proceed.</div>
+            <div class="csh-step-card"><strong>3. Receive &amp; refine</strong>48–72h delivery with free revisions before you fly.</div>
+          </div>
+          <div class="csh-email-pill">
+            Prefer direct email? Write to <a href="mailto:hello@chinastarterhub.com" style="color:#1d4ed8;font-weight:700;">hello@chinastarterhub.com</a>
+          </div>
+        </div>
+
+        <div class="csh-form-shell">
+          <div class="csh-form-header">
+            <h3>Trip Inquiry Form</h3>
+            <p>Zero upfront charge · Replies go straight to your email within 48 hours</p>
+          </div>
+          <form id="cshConsultForm" class="csh-form-body" action="https://formspree.io/f/mqpbzzgk" method="POST">
+            <input type="hidden" name="_subject" value="New Trip Inquiry — China Starter Hub" />
+            <div class="csh-field">
+              <label for="cshPlanSelect">Service</label>
+              <select id="cshPlanSelect" name="service" required>
+                <option value="Custom China Trip Handbook ($19.90 / $17.90 / $15.90 per day)">Custom China Trip Handbook (US$19.90 / $17.90 / $15.90 per day)</option>
+                <option value="Online Deep-Dive & Audit ($59)">Online Deep-Dive &amp; Audit (US$59)</option>
+                <option value="VIP Full-Journey Concierge ($799 / up to 14 days)">VIP Full-Journey Concierge (US$799 · up to 14 days)</option>
+                <option value="On-Trip Remote Assistant ($35 / $32 / $30 per day)">On-Trip Remote Assistant (US$35 / $32 / $30 per day)</option>
+                <option value="Free — Quick Route & Hotel Check">Free — Quick Route &amp; Hotel Check</option>
+                <option value="General Question / Other">General Question / Site Feedback</option>
+              </select>
+            </div>
+            <div class="csh-two-col">
+              <div class="csh-field">
+                <label for="cshDates">Dates &amp; length</label>
+                <input id="cshDates" name="dates" type="text" placeholder="e.g., Oct 12–22 (10 days)" required />
+              </div>
+              <div class="csh-field">
+                <label for="cshCities">Cities in mind</label>
+                <input id="cshCities" name="cities" type="text" placeholder="e.g., Beijing, Xi'an, Chengdu" required />
+              </div>
+            </div>
+            <div class="csh-field">
+              <label>Travel style (optional)</label>
+              <div class="csh-style-tags">
+                <label><input type="checkbox" name="travel_style" value="Culture" /> Culture</label>
+                <label><input type="checkbox" name="travel_style" value="Local Food" /> Local Food</label>
+                <label><input type="checkbox" name="travel_style" value="Nature" /> Nature</label>
+                <label><input type="checkbox" name="travel_style" value="Slow Pace" /> Slow Pace</label>
+                <label><input type="checkbox" name="travel_style" value="Family / Seniors" /> Family / Seniors</label>
+              </div>
+            </div>
+            <div class="csh-field">
+              <label for="cshDetails">Questions or draft route</label>
+              <textarea id="cshDetails" name="details" rows="3" placeholder="Share your travelers (e.g. ages/pace), budget, or what you're stuck on..." required></textarea>
+            </div>
+            <div class="csh-two-col">
+              <div class="csh-field">
+                <label for="cshEmail">Email</label>
+                <input id="cshEmail" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+              <div class="csh-field">
+                <label for="cshMessenger">WhatsApp / WeChat (optional)</label>
+                <input id="cshMessenger" name="messenger" type="text" placeholder="+1 ... or WeChat ID" />
+              </div>
+            </div>
+            <button id="cshSubmitBtn" type="submit" class="csh-btn csh-btn-primary" style="width:100%;padding:12px;">Send my trip details →</button>
+            <p style="margin:10px 0 0;text-align:center;font-size:12.5px;color:#64748b;">
+              No upfront charge · <a href="/en/privacy/#refund-policy" style="color:#2563eb;text-decoration:underline;">View Payment &amp; Refund Policy</a>
+            </p>
+            <div id="cshSubmitOk" class="csh-form-msg ok" style="display:none;">
+              ✅ Thanks! Your trip brief has been sent. I’ll review it and reply to your email within 48 hours.
+            </div>
+            <div id="cshSubmitErr" class="csh-form-msg err" style="display:none;">
+              Something went wrong sending the form. Please email <strong>hello@chinastarterhub.com</strong> directly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FAQ -->
+    <section class="csh-band-white" style="padding-bottom:12px;">
+      <span class="csh-eyebrow">FAQ</span>
+      <h2>Quick answers before you book</h2>
+      <div class="csh-faq-grid">
+        <details class="csh-faq-card">
+          <summary>Is my plan human-made in China, or AI?</summary>
+          <p>Built and checked by hand in China on live 12306 rail schedules, Amap transit times, and current 2026 foreign-passport rules.</p>
+        </details>
+        <details class="csh-faq-card">
+          <summary>What if my dates change or I want edits?</summary>
+          <p>Custom Handbooks include 2 free rounds of revisions before departure (unlimited pre-trip edits on VIP).</p>
+        </details>
+        <details class="csh-faq-card">
+          <summary>How does VIP Assisted Official Booking work?</summary>
+          <p>We log into your own official accounts (12306, Forbidden City, museums) to fill passport details and queue bookings — you verify and tap Pay directly on the official platform.</p>
+        </details>
+        <details class="csh-faq-card">
+          <summary>Do you charge commissions on hotels or tickets?</summary>
+          <p>No — 0% kickbacks or markups. You pay official platforms (12306, hotels, attractions) directly, so every booking stays in your own name and under your control.</p>
+        </details>
+      </div>
+    </section>
+  </div>
+
+  <style>
+    .csh-consult { color: #0f172a; line-height: 1.6; }
+    .csh-eyebrow {
+      font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      color: #2563eb; margin-bottom: 8px; display: block;
+    }
+    .csh-consult h1, .csh-consult h2, .csh-consult h3 {
+      font-weight: 800; letter-spacing: -0.02em; margin: 0; color: #0f172a;
+    }
+    .csh-consult h1 { font-size: clamp(28px, 3.8vw, 38px); line-height: 1.16; }
+    .csh-consult h2 { font-size: clamp(22px, 2.8vw, 28px); line-height: 1.25; }
+    .csh-consult h3 { font-size: 19px; line-height: 1.3; font-weight: 700; }
+
+    .csh-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 11px 18px; font-size: 14px; font-weight: 600;
+      text-decoration: none; cursor: pointer; border-radius: 10px; border: 1px solid transparent; transition: .15s;
+    }
+    .csh-btn-primary { background: #2563eb; color: #fff; }
+    .csh-btn-primary:hover { background: #1d4ed8; }
+    .csh-btn-outline { background: #fff; color: #0f172a; border-color: #cbd5e1; }
+    .csh-btn-outline:hover { border-color: #2563eb; color: #2563eb; }
+    .csh-btn-gold { background: #f59e0b; color: #0f172a; }
+    .csh-btn-gold:hover { background: #fbbf24; }
+    .csh-btn-emerald-outline { background: #fff; color: #065f46; border-color: #6ee7b7; }
+    .csh-btn-emerald-outline:hover { background: #ecfdf5; border-color: #059669; }
+    .csh-btn-amber-outline { background: #fff; color: #92400e; border-color: #fcd34d; }
+    .csh-btn-amber-outline:hover { background: #fef3c7; border-color: #d97706; }
+
+    /* Hero */
+    .csh-hero {
+      background: linear-gradient(135deg, #eff6ff 0%, #eef2ff 55%, #ffffff 100%);
+      border: 1px solid #dbeafe;
+      border-radius: 20px;
+      padding: 36px 32px;
+      margin-bottom: 36px;
+    }
+    .csh-hero-grid { display: grid; grid-template-columns: 1.18fr 0.95fr; gap: 30px; align-items: center; }
+    @media (max-width: 840px) {
+      .csh-hero { padding: 24px 20px; }
+      .csh-hero-grid { grid-template-columns: 1fr; gap: 22px; }
+    }
+    .csh-lead { font-size: 15.5px; color: #475569; margin: 14px 0 18px; }
+    .csh-creds { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .csh-cred-chip {
+      background: #fff; border: 1px solid #bfdbfe; border-radius: 999px;
+      padding: 5px 12px; font-size: 12.5px; color: #1e3a8a; font-weight: 600;
+    }
+    .csh-hero-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .csh-link-sub { color: #2563eb; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+    .csh-sample-slip {
+      background: #fff; border: 1px solid #bfdbfe; border-radius: 16px;
+      padding: 18px 20px; box-shadow: 0 8px 24px rgba(37,99,235,0.08);
+    }
+    .csh-slip-top {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      color: #0f766e; padding-bottom: 10px; border-bottom: 1px solid #f1f5f9; margin-bottom: 10px;
+    }
+    .csh-slip-badge {
+      background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe;
+      padding: 2px 8px; border-radius: 999px; font-size: 11px; text-transform: none; letter-spacing: 0;
+    }
+    .csh-mini-logistics {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px;
+      padding: 8px 10px; margin: 10px 0; font-size: 12.5px; color: #0f172a;
+    }
+    .csh-mini-logistics strong {
+      display: block; font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em; color: #64748b;
+    }
+    .csh-slip-cn {
+      background: #fffbeb; border: 2px solid #f59e0b;
+      border-radius: 10px; padding: 10px 13px; margin: 10px 0;
+    }
+    .csh-slip-cn-label {
+      font-size: 10.5px; letter-spacing: 0.07em; text-transform: uppercase; color: #b45309; font-weight: 800;
+    }
+    .csh-slip-cn-big { font-size: 16.5px; font-weight: 700; color: #0f172a; line-height: 1.4; margin: 4px 0 6px; }
+    .csh-slip-cn-en {
+      font-size: 12px; color: #475569; border-top: 1px dashed rgba(180,83,9,0.35); padding-top: 5px;
+    }
+    .csh-slip-row {
+      font-size: 12.5px; line-height: 1.45; padding: 7px 10px; border-radius: 8px; margin-top: 7px;
+    }
+    .csh-slip-row.pace { background: #f0f9ff; border: 1px solid #bae6fd; color: #0c4a6e; }
+    .csh-slip-row.avoid { background: #fef2f2; border: 1px solid #fecaca; color: #7f1d1d; }
+    .csh-slip-link {
+      display: inline-block; margin-top: 10px; font-size: 13.5px; font-weight: 700;
+      color: #2563eb; text-decoration: none;
+    }
+    .csh-slip-link:hover { text-decoration: underline; }
+
+    /* Pricing */
+    .csh-band-white { padding: 12px 0 40px; }
+    .csh-sec-head { text-align: center; max-width: 680px; margin: 0 auto 28px; }
+    .csh-sec-head p { margin: 8px 0 0; color: #475569; font-size: 15px; }
+    .csh-founding-pill {
+      display: inline-block; margin-top: 12px;
+      font-size: 12.5px; font-weight: 600; color: #92400e;
+      background: #fffbeb; border: 1px solid #fde68a; border-radius: 999px; padding: 5px 14px;
+    }
+    .csh-grid-3 { display: grid; grid-template-columns: 0.95fr 1.15fr 0.95fr; gap: 16px; align-items: stretch; }
+    @media (max-width: 880px) { .csh-grid-3 { grid-template-columns: 1fr; } }
+
+    .csh-p-card {
+      border-radius: 18px; padding: 22px; display: flex; flex-direction: column;
+      border: 1px solid #e2e8f0; background: #f8fafc;
+    }
+    .csh-p-card.center {
+      background: linear-gradient(180deg, #eff6ff 0%, #ffffff 42%);
+      border: 2px solid #2563eb;
+      box-shadow: 0 14px 34px rgba(37,99,235,0.13);
+      transform: translateY(-4px);
+    }
+    @media (max-width: 880px) { .csh-p-card.center { transform: none; } }
+    .csh-p-card.vip {
+      background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+      border-color: #334155; color: #f8fafc;
+    }
+    .csh-fit-tag {
+      display: inline-block; align-self: flex-start;
+      font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 8px; margin-bottom: 12px;
+    }
+    .csh-fit-gray { background: #e2e8f0; color: #334155; }
+    .csh-fit-blue { background: #2563eb; color: #fff; }
+    .csh-fit-gold { background: rgba(251,191,36,0.18); color: #fbbf24; border: 1px solid rgba(251,191,36,0.35); }
+    .csh-p-card h3 { font-size: 19px; margin-bottom: 4px; }
+    .csh-p-card.vip h3 { color: #fff; }
+    .csh-p-who { font-size: 13.5px; color: #475569; margin: 0 0 14px; }
+    .csh-p-card.vip .csh-p-who { color: #cbd5e1; }
+    .csh-p-price-area {
+      padding: 12px 0 14px; margin-bottom: 14px;
+      border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;
+    }
+    .csh-p-card.center .csh-p-price-area { border-color: #dbeafe; }
+    .csh-p-card.vip .csh-p-price-area { border-color: rgba(255,255,255,0.12); }
+    .csh-p-price { font-size: 28px; font-weight: 800; line-height: 1.1; color: #0f172a; }
+    .csh-p-card.center .csh-p-price { color: #1d4ed8; }
+    .csh-p-card.vip .csh-p-price { color: #fbbf24; }
+    .csh-p-unit { font-size: 13px; font-weight: 500; color: #64748b; }
+    .csh-p-card.vip .csh-p-unit { color: #94a3b8; }
+    .csh-p-tiers { font-size: 12px; color: #64748b; margin-top: 6px; }
+
+    .csh-calc-inline {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      margin-top: 10px; background: #fff; border: 1px solid #93c5fd; border-radius: 10px;
+      padding: 7px 10px; font-size: 13px;
+    }
+    .csh-calc-inline input {
+      width: 48px; border: 1px solid #cbd5e1; border-radius: 6px; padding: 2px 4px;
+      text-align: center; font-weight: 700; font-size: 13px;
+    }
+    .csh-p-list {
+      list-style: none; padding: 0; margin: 0 0 18px; flex: 1;
+      display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; color: #475569;
+    }
+    .csh-p-card.vip .csh-p-list { color: #cbd5e1; }
+    .csh-p-list li { padding-left: 18px; position: relative; }
+    .csh-p-list li::before { content: "✓"; position: absolute; left: 0; font-weight: 800; color: #2563eb; }
+    .csh-p-card.vip .csh-p-list li::before { color: #fbbf24; }
+    .csh-p-card .csh-btn { width: 100%; margin-top: auto; }
+    .csh-sample-under {
+      display: block; text-align: center; margin-top: 10px; font-size: 13px; font-weight: 600;
+      color: #1d4ed8; text-decoration: none;
+    }
+    .csh-sample-under:hover { text-decoration: underline; }
+
+    /* Strips */
+    .csh-strips { display: flex; flex-direction: column; gap: 12px; margin-top: 18px; }
+    .csh-strip {
+      border-radius: 14px; padding: 16px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    }
+    .csh-strip-addon { background: #fffbeb; border: 1px solid #fde68a; }
+    .csh-strip-free  { background: #ecfdf5; border: 1px solid #a7f3d0; }
+    .csh-strip h4 { margin: 0 0 3px; font-size: 15px; font-weight: 700; }
+    .csh-strip p  { margin: 0; font-size: 13.5px; color: #475569; max-width: 680px; }
+
+    /* Form Band */
+    .csh-band-slate {
+      background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 20px;
+      padding: 36px 32px; margin-bottom: 36px;
+    }
+    @media (max-width: 820px) { .csh-band-slate { padding: 24px 18px; } }
+    .csh-form-split { display: grid; grid-template-columns: 0.85fr 1.35fr; gap: 32px; align-items: start; }
+    @media (max-width: 820px) { .csh-form-split { grid-template-columns: 1fr; gap: 22px; } }
+    .csh-step-cards { display: flex; flex-direction: column; gap: 10px; margin: 18px 0; }
+    .csh-step-card {
+      background: #fff; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb;
+      border-radius: 12px; padding: 12px 14px; font-size: 13.5px; color: #475569;
+    }
+    .csh-step-card strong { color: #0f172a; display: block; margin-bottom: 2px; }
+    .csh-email-pill {
+      background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px;
+      padding: 12px 14px; font-size: 13.5px; color: #1e3a8a;
+    }
+    .csh-form-shell {
+      background: #fff; border: 1px solid #cbd5e1; border-radius: 18px; overflow: hidden;
+      box-shadow: 0 10px 28px rgba(15,23,42,0.06);
+    }
+    .csh-form-header {
+      background: linear-gradient(90deg, #2563eb 0%, #1d4ed8 100%);
+      color: #fff; padding: 16px 24px;
+    }
+    .csh-form-header h3 { color: #fff; font-size: 17px; margin: 0 0 2px; }
+    .csh-form-header p { margin: 0; font-size: 13px; color: #dbeafe; }
+    .csh-form-body { padding: 22px 24px; }
+    .csh-field { margin-bottom: 14px; }
+    .csh-field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #0f172a; }
+    .csh-field input, .csh-field select, .csh-field textarea {
+      width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 10px;
+      font-size: 14px; background: #f8fafc; color: #0f172a;
+    }
+    .csh-field input:focus, .csh-field select:focus, .csh-field textarea:focus {
+      outline: none; background: #fff; border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+    }
+    .csh-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 580px) { .csh-two-col { grid-template-columns: 1fr; } }
+    .csh-style-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .csh-style-tags label {
+      display: inline-flex; align-items: center; gap: 5px; border: 1px solid #cbd5e1;
+      padding: 5px 10px; border-radius: 8px; font-size: 12.5px; font-weight: 500; cursor: pointer; background: #f8fafc;
+    }
+    .csh-style-tags input { width: auto; margin: 0; }
+    .csh-form-msg { margin-top: 12px; padding: 10px 12px; font-size: 13.5px; border-radius: 8px; }
+    .csh-form-msg.ok { background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; }
+    .csh-form-msg.err { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; }
+
+    /* FAQ */
+    .csh-faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 20px; }
+    @media (max-width: 720px) { .csh-faq-grid { grid-template-columns: 1fr; } }
+    details.csh-faq-card {
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 15px 18px;
+    }
+    details.csh-faq-card summary {
+      list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      font-size: 15px; font-weight: 700; color: #0f172a;
+    }
+    details.csh-faq-card summary::-webkit-details-marker { display: none; }
+    details.csh-faq-card summary::after { content: "+"; font-size: 19px; color: #2563eb; font-weight: 500; }
+    details.csh-faq-card[open] summary::after { content: "−"; }
+    details.csh-faq-card p { margin: 10px 0 0; font-size: 13.5px; color: #475569; }
+  </style>
+
+  <script is:inline>
+    window.cshUpdateCalc = function () {
+      var el = document.getElementById('cshDayInput');
+      if (!el) return;
+      var d = parseInt(el.value, 10);
+      if (isNaN(d) || d < 5) d = 5;
+      var rate = d >= 15 ? 15.9 : (d >= 10 ? 17.9 : 19.9);
+      var out = document.getElementById('cshCalcTotal');
+      if (out) out.textContent = '$' + (d * rate).toFixed(2);
+    };
+    window.cshSelectPlan = function (val) {
+      var sel = document.getElementById('cshPlanSelect');
+      var target = document.getElementById('inquire');
+      if (sel) sel.value = val;
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+      if (sel) sel.focus();
+    };
+    (function () {
+      var form = document.getElementById('cshConsultForm');
+      if (!form) return;
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var btn = document.getElementById('cshSubmitBtn');
+        var ok = document.getElementById('cshSubmitOk');
+        var err = document.getElementById('cshSubmitErr');
+        if (ok) ok.style.display = 'none';
+        if (err) err.style.display = 'none';
+        if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
+        fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        }).then(function (res) {
+          if (res.ok) {
+            form.reset();
+            if (ok) ok.style.display = 'block';
+          } else {
+            if (err) err.style.display = 'block';
+          }
+        }).catch(function () {
+          if (err) err.style.display = 'block';
+        }).finally(function () {
+          if (btn) { btn.disabled = false; btn.textContent = 'Send my trip details →'; }
+        });
+      });
+    })();
+  </script>
 </Layout>

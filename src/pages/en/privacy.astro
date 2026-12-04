@@ -1,93 +1,206 @@
 ---
 import Layout from '@layouts/Layout.astro';
-const title = 'Privacy Policy — China Starter Hub';
-const description = 'How we handle your information and protect your privacy.';
+const title = 'Privacy & Refund Policy — China Starter Hub';
+const description = 'How China Starter Hub handles your privacy, uses analytics and inquiry forms, and manages payments and refunds for custom China trip planning.';
 ---
 
 <Layout title={title} description={description} lang="en">
-  <article class="max-w-3xl mx-auto py-12">
+  <article class="max-w-3xl mx-auto py-10">
     <!-- Header -->
-    <header class="text-center mb-12">
-      <div class="text-sm text-brand-600 font-medium tracking-wide uppercase mb-3">Legal</div>
-      <h1 class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight mb-4">
-        Privacy Policy
+    <header class="text-center mb-10">
+      <div class="text-xs font-bold text-brand-600 tracking-wider uppercase mb-3">Legal &amp; Terms</div>
+      <h1 class="text-3xl md:text-5xl font-bold text-gray-900 leading-tight mb-3">
+        Privacy &amp; Refund Policy
       </h1>
-      <p class="text-sm text-gray-400">Last updated: June 2026</p>
+      <p class="text-sm text-gray-400 mb-6">Last updated: December 2026</p>
+      <div class="inline-flex flex-wrap justify-center gap-2">
+        <a href="#privacy-policy" class="px-4 py-1.5 rounded-full text-sm font-medium bg-gray-100 text-gray-700 hover:bg-brand-50 hover:text-brand-700 transition no-underline">Privacy Policy</a>
+        <a href="#refund-policy" class="px-4 py-1.5 rounded-full text-sm font-medium bg-brand-50 text-brand-700 hover:bg-brand-100 transition no-underline">Payment &amp; Refund Policy</a>
+      </div>
     </header>
 
-    <div class="prose prose-gray max-w-none">
-      <p class="text-lg leading-relaxed text-gray-700 mb-6">
-        At China Starter Hub, we respect your privacy and are committed to protecting any information you choose to share with us.
-      </p>
-
-      <hr class="my-10 border-gray-200" />
-
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">Information We Collect</h2>
-
-      <p class="text-lg leading-relaxed text-gray-700 mb-6">
-        When you visit our website, we may automatically collect limited non-personal information such as browser type, device information, pages visited, and general usage data.
-      </p>
-
-      <p class="text-lg leading-relaxed text-gray-700 mb-6">
-        If you contact us directly, we may collect information that you voluntarily provide, such as your name and email address.
-      </p>
-
-      <hr class="my-10 border-gray-200" />
-
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">How We Use Information</h2>
-
-      <p class="text-lg leading-relaxed text-gray-700 mb-6">
-        We use the collected information to:
-      </p>
-
-      <div class="bg-gray-50 border border-gray-100 rounded-xl p-6 mb-6 not-prose">
-        <ul class="list-disc pl-5 space-y-2 text-gray-700 m-0">
-          <li>Improve our website and content</li>
-          <li>Understand how visitors use our resources</li>
-          <li>Respond to inquiries and feedback</li>
-          <li>Maintain and improve the user experience</li>
-        </ul>
+    <!-- PART 1: PRIVACY POLICY -->
+    <section id="privacy-policy" class="scroll-mt-24 space-y-6">
+      <div>
+        <div class="text-xs font-bold tracking-wider uppercase text-brand-600 mb-2">Part 1 · Privacy</div>
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Privacy Policy</h2>
+        <p class="text-base leading-relaxed text-gray-600">
+          At China Starter Hub, we collect only the minimum information needed to run this site and respond to your travel inquiries. <strong class="text-gray-900">We never sell or rent your personal information.</strong>
+        </p>
       </div>
 
-      <p class="text-lg leading-relaxed text-gray-700 mb-6">
-        We do not sell or rent your personal information.
+      <div class="grid md:grid-cols-2 gap-4">
+        <div class="bg-white border border-gray-200 rounded-xl p-5">
+          <h3 class="text-base font-bold text-gray-900 mb-2">Information We Collect</h3>
+          <p class="text-sm leading-relaxed text-gray-600 m-0">
+            <strong>Site visits:</strong> Anonymous usage data (pages viewed, browser/device type, general region) collected via Google Analytics.<br />
+            <strong>Inquiries:</strong> Details you voluntarily submit via our contact form or email (such as your email address, travel dates, cities, and optional WhatsApp/WeChat handle).
+          </p>
+        </div>
+
+        <div class="bg-white border border-gray-200 rounded-xl p-5">
+          <h3 class="text-base font-bold text-gray-900 mb-2">How We Use It</h3>
+          <ul class="list-disc pl-5 space-y-1.5 text-sm text-gray-600 m-0">
+            <li>Reply to your travel questions and prepare custom itineraries</li>
+            <li>Improve guide accuracy and site navigation</li>
+            <li>Keep our guides up to date for international visitors</li>
+          </ul>
+        </div>
+
+        <div class="bg-white border border-gray-200 rounded-xl p-5">
+          <h3 class="text-base font-bold text-gray-900 mb-2">Third-Party Services &amp; Cookies</h3>
+          <p class="text-sm leading-relaxed text-gray-600 m-0">
+            We use <strong>Google Analytics</strong> (aggregated traffic analytics) and <strong>Formspree</strong> (to securely forward contact form submissions to our inbox). You can disable cookies anytime in your browser settings. External links to official portals or booking platforms are governed by those sites’ own privacy policies.
+          </p>
+        </div>
+
+        <div class="bg-white border border-gray-200 rounded-xl p-5">
+          <h3 class="text-base font-bold text-gray-900 mb-2">Data Security &amp; Deletion</h3>
+          <p class="text-sm leading-relaxed text-gray-600 m-0">
+            We take reasonable measures to protect your messages and never share your trip details with third parties. You may email <a href="mailto:hello@chinastarterhub.com" class="text-brand-600 hover:underline">hello@chinastarterhub.com</a> at any time to request deletion of your inquiry records.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="my-12 border-gray-200" />
+
+    <!-- PART 2: PAYMENT & REFUND POLICY -->
+    <section id="refund-policy" class="scroll-mt-24">
+      <div class="text-xs font-bold tracking-wider uppercase text-brand-600 mb-2">Part 2 · Trip Planning Terms</div>
+      <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Payment &amp; Refund Policy</h2>
+      <p class="text-base leading-relaxed text-gray-600 mb-6">
+        China Starter Hub provides independent digital trip planning and remote travel consulting. Planning fees cover research, custom route design, and advisory time only — completely separate from third-party flights, hotels, trains, and tickets.
       </p>
 
-      <hr class="my-10 border-gray-200" />
+      <!-- Clean At-a-Glance Summary Table -->
+      <div class="overflow-x-auto border border-gray-200 rounded-xl mb-8 bg-white">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="bg-gray-50 border-b border-gray-200 text-gray-700">
+              <th class="py-3 px-4 font-semibold">Service</th>
+              <th class="py-3 px-4 font-semibold">Payment Timing</th>
+              <th class="py-3 px-4 font-semibold">Refund &amp; Revision Rule</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-100 text-gray-600">
+            <tr>
+              <td class="py-4 px-4 font-semibold text-gray-900 align-top">Route Audit &amp;<br />Custom Handbook</td>
+              <td class="py-4 px-4 align-top">
+                <div class="font-semibold text-gray-900">100% upfront</div>
+                <div class="text-xs text-gray-500 mt-0.5">After fit confirmation</div>
+              </td>
+              <td class="py-4 px-4 align-top space-y-1.5">
+                <div><span class="inline-block px-2.5 py-0.5 rounded-md bg-amber-50 text-amber-800 font-semibold text-xs whitespace-nowrap">Non-refundable once paid</span></div>
+                <div class="text-xs text-gray-600">Includes <strong class="text-gray-900">2 free revisions</strong> · <span class="text-emerald-700 font-semibold">100% refund if late</span></div>
+              </td>
+            </tr>
+            <tr>
+              <td class="py-4 px-4 font-semibold text-gray-900 align-top">VIP Full-Journey<br />Concierge</td>
+              <td class="py-4 px-4 align-top">
+                <div class="font-semibold text-gray-900">50% + 50%</div>
+                <div class="text-xs text-gray-500 mt-0.5">Deposit + 7d pre-trip balance</div>
+              </td>
+              <td class="py-4 px-4 align-top space-y-1.5">
+                <div><span class="inline-block px-2.5 py-0.5 rounded-md bg-amber-50 text-amber-800 font-semibold text-xs whitespace-nowrap">50% deposit non-refundable</span></div>
+                <div class="text-xs text-gray-600"><strong class="text-gray-900">Unlimited</strong> pre-trip revisions</div>
+              </td>
+            </tr>
+            <tr>
+              <td class="py-4 px-4 font-semibold text-gray-900 align-top">On-Trip Remote<br />Assistant</td>
+              <td class="py-4 px-4 align-top">
+                <div class="font-semibold text-gray-900">100% upfront</div>
+                <div class="text-xs text-gray-500 mt-0.5">Before support start date</div>
+              </td>
+              <td class="py-4 px-4 align-top">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 font-semibold text-xs whitespace-nowrap">7+ days: 100%</span>
+                  <span class="px-2 py-0.5 rounded-md bg-gray-100 text-gray-700 font-semibold text-xs whitespace-nowrap">3–6 days: 80%</span>
+                  <span class="px-2 py-0.5 rounded-md bg-gray-100 text-gray-700 font-semibold text-xs whitespace-nowrap">1–2 days: 50%</span>
+                  <span class="px-2 py-0.5 rounded-md bg-amber-50 text-amber-800 font-semibold text-xs whitespace-nowrap">&lt;24h: 0%</span>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">Cookies</h2>
+      <!-- Clean Numbered Policy Cards -->
+      <div class="space-y-4">
+        <div class="bg-white border border-gray-200 rounded-xl p-5">
+          <div class="flex items-center gap-2.5 mb-1.5">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-brand-50 text-brand-700 text-xs font-bold">1</span>
+            <h3 class="text-base font-bold text-gray-900 m-0">Zero Upfront Charge on Inquiry</h3>
+          </div>
+          <p class="text-sm leading-relaxed text-gray-600 m-0 pl-8">
+            Submitting a trip inquiry is <strong class="text-gray-900">always free</strong>. Payment is only requested after we review your dates and confirm we can genuinely help.
+          </p>
+        </div>
 
-      <p class="text-lg leading-relaxed text-gray-700 mb-6">
-        Our website may use cookies and similar technologies to improve user experience and understand how visitors use our content.
-      </p>
+        <div class="bg-white border border-gray-200 rounded-xl p-5">
+          <div class="flex items-center gap-2.5 mb-1.5">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-brand-50 text-brand-700 text-xs font-bold">2</span>
+            <h3 class="text-base font-bold text-gray-900 m-0">Custom Digital Work (Non-Refundable Once Paid)</h3>
+          </div>
+          <p class="text-sm leading-relaxed text-gray-600 m-0 pl-8">
+            Because custom research begins immediately after payment to meet our <strong class="text-gray-900">48–72 hour turnaround</strong>, Route Audit and Custom Handbook fees are <strong class="text-gray-900">non-refundable once paid</strong> — including if your own travel plans change or are canceled. Every Custom Handbook includes <strong class="text-gray-900">2 complimentary rounds of revisions</strong> within your original trip scope before departure. For VIP Concierge, if you cancel 7+ days before departure after handbook delivery, the 50% deposit is retained and <strong class="text-gray-900">no remaining 50% balance is due</strong>.
+          </p>
+        </div>
 
-      <p class="text-lg leading-relaxed text-gray-700 mb-6">
-        You can manage or disable cookies through your browser settings.
-      </p>
+        <div class="bg-white border border-gray-200 rounded-xl p-5">
+          <div class="flex items-center gap-2.5 mb-1.5">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">3</span>
+            <h3 class="text-base font-bold text-gray-900 m-0">On-Time Delivery Guarantee (100% Refund)</h3>
+          </div>
+          <p class="text-sm leading-relaxed text-gray-600 m-0 pl-8">
+            If we fail to deliver your Route Audit or Custom Handbook within the promised <strong class="text-gray-900">48–72 hour window</strong> without prior notice and mutual agreement, you receive a <strong class="text-emerald-700">100% full refund</strong>.
+          </p>
+        </div>
 
-      <hr class="my-10 border-gray-200" />
+        <div class="bg-white border border-gray-200 rounded-xl p-5">
+          <div class="flex items-center gap-2.5 mb-2">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-brand-50 text-brand-700 text-xs font-bold">4</span>
+            <h3 class="text-base font-bold text-gray-900 m-0">On-Trip Remote Support (Tiered Cancellation) &amp; Third-Party Bookings</h3>
+          </div>
+          <p class="text-sm leading-relaxed text-gray-600 mb-2 pl-8">
+            Because we reserve dedicated 08:00–22:00 Beijing Time capacity for your dates, standalone On-Trip Remote Assistant cancellations follow a tiered schedule (based on Beijing Time before your scheduled start date):
+          </p>
+          <ul class="list-disc pl-12 space-y-1 text-sm text-gray-600 mb-3">
+            <li><strong class="text-emerald-700">7+ calendar days before start:</strong> 100% full refund</li>
+            <li><strong class="text-gray-900">3–6 calendar days before start:</strong> 80% refund (20% scheduling fee)</li>
+            <li><strong class="text-gray-900">24–71 hours (1–2 days) before start:</strong> 50% refund (50% scheduling fee)</li>
+            <li><strong class="text-amber-800">Under 24 hours or once support has started:</strong> Non-refundable (dates may be shifted once with advance notice, subject to availability)</li>
+          </ul>
+          <p class="text-sm leading-relaxed text-gray-600 m-0 pl-8">
+            We <strong class="text-gray-900">never mark up or hold funds</strong> for flights, hotels, trains, or tickets — all third-party bookings follow the official provider’s own cancellation rules.
+          </p>
+        </div>
 
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">Data Security</h2>
+        <div class="bg-white border border-gray-200 rounded-xl p-5">
+          <div class="flex items-center gap-2.5 mb-1.5">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-brand-50 text-brand-700 text-xs font-bold">5</span>
+            <h3 class="text-base font-bold text-gray-900 m-0">Advisory Scope &amp; Official Information Disclaimer</h3>
+          </div>
+          <p class="text-sm leading-relaxed text-gray-600 m-0 pl-8">
+            China Starter Hub is an <strong class="text-gray-900">independent travel planning and advisory service, not a licensed travel agency or tour operator</strong>. While we verify current visa rules, 12306 rail schedules, and attraction policies at the time of delivery, official rules, opening hours, and prices can change without notice — travelers remain responsible for final passport/visa compliance and day-of official checks.
+          </p>
+        </div>
+      </div>
+    </section>
 
-      <p class="text-lg leading-relaxed text-gray-700 mb-6">
-        We take reasonable measures to protect the information we collect. However, no method of transmission over the internet or electronic storage is completely secure.
-      </p>
+    <hr class="my-12 border-gray-200" />
 
-      <hr class="my-10 border-gray-200" />
-
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">Changes to This Policy</h2>
-
-      <p class="text-lg leading-relaxed text-gray-700 mb-6">
-        We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date.
-      </p>
-
-      <hr class="my-10 border-gray-200" />
-
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">Contact</h2>
-
-      <p class="text-lg leading-relaxed text-gray-700 mb-6">
-        If you have questions about this Privacy Policy, please get in touch with us through the <a href="/en/contact/" class="text-brand-600 hover:underline">contact page</a> on this website.
-      </p>
-    </div>
+    <!-- Footer Contact Box -->
+    <section class="bg-gray-50 border border-gray-200 rounded-xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div>
+        <h2 class="text-lg font-bold text-gray-900 mb-1">Questions about these terms?</h2>
+        <p class="text-sm text-gray-600 m-0">
+          Email <a href="mailto:hello@chinastarterhub.com" class="text-brand-600 font-medium hover:underline">hello@chinastarterhub.com</a> or visit our <a href="/en/contact/" class="text-brand-600 font-medium hover:underline">Contact &amp; Trip Planning page</a>. Policy updates are posted here with a revised date.
+        </p>
+      </div>
+      <a href="/en/contact/" class="shrink-0 px-4 py-2.5 rounded-lg bg-brand-600 text-white text-sm font-semibold hover:bg-brand-700 transition no-underline">
+        Back to Contact →
+      </a>
+    </section>
   </article>
 </Layout>

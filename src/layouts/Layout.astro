@@ -137,7 +137,7 @@ const alternateUrls = noAlternates
       "url": Astro.url.href,
       "inLanguage": currentLang,
       ...(schemaType === 'Article' && publishedDate ? { "datePublished": publishedDate } : {}),
-      ...(schemaType === 'Article' ? { "dateModified": modifiedDate || publishedDate } : {}),
+      ...(schemaType === 'Article' && (modifiedDate || publishedDate) ? { "dateModified": modifiedDate || publishedDate } : {}),
       ...(schemaType === 'Article' ? {
         "author": {
           "@type": "Person",

@@ -2,8 +2,8 @@
 import Layout from '@layouts/Layout.astro';
 import FAQPage from '../../../components/FAQPage.astro';
 
-const title = '【2026最新】中国旅行の交通完全ガイド｜高速鉄道・地下鉄・DiDiの乗り方と支払い';
-const description = '中国旅行・出張者向けの交通完全ガイド。高速鉄道（高鉄）の予約から地下鉄のQRコード乗車、DiDi配車アプリの使い方まで徹底解説。Alipay・クレカ決済対応で現金不要！';
+const title = '中国旅行の交通ガイド2026｜高鉄・地下鉄・DiDi完全攻略';
+const description = '【2026年12月更新】日本人旅行者向けに中国の高鉄・地下鉄QR乗車・DiDi配車を解説。Alipay＋日本クレカで現金不要の移動手順を3分で把握。';
 
 const faqs = [
   {
@@ -38,7 +38,7 @@ const faqs = [
       </h1>
       <p class="text-xl text-gray-600 mb-6">高速鉄道、地下鉄、DiDi、タクシー、シェア自転車 — 状況に応じた最適な交通手段の選び方。</p>
       <div class="flex items-center gap-4 text-sm text-gray-500">
-        <span>📅 最終更新：2026年6月</span>
+        <span>📅 最終更新：2026年12月</span>
         <span>⏱️ 読了時間：約5分</span>
       </div>
     </header>
@@ -73,37 +73,37 @@ const faqs = [
 
       <hr class="my-10 border-gray-200" />
 
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">地下鉄</h2>
+      <h2 id="metro" class="text-2xl font-bold text-gray-900 mb-4">地下鉄</h2>
 
       <p class="text-lg leading-relaxed text-gray-700 mb-6">中国の主要都市にはすべて優れた地下鉄システムがあります。北京と上海の地下鉄網は世界最長クラスです。案内表示とアナウンスは二ヶ国語（中国語＋英語）で、駅には明確な地図があります。通常、都市内での移動には最速の方法で、運賃も安く — 通常3～10元（約60～200円）です。</p>
 
       <hr class="my-10 border-gray-200" />
 
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">DiDi</h2>
+      <h2 id="didi" class="text-2xl font-bold text-gray-900 mb-4">DiDi</h2>
 
       <p class="text-lg leading-relaxed text-gray-700 mb-6">DiDiは中国版Uberで、広く使われています。DiDiアプリ、またはAlipayやWeChatのミニプログラムから利用できます。Alipay/WeChat Payに紐付けた国際クレジットカードで支払えます。ドアツードアの移動、特に荷物がある時や悪天候時に最適です。詳しい手順は<a href="/ja/transport/didi/" class="text-blue-600 hover:underline">DiDi設定ガイド</a>をご覧ください。</p>
 
       <hr class="my-10 border-gray-200" />
 
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">タクシー</h2>
+      <h2 id="taxis" class="text-2xl font-bold text-gray-900 mb-4">タクシー</h2>
 
       <p class="text-lg leading-relaxed text-gray-700 mb-6">タクシーは中国の都市のいたるところにあります。DiDiなどのライドシェアアプリよりは高くなりますが、街中ですぐに拾えます。難しいのはコミュニケーション — すべての運転手が英語を話せるわけではありません。目的地は必ず中国語で書いて運転手に見せてください。翻訳アプリも役立ちます。タクシーは現金とモバイル決済（Alipay、WeChat）に対応していますが、海外クレジットカードは使えません。</p>
 
       <hr class="my-10 border-gray-200" />
 
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">国内線</h2>
+      <h2 id="flights" class="text-2xl font-bold text-gray-900 mb-4">国内線</h2>
 
       <p class="text-lg leading-relaxed text-gray-700 mb-6">非常に長距離（北京から広州、上海から成都など）の場合、飛行機が時間を節約できます。主要航空会社には中国国際航空、中国南方航空、中国東方航空、海南航空などがあります。Trip.com（英語対応）または航空会社のアプリで予約できます。国内線は出発の1.5〜2時間前には空港に到着する必要があり、ほとんどの空港は市内から遠いため、そこに行くだけで45〜60分かかります。</p>
 
       <hr class="my-10 border-gray-200" />
 
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">シェア自転車</h2>
+      <h2 id="bikes" class="text-2xl font-bold text-gray-900 mb-4">シェア自転車</h2>
 
       <p class="text-lg leading-relaxed text-gray-700 mb-6">短距離の移動には、シェア自転車（Meituan Bike、DiDi Bike）があちこちにあります。AlipayまたはWeChat PayでQRコードをスキャンし、数元で乗れて、どこにでも駐輪できます。目的地までのラストワンマイルに最適です。</p>
 
       <hr class="my-10 border-gray-200" />
 
-      <h2 class="text-2xl font-bold text-gray-900 mb-4">交通機関の支払い</h2>
+      <h2 id="payment" class="text-2xl font-bold text-gray-900 mb-4">交通機関の支払い</h2>
 
       <p class="text-lg leading-relaxed text-gray-700 mb-6">中国の公共交通機関は、ほとんどすべてAlipayまたはWeChat Payで支払えます。地下鉄やバスはアプリ内で交通QRコードを有効にするだけで乗車でき、降車後に運賃が自動で引き落とされます。DiDiはアプリ上で決済が完結し、高速鉄道のチケットもオンライン予約が可能です。交通費に現金はほぼ不要ですが、念のため少額の現金を持っておくと安心です。</p>
 

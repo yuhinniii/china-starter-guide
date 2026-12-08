@@ -1,10 +1,26 @@
 ---
 import Layout from '@layouts/Layout.astro';
-const title = '【2026年最新】中国入国・ビザ完全ガイド｜ビザ免除条件・必要書類・入国手続き';
-const description = '2026年最新の中国入国・ビザ情報。日本人のビザ免除最新状況、240時間トランジットビザ免除、アライバルカードの書き方、入国審査の手順を徹底解説。ビザ診断ツール付き。';
+import FAQPage from '../../../components/FAQPage.astro';
+const title = '中国入国・ビザ免除（ノービザ）ガイド2026｜必要書類と入国審査';
+const description = '【2026年12月更新】日本人の中国30日間ノービザ（ビザ免除）条件、240時間トランジットビザ免除、上海浦東など空港の入国審査・アライバルカード手順を解説。';
 import SectionStats from '../../../components/SectionStats.astro';
 import ArticleGroups from '../../../components/ArticleGroups.astro';
 import { STATS, GROUPS, ITEMS, COUNT, COUNT_SINGULAR, type Lang } from '../../../data/visa';
+
+const faqs = [
+  {
+    question: "日本人は中国へビザなし（ノービザ）で何日間滞在できますか？",
+    answer: "日本の一般旅券（パスポート）保持者は、観光・ビジネス・親族訪問・トランジット目的であれば、最大30日間ビザなしで中国に入国・滞在できます。就労や留学など長期滞在には事前のビザ申請が必要です。"
+  },
+  {
+    question: "240時間トランジットビザ免除の条件は何ですか？",
+    answer: "240時間（10日間）トランジットビザ免除は、対象50カ国以上のパスポートを持ち、中国経由で第三国・地域（香港・マカオ・台湾を含む）へ向かう確定済み航空券を提示することで利用できます。日本人は通常の30日ノービザも利用可能です。"
+  },
+  {
+    question: "上海浦東空港などで日本人が入国審査を受ける際の手順は？",
+    answer: "到着後は①アライバルカード（入国カード）のオンライン事前登録または紙への記入、②外国人向けの自動指紋登録機での登録、③入国審査カウンターでパスポートとホテル予約・帰国便の提示、の3ステップで完了します。"
+  }
+];
 
 const lang: Lang = 'ja';
 
@@ -31,10 +47,18 @@ const groups = GROUPS.map((g, gi) => {
   <section class="max-w-5xl mx-auto px-6 py-12">
     
     <!-- Header -->
-    <header class="mb-10 text-center">
-      <h1 class="text-4xl font-extrabold text-gray-900 mb-3 leading-tight">中国旅行の準備をしよう</h1>
-      <p class="text-base text-gray-500 max-w-2xl mx-auto">中国旅行の前に準備すべきことすべて。</p>
+    <header class="mb-8 text-center">
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-3 leading-tight">中国入国・ビザ免除（ノービザ）完全ガイド【2026最新】</h1>
+      <p class="text-base text-gray-500 max-w-2xl mx-auto">日本人の30日間ノービザ条件、240時間トランジットビザ免除、上海・北京など主要空港の入国審査手順までひと目で確認。</p>
     </header>
+
+    <!-- Quick Answer (GEO Answer Island) -->
+    <div class="bg-gradient-to-r from-blue-50 to-indigo-50 border-l-4 border-blue-500 rounded-r-2xl p-6 mb-10 not-prose">
+      <p class="text-sm font-bold text-blue-900 mb-1.5">🎯 クイックアンサー（2026年最新）</p>
+      <p class="text-base text-blue-800 leading-relaxed">
+        日本の一般パスポートをお持ちの方は、観光・出張・トランジット目的なら<strong>最大30日間ビザ不要（ノービザ）</strong>で中国に入国できます。到着前に<strong>アライバルカード</strong>の入力と帰国便・ホテル予約の控えを用意しておけば、上海浦東や北京首都空港の入国審査もスムーズです。
+      </p>
+    </div>
 
     <!-- ビザチェッカー -->
     <div id="visa-checker" class="bg-white border border-gray-200 rounded-2xl p-6 md:p-8 mb-12 not-prose shadow-sm">
@@ -53,12 +77,12 @@ const groups = GROUPS.map((g, gi) => {
           <span class="text-base font-semibold text-gray-700">お持ちのパスポート（国籍）</span>
         </div>
         <div class="flex flex-wrap gap-2 mb-3 sm:justify-between">
+          <button class="quick-country px-3 py-2 rounded-full border border-gray-200 bg-white hover:bg-brand-50 hover:border-brand-200 transition text-xs font-medium text-gray-700 cursor-pointer" data-code="JP"><span class="mr-1">🇯🇵</span>日本 (Japan)</button>
           <button class="quick-country px-3 py-2 rounded-full border border-gray-200 bg-white hover:bg-brand-50 hover:border-brand-200 transition text-xs font-medium text-gray-700 cursor-pointer" data-code="US"><span class="mr-1">🇺🇸</span>United States</button>
           <button class="quick-country px-3 py-2 rounded-full border border-gray-200 bg-white hover:bg-brand-50 hover:border-brand-200 transition text-xs font-medium text-gray-700 cursor-pointer" data-code="GB"><span class="mr-1">🇬🇧</span>United Kingdom</button>
           <button class="quick-country px-3 py-2 rounded-full border border-gray-200 bg-white hover:bg-brand-50 hover:border-brand-200 transition text-xs font-medium text-gray-700 cursor-pointer" data-code="CA"><span class="mr-1">🇨🇦</span>Canada</button>
           <button class="quick-country px-3 py-2 rounded-full border border-gray-200 bg-white hover:bg-brand-50 hover:border-brand-200 transition text-xs font-medium text-gray-700 cursor-pointer" data-code="AU"><span class="mr-1">🇦🇺</span>Australia</button>
           <button class="quick-country px-3 py-2 rounded-full border border-gray-200 bg-white hover:bg-brand-50 hover:border-brand-200 transition text-xs font-medium text-gray-700 cursor-pointer" data-code="SG"><span class="mr-1">🇸🇬</span>Singapore</button>
-          <button class="quick-country px-3 py-2 rounded-full border border-gray-200 bg-white hover:bg-brand-50 hover:border-brand-200 transition text-xs font-medium text-gray-700 cursor-pointer" data-code="TH"><span class="mr-1">🇹🇭</span>Thailand</button>
           <button class="quick-country px-3 py-2 rounded-full border border-gray-200 bg-white hover:bg-brand-50 hover:border-brand-200 transition text-xs font-medium text-gray-700 cursor-pointer" data-code="KR"><span class="mr-1">🇰🇷</span>South Korea</button>
         </div>
         <div class="relative">
@@ -107,6 +131,21 @@ const groups = GROUPS.map((g, gi) => {
 
     <!-- Category Sections -->
     <ArticleGroups groups={groups} />
+
+    <!-- FAQ Section -->
+    <div class="mt-12 mb-10 not-prose">
+      <h2 class="text-2xl font-bold text-gray-900 mb-6">❓ 中国入国・ビザ免除のよくある質問（FAQ）</h2>
+      <div class="space-y-4">
+        {faqs.map(faq => (
+          <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6">
+            <h3 class="text-lg font-bold text-gray-900 mb-2">{faq.question}</h3>
+            <p class="text-gray-700 leading-relaxed">{faq.answer}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <FAQPage items={faqs} />
 
     <!-- Next Step -->
     <div class="border-t border-gray-100 pt-8 mb-4">

@@ -1,7 +1,23 @@
 ---
 import Layout from '@layouts/Layout.astro';
-const title = "中国旅行に最適なVPN";
-const description = "中国で使えるベストなVPN — 何が使えて何が使えないか、到着前のVPN設定方法。";
+import FAQPage from '../../../components/FAQPage.astro';
+const title = "中国旅行おすすめVPN【2026最新】LINE・Googleを使う設定方法";
+const description = "【2026年12月更新】中国でLINE・Google・Instagramを使うためのVPN徹底ガイド。繋がる有料VPNの選び方、出発前の設定手順、VPN不要の海外eSIMとの違いを解説。";
+
+const faqs = [
+  {
+    question: "中国でLINEやGoogleマップ、Instagramを使うにはVPNが必要ですか？",
+    answer: "現地のホテルWi-Fiや中国本土のSIMカードを使う場合、LINE・Google・Instagram・YouTubeなどは規制されるためVPNが必須です。なお、日本の携帯キャリアの海外ローミングや香港経由の海外eSIMを使えばVPNなしでも利用できます。"
+  },
+  {
+    question: "中国に到着してからVPNアプリをインストールできますか？",
+    answer: "原則できません。中国国内に入るとVPN公式サイトやGoogle Playにアクセスできなくなるため、必ず日本を出発する前に契約・アプリインストール・ログインまで済ませておきましょう。"
+  },
+  {
+    question: "中国旅行に無料VPNを使っても大丈夫ですか？",
+    answer: "おすすめしません。無料VPNは中国のファイアウォールでほぼ接続できないうえ、通信速度が極端に遅くセキュリティ面のリスクも高いため、返金保証付きの有料VPNまたは海外ローミングeSIMを利用するのが安全です。"
+  }
+];
 ---
 
 <Layout title={title} description={description} lang="ja">
@@ -21,7 +37,7 @@ const description = "中国で使えるベストなVPN — 何が使えて何が
       </h1>
       <p class="text-xl text-gray-600 mb-6">出発前に設定を — さもないとネットに接続できません。</p>
       <div class="flex items-center gap-4 text-sm text-gray-500">
-        <span>📅 最終更新: 2026年6月</span>
+        <span>📅 最終更新: 2026年12月</span>
         <span>⏱️ 読了時間: 5分</span>
       </div>
     </header>
@@ -60,7 +76,7 @@ const description = "中国で使えるベストなVPN — 何が使えて何が
         </div>
         <div class="bg-gray-50 rounded-xl p-5">
           <p class="font-bold text-gray-900 mb-2">💬 メッセージ</p>
-          <p class="text-gray-700">WhatsApp、Telegram（一部ブロック）、Signal</p>
+          <p class="text-gray-700">LINE、WhatsApp、Telegram（一部ブロック）、Signal</p>
         </div>
         <div class="bg-gray-50 rounded-xl p-5">
           <p class="font-bold text-gray-900 mb-2">🔍 検索・地図</p>
@@ -213,6 +229,20 @@ const description = "中国で使えるベストなVPN — 何が使えて何が
 
       <!-- AFFILIATE: VPN 提供商联盟计划汇总 — ExpressVPN, NordVPN, Surfshark -->
     </div>
+
+    <div class="mt-10 mb-8 not-prose">
+      <h2 id="faq" class="text-2xl font-bold text-gray-900 mb-6">❓ 中国のVPNに関するよくある質問（FAQ）</h2>
+      <div class="space-y-4">
+        {faqs.map(faq => (
+          <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6">
+            <h3 class="text-lg font-bold text-gray-900 mb-2">{faq.question}</h3>
+            <p class="text-gray-700 leading-relaxed">{faq.answer}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <FAQPage items={faqs} />
 
         <div class="bg-gray-50 rounded-2xl p-8 not-prose">
           <div class="border-t border-gray-100 pt-6 mt-8">

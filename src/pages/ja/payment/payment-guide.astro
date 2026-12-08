@@ -1,7 +1,23 @@
 ---
 import Layout from '@layouts/Layout.astro';
-const title = '中国での支払い方法：外国人旅行者向け完全ガイド';
-const description = 'Alipay、WeChat Pay、現金、クレジットカード — 2026年版、中国での支払い方法を完全解説。';
+import FAQPage from '../../../components/FAQPage.astro';
+const title = '中国の電子決済・支払い方法2026｜Alipay・WeChat Pay完全ガイド';
+const description = '【2026年12月更新】中国旅行の電子決済（Alipay・WeChat Pay）完全ガイド。日本のクレジットカード紐付け手順、200元以下の手数料無料ルール、現金の必要性を解説。';
+
+const faqs = [
+  {
+    question: "中国旅行の電子決済はAlipayとWeChat Payのどちらを使えばいいですか？",
+    answer: "まずはAlipay（支付宝）を出発前に日本で設定しておくのが最も簡単で確実です。VisaやMastercardを紐付ければ飲食店・地下鉄・DiDiなど95％の支払いをカバーできます。予備としてWeChat Payも入れておくと安心です。"
+  },
+  {
+    question: "日本のクレジットカードをAlipayに紐付けると手数料はかかりますか？",
+    answer: "1回200元（約4,200円）以下の決済であれば、Alipay・WeChat Pay側の3％国際カード手数料は無料です。200元を超える支払いのみ3％の手数料がかかります。"
+  },
+  {
+    question: "中国で現金（人民元）やクレジットカードは全く使えませんか？",
+    answer: "法律上は現金も利用できますが、小さなお店ではおつりがない場合が多いため電子決済が基本です。念のため500〜1,000元程度の現金を持っておくと万が一の通信トラブル時に安心です。"
+  }
+];
 ---
 
 <Layout title={title} description={description} lang="ja">
@@ -22,7 +38,7 @@ const description = 'Alipay、WeChat Pay、現金、クレジットカード —
       </h1>
       <p class="text-xl text-gray-600 mb-6">ほとんどの旅行者が最初に疑問に思うこと：中国では実際にどうやって支払うの？</p>
       <div class="flex items-center gap-4 text-sm text-gray-500">
-        <span>📅 最終更新：2026年6月</span>
+        <span>📅 最終更新：2026年12月</span>
         <span>⏱️ 読了時間：約5分</span>
       </div>
     </header>
@@ -205,6 +221,20 @@ const description = 'Alipay、WeChat Pay、現金、クレジットカード —
         </div>
       </div>
     </div>
+
+    <div class="mt-12 mb-8 not-prose">
+      <h2 id="faq" class="text-2xl font-bold text-gray-900 mb-6">❓ 中国の電子決済・支払いに関するよくある質問（FAQ）</h2>
+      <div class="space-y-4">
+        {faqs.map(faq => (
+          <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6">
+            <h3 class="text-lg font-bold text-gray-900 mb-2">{faq.question}</h3>
+            <p class="text-gray-700 leading-relaxed">{faq.answer}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <FAQPage items={faqs} />
 
     <div class="not-prose mt-12 pt-8 border-t border-gray-200">
   <h3 class="text-base font-bold text-gray-900 mb-4 flex items-center gap-2">📚 Sources</h3>

@@ -25,7 +25,7 @@ const base = noAlternates ? `/${defaultLocale}` : `/${currentLang}`;
 
 // 判断当前页面是否为内容文章页（导航页不显示作者行/作者卡）
 // 导航页：首页、about/contact/privacy/search/apps + 各子目录 index（/en/cities/ 这类）
-const NAV_PAGES = new Set(['', 'about', 'contact', 'privacy', 'search', 'apps']);
+const NAV_PAGES = new Set(['', 'about', 'contact', 'privacy', 'search', 'apps', 'issues']);
 const pathSegments = Astro.url.pathname.split('/').filter(Boolean); // ['en','cities','beijing-guide']
 const firstSegment = pathSegments[1] || '';
 const isSubIndex = Astro.url.pathname.endsWith('/') && pathSegments.length === 2; // /en/cities/ 等
@@ -215,16 +215,23 @@ const alternateUrls = noAlternates
           <span class="text-lg font-bold text-brand-600">{t.siteName}</span>
         </a>
         <div class="hidden md:flex items-center gap-5 text-sm">
-          {t.nav.map(item => (
-            <a
-              href={item.href}
-              class={item.href.endsWith('/contact/')
-                ? 'px-3 py-1 rounded-full bg-brand-50 text-brand-700 font-medium hover:bg-brand-100 no-underline transition-colors'
-                : 'text-gray-600 hover:text-brand-600 no-underline transition-colors'}
-            >
-              {item.label}
-            </a>
-          ))}
+          {t.nav.map(item => {
+            const isContact = item.href.endsWith('/contact/');
+            const isHome = item.href === `${base}/`;
+            const isActive = isHome ? currentPath === item.href : currentPath.startsWith(item.href);
+            return (
+              <a
+                href={item.href}
+                class={isContact
+                  ? 'px-3.5 py-1.5 rounded-full bg-brand-600 text-white font-semibold hover:bg-brand-700 no-underline transition-colors'
+                  : isActive
+                    ? 'text-brand-600 font-semibold border-b-2 border-brand-600 pb-0.5 no-underline transition-colors'
+                    : 'text-gray-600 hover:text-brand-600 no-underline transition-colors'}
+              >
+                {item.label}
+              </a>
+            );
+          })}
         </div>
         <div class="flex items-center gap-3">
           {!noAlternates && (

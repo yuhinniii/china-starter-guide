@@ -22,7 +22,7 @@ const description = 'Common payment failure reasons for foreign travelers in Chi
       </h1>
       <p class="text-xl text-gray-600 mb-6">Don't panic — most payment failures are easy to fix.</p>
       <div class="flex items-center gap-4 text-sm text-gray-500">
-        <span>📅 Last updated: June 2026</span>
+        <span>📅 Last updated: December 2026</span>
         <span>⏱️ 4 min read</span>
       </div>
     </header>
@@ -72,8 +72,14 @@ const description = 'Common payment failure reasons for foreign travelers in Chi
 
         <div class="bg-orange-50 border border-orange-200 rounded-2xl p-5">
           <h3 class="font-semibold text-gray-900 mb-2 text-lg">4. Merchant doesn't accept international cards</h3>
-          <p class="text-gray-700 text-sm">Some smaller vendors have payment accounts that only work with Chinese bank cards.</p>
+          <p class="text-gray-700 text-sm">Some smaller vendors use personal QR codes that only accept Chinese bank cards, not linked foreign Visa/Mastercards.</p>
           <p class="text-gray-700 text-sm mt-2"><strong>Fix:</strong> Use cash, or ask if they accept WeChat Pay (sometimes that works when Alipay doesn't).</p>
+        </div>
+
+        <div class="bg-rose-50 border border-rose-200 rounded-2xl p-5">
+          <h3 class="font-semibold text-gray-900 mb-2 text-lg">5. Alipay / WeChat “Account Restricted” or “Suspected Malicious Use” (2026 Risk-Control)</h3>
+          <p class="text-gray-700 text-sm">Triggered frequently when setting up or linking cards from abroad with a <strong>VPN turned ON</strong>, or when tapping retry repeatedly after a failed passport scan.</p>
+          <p class="text-gray-700 text-sm mt-2"><strong>Fix:</strong> Turn <strong>OFF your VPN</strong> during verification, stop retrying for <strong>6–12 hours</strong> (many overseas flags clear automatically once you land in China on local mobile data), and if still locked, call Alipay’s official English hotline: <strong>+86 571 2688 6000</strong> (daily 08:00–24:00 Beijing Time).</p>
         </div>
       </div>
 
@@ -106,6 +112,19 @@ const description = 'Common payment failure reasons for foreign travelers in Chi
             <div><strong>Wait and retry</strong> — Some issues resolve themselves after a few minutes</div>
           </li>
         </ol>
+      </div>
+
+      <!-- Show This To Merchant Card -->
+      <div class="bg-amber-50 border-2 border-amber-400 rounded-2xl p-5 mb-8 not-prose">
+        <div class="text-xs font-extrabold uppercase tracking-wider text-amber-800 mb-1.5">
+          Show This To Merchant If Your Scan Fails
+        </div>
+        <div class="text-xl font-bold text-gray-900 leading-snug mb-2">
+          你好，我的外国银行卡刚才刷不过，请问可以换【微信/支付宝】或者用【现金】付吗？
+        </div>
+        <div class="text-xs text-gray-600 border-t border-dashed border-amber-300 pt-2">
+          Meaning: “Hello, my foreign card didn’t go through just now — can I try WeChat/Alipay instead or pay cash?”
+        </div>
       </div>
     </div>
 

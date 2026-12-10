@@ -8,6 +8,7 @@ const {
   description = 'Your ultimate guide to traveling, living and working in China', 
   lang = 'en',
   noAlternates = false,
+  availableLangs = null,
   noindex = false,
   breadcrumbs = [],
   type = 'WebPage',
@@ -34,9 +35,10 @@ const schemaType = isArticlePage ? 'Article' : type;
 
 // Build alternate-language URLs for the current page
 const currentPath = Astro.url.pathname;
+const targetLangs = Array.isArray(availableLangs) ? langs.filter(l => availableLangs.includes(l)) : langs;
 const alternateUrls = noAlternates
   ? []
-  : langs.map(l => {
+  : targetLangs.map(l => {
       const newPath = currentPath.replace(/^\/[a-z]{2}\//, `/${l}/`);
       return { lang: l, label: langLabels[l], href: newPath };
     });

@@ -12,19 +12,22 @@ const lang: Lang = 'ko';
 // 统计格与分组卡片都从 ../../../data/payment.ts 读取，页面里不再写死任何数字。
 const stats = STATS.map((s) => ({ value: s.value, color: s.color, label: s.label[lang] }));
 
-const groups = GROUPS.map((g, gi) => {
-  const items = ITEMS.filter((i) => i.group === gi);
-  return {
+const groups = GROUPS.flatMap((g, gi) => {
+  if (gi === 1) return [];
+  const rawItems = gi === 0
+    ? ITEMS.filter((i) => i.group === 0 || i.slug === 'foreign-cards')
+    : ITEMS.filter((i) => i.group === gi);
+  return [{
     color: g.color,
     title: g.name[lang],
-    countText: COUNT[lang].replace('{n}', String(items.length)),
-    items: items.map((i) => ({
+    countText: COUNT[lang].replace('{n}', String(rawItems.length)),
+    items: rawItems.map((i) => ({
       href: `/${lang}/payment/${i.slug}/`,
       tag: `${i.emoji} ${i.tag[lang]}`,
       title: i.title[lang],
       desc: i.desc[lang],
     })),
-  };
+  }];
 });
 ---
 <Layout title={title} description={description} lang="ko">

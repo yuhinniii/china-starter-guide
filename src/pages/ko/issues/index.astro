@@ -1,0 +1,119 @@
+---
+import Layout from '@layouts/Layout.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+import { TROUBLESHOOT_CATEGORIES_KO, TROUBLESHOOT_ITEMS_KO } from '../../../data/troubleshoot-ko';
+
+const title = '중국 여행 자주 겪는 문제 해결 (2026) — China Starter Hub';
+const description = '알리페이 계정 제한, eSIM 인증 문자 미수신, 12306 여권 오류, 240시간 경유 체크인, 디디 기사 전화, 지하철 QR 오류까지 2026년 최신 현장 해결법.';
+---
+
+<Layout title={title} description={description} lang="ko" availableLangs={['en', 'ko', 'ja']}>
+  <section class="max-w-5xl mx-auto px-4 py-8">
+    <nav class="mb-4">
+      <a href="/ko/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline">
+        ← 홈으로 돌아가기
+      </a>
+    </nav>
+
+    <header class="bg-gradient-to-br from-slate-50 via-blue-50/60 to-white border border-blue-100 rounded-2xl p-8 md:p-10 text-center mb-8">
+      <div class="inline-block text-xs font-bold tracking-wider uppercase text-amber-800 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full mb-3">
+        🚨 실제 여행자 문제 해결 · 2026년 12월 업데이트
+      </div>
+      <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-3 leading-tight">
+        중국 여행 자주 겪는 문제 &amp; 해결법
+      </h1>
+      <p class="text-base text-gray-600 max-w-2xl mx-auto mb-6">
+        중국 여행 중 실제로 가장 많이 막히는 오류와 돌발 상황을 모았습니다. 앱 이름이나 오류 키워드로 바로 검색해 2분 만에 해결하세요.
+      </p>
+
+      <div class="max-w-xl mx-auto mb-5">
+        <input
+          id="tsSearch"
+          type="search"
+          placeholder="키워드 검색 (예: 알리페이, eSIM, 12306, 디디, 지하철, 호텔)..."
+          class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-white text-sm text-gray-900 focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-blue-100"
+        />
+      </div>
+      <div class="flex flex-wrap justify-center gap-2" id="tsTabs">
+        {TROUBLESHOOT_CATEGORIES_KO.map((c, idx) => (
+          <button
+            type="button"
+            data-cat={c.id}
+            class={`ts-tab px-3.5 py-1.5 rounded-full text-xs font-semibold border transition cursor-pointer ${idx === 0 ? 'bg-brand-600 text-white border-brand-600' : 'bg-white text-gray-700 border-gray-200 hover:border-brand-300'}`}
+          >
+            {c.label}
+          </button>
+        ))}
+      </div>
+    </header>
+
+    <div id="tsGrid" class="grid md:grid-cols-2 gap-4 mb-10">
+      {TROUBLESHOOT_ITEMS_KO.map((item) => (
+        <a
+          href={`/ko/issues/${item.slug}/`}
+          data-cat={item.cat}
+          data-text={`${item.title} ${item.shortDesc} ${item.rant}`.toLowerCase()}
+          class="ts-card group block bg-white border border-gray-200 hover:border-brand-300 hover:shadow-sm rounded-2xl p-6 transition no-underline"
+        >
+          <div class="flex items-center justify-between gap-2 mb-2.5">
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-gray-100 text-gray-700">
+              {item.catLabel}
+            </span>
+            <span class="text-xs text-gray-400">{item.updated}</span>
+          </div>
+          <h2 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition mb-2 leading-snug">
+            {item.title}
+          </h2>
+          <p class="text-sm text-gray-600 mb-3 leading-relaxed">
+            {item.shortDesc}
+          </p>
+          <span class="text-xs font-bold text-brand-600">2분 해결법 보기 →</span>
+        </a>
+      ))}
+    </div>
+
+    <div id="tsEmpty" class="hidden text-center py-10 text-sm text-gray-500 bg-gray-50 rounded-2xl border border-gray-200 mb-10">
+      검색 결과가 없습니다. 궁금한 점은 <a href="/ko/contact/" class="text-brand-600 font-semibold underline">문의 페이지</a>로 바로 질문해 주세요.
+    </div>
+
+    <ConsultingCTA lang="ko" />
+  </section>
+
+  <script is:inline>
+    (function () {
+      var activeCat = 'all';
+      var tabs = document.querySelectorAll('#tsTabs .ts-tab');
+      var cards = document.querySelectorAll('#tsGrid .ts-card');
+      var search = document.getElementById('tsSearch');
+      var empty = document.getElementById('tsEmpty');
+
+      function filter() {
+        var q = (search && search.value ? search.value.trim().toLowerCase() : '');
+        var visible = 0;
+        cards.forEach(function (card) {
+          var matchCat = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+          var matchText = !q || (card.getAttribute('data-text') || '').indexOf(q) !== -1;
+          var show = matchCat && matchText;
+          card.style.display = show ? 'block' : 'none';
+          if (show) visible++;
+        });
+        if (empty) empty.classList.toggle('hidden', visible > 0);
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeCat = tab.getAttribute('data-cat') || 'all';
+          tabs.forEach(function (t) {
+            t.classList.remove('bg-brand-600', 'text-white', 'border-brand-600');
+            t.classList.add('bg-white', 'text-gray-700', 'border-gray-200');
+          });
+          tab.classList.remove('bg-white', 'text-gray-700', 'border-gray-200');
+          tab.classList.add('bg-brand-600', 'text-white', 'border-brand-600');
+          filter();
+        });
+      });
+
+      if (search) search.addEventListener('input', filter);
+    })();
+  </script>
+</Layout>

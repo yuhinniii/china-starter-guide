@@ -252,5 +252,99 @@ export const TROUBLESHOOT_ITEMS: TroubleshootItem[] = [
         a: 'In theory yes, but in practice some small budget guesthouses still lack trained staff or updated registration software. Booking international chains or Trip.com-verified foreign-friendly hotels avoids late-night surprises.'
       }
     ]
+  },
+  {
+    slug: 'didi-driver-calling-chinese-pickup',
+    cat: 'trains',
+    catLabel: '🚄 Transport & Trains',
+    title: 'DiDi Driver Calling in Chinese or Can’t Find Pickup Point?',
+    shortDesc: 'How to handle Mandarin driver calls without panicking, use auto-translated in-app photo chat, and avoid cash-payment tricks.',
+    updated: 'Dec 2026',
+    rant: '“My DiDi driver keeps calling me speaking rapid Mandarin and I have no idea where the car is parked at the train station!”',
+    why: 'Airports, railway stations, and busy attractions have designated ride-hailing zones (网约车), and DiDi drivers habitually call to confirm your exact lane or gate number.',
+    quickSteps: [
+      'Follow station signs for 网约车 (Wǎngyuēchē — Ride-Hailing Pickup Zone) before ordering.',
+      'Use DiDi’s in-app text chat instead of phone calls — it auto-translates English to Chinese.',
+      'Snap and send a photo of the gate/storefront sign right behind you in the chat; drivers often reply with a photo of their car.',
+      'Never pay cash or scan a driver’s personal QR code — all valid DiDi fares charge automatically in-app.'
+    ],
+    fixes: [
+      {
+        heading: '1. Switch Immediately to DiDi In-App Chat (Auto-Translated)',
+        body: 'You don’t need to panic on a Mandarin voice call. Reply inside the DiDi chat window in plain English — the app translates it into Chinese automatically, and sending a quick photo of your surroundings locates you in seconds.'
+      },
+      {
+        heading: '2. Hand Your Phone to a Hotel Doorman or Security Guard',
+        body: 'If you’re standing outside a hotel, mall, or station exit, politely showing your ringing phone to staff or security lets them tell the driver your exact spot in 10 seconds.'
+      },
+      {
+        heading: '3. Verify the Plate & Never Pay Outside the App',
+        body: 'Always match the license plate shown in your DiDi app before getting in. If a driver claims in-app payment failed and asks for cash or a personal WeChat transfer, refuse — DiDi charges your linked Alipay/WeChat card automatically.'
+      }
+    ],
+    chineseCard: {
+      label: 'PASTE IN DIDI CHAT (OR SHOW BYSTANDER)',
+      zh: '师傅你好，我是外国游客听不懂中文，请用滴滴发文字消息（软件会自动翻译），我现在在定位点附近等您！',
+      en: 'Hello driver, I am a foreign visitor and don’t understand spoken Chinese. Please message me in DiDi chat (it auto-translates). I am waiting near the pickup pin!'
+    },
+    relatedGuide: {
+      href: '/en/transport/didi/',
+      label: 'Full guide: How to Use DiDi in China →'
+    },
+    faqs: [
+      {
+        q: 'What should I do when my DiDi driver calls me speaking Chinese?',
+        a: 'Hang up politely if you cannot communicate and use DiDi’s built-in text chat, which automatically translates English to Chinese. Sending a photo of your immediate landmark or gate sign is the fastest way to meet up.'
+      },
+      {
+        q: 'Should I ever pay a DiDi driver cash if they say the app failed?',
+        a: 'No. DiDi trips booked through Alipay or WeChat mini-programs are charged automatically inside the app. Never pay extra cash or scan a driver’s personal QR code.'
+      }
+    ]
+  },
+  {
+    slug: 'alipay-metro-qr-code-not-working',
+    cat: 'payments',
+    catLabel: '💳 Payments',
+    title: 'Alipay Metro QR Code Not Scanning at Subway Gate?',
+    shortDesc: 'Wrong QR code, city mismatch, screen glare, or unclosed trip locks — exact fixes when the subway gate won’t open.',
+    updated: 'Dec 2026',
+    rant: '“I held my Alipay QR code over the subway scanner and nothing happened — or it threw a Chinese error at the exit gate!”',
+    why: 'Subway gates require each city’s dedicated Transport QR code (not your standard Alipay payment code), and optical turnstile scanners frequently fail on overly bright glare, active VPNs, or an unclosed previous ride.',
+    quickSteps: [
+      'Open Alipay → Transport (出行) and confirm the city at the top matches the exact city you are in.',
+      'Use the city Metro QR code inside Transport — NOT your regular Pay/Receive QR code.',
+      'Turn OFF any VPN, and slightly lower screen brightness or tilt your phone away from overhead glare.',
+      'Stuck at an exit gate? Walk to the station Service Center (客服中心) so staff can clear an unclosed trip.'
+    ],
+    fixes: [
+      {
+        heading: '1. Activate Each City’s Separate Transit Card',
+        body: 'China’s metro systems are city-specific. Moving from Beijing to Shanghai or Shenzhen means switching the city at the top of Alipay → Transport and tapping Agree to activate that city’s free metro QR pass.'
+      },
+      {
+        heading: '2. Fix Optical Scanner Glare in 2 Seconds',
+        body: 'If the gate doesn’t beep at all, slightly lower your screen brightness and hold the phone 3–5 cm above the glass scanner at a slight angle — max brightness under bright station lights often washes out the QR pixels.'
+      },
+      {
+        heading: '3. Clear an Unclosed Ride at the Service Booth',
+        body: 'If a previous scan didn’t register your exit, Alipay may block your next ride. Show your screen at the station’s manned Service Center (客服中心) — staff will manually close the trip in 30 seconds. Backup: buy a single-ride token at the machine.'
+      }
+    ],
+    chineseCard: {
+      label: 'SHOW AT SUBWAY SERVICE CENTER (客服中心)',
+      zh: '你好，我的支付宝乘车码刷不开闸机，麻烦帮我看一下是不是有未完成的行程，谢谢！',
+      en: 'Hello, my Alipay metro QR code won’t open the gate — could you please check if there is an incomplete trip record? Thank you!'
+    },
+    relatedGuide: {
+      href: '/en/transport/metro-bus/',
+      label: 'Full guide: Taking the Metro & Bus in China →'
+    },
+    faqs: [
+      {
+        q: 'Why won’t my Alipay QR code scan at the Chinese subway gate?',
+        a: 'The three most common causes are scanning your regular payment QR instead of the city-specific Transport QR, having the wrong city selected at the top of Alipay Transport, or screen glare washing out the scanner.'
+      }
+    ]
   }
 ];

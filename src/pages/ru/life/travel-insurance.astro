@@ -1,7 +1,23 @@
 ---
 import Layout from '@layouts/Layout.astro';
-const title = "Туристическая страховка для Китая: на что обратить внимание";
-const description = "Зачем нужна туристическая страховка для Китая, что она должна покрывать и рекомендуемые провайдеры с подтверждённым покрытием в Китае.";
+import FAQPage from '../../../components/FAQPage.astro';
+const title = "Страховка в Китай и Азию (2026): как выбрать и оформить";
+const description = "Как сделать туристическую страховку в Китай и Азию в 2026 году: реальные цены в клиниках, правило счета Fapiao, высокогорье 3000 м и сравнение SafetyWing, World Nomads, AXA.";
+
+const faqs = [
+  {
+    question: "Нужна ли туристическая страховка для въезда в Китай в 2026 году?",
+    answer: "Для безвизового въезда и 240-часового транзита полис формально не проверяют на границе, но приём в англоязычных международных клиниках Пекина и Шанхая стоит $200–$400+. Рекомендуется полис с медицинским покрытием от $100 000 и экстренной эвакуацией."
+  },
+  {
+    question: "Подходит ли единая страховка в Азию для Китая, Гонконга и Макао?",
+    answer: "Да, если выбрать регион «Азия» или «Весь мир (кроме США)». Полис только на материковый Китай часто не покрывает Гонконг и Макао — проверяйте список территорий до оплаты."
+  },
+  {
+    question: "Какие документы нужны из китайской больницы для возврата денег по страховке?",
+    answer: "Скриншота оплаты из Alipay недостаточно. Попросите в регистратуре три документа с печатью: официальный медицинский счет (Fapiao / 医疗发票), детализацию расходов (费用清单) и справку с диагнозом врача (诊断证明)."
+  }
+];
 ---
 
 <Layout title={title} description={description} lang="ru">
@@ -17,11 +33,11 @@ const description = "Зачем нужна туристическая страх
     <header class="mb-12">
       <p class="text-sm text-gray-500 mb-3">🏥 Медицинская помощь</p>
       <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">
-        Туристическая страховка для Китая: на что обратить внимание
+        Страховка в Китай и Азию (2026): на что обратить внимание
       </h1>
       <p class="text-xl text-gray-600 mb-6">Оформи туристическую страховку до поездки. Это не опция.</p>
       <div class="flex items-center gap-4 text-sm text-gray-500">
-        <span>📅 Последнее обновление: июнь 2026</span>
+        <span>📅 Последнее обновление: декабрь 2026</span>
         <span>⏱️ 4 мин. чтения</span>
       </div>
     </header>
@@ -47,7 +63,7 @@ const description = "Зачем нужна туристическая страх
 
       <div class="overflow-x-auto mb-12 not-prose">
         <table class="w-full text-left border-collapse bg-white rounded-2xl overflow-hidden shadow-sm">
-<caption class="text-sm text-gray-500 italic mb-2 text-center">Рекомендуемые страховые компании для поездок в Китай</caption>
+<caption class="text-sm text-gray-500 italic mb-2 text-center">Что должно входить в туристическую страховку для Китая (2026)</caption>
           <thead>
             <tr class="bg-gray-900 text-white">
               <th class="px-6 py-4 font-bold">Покрытие</th>
@@ -57,7 +73,7 @@ const description = "Зачем нужна туристическая страх
           <tbody>
             <tr class="border-b border-gray-100"><td class="px-6 py-4 font-semibold">Медицинские расходы</td><td class="px-6 py-4">Не менее $100 000 USD покрытия</td></tr>
             <tr class="border-b border-gray-100 bg-gray-50"><td class="px-6 py-4 font-semibold">Экстренная эвакуация</td><td class="px-6 py-4">Если потребуется транспортировка в другую страну для лечения</td></tr>
-            <tr class="border-b border-gray-100"><td class="px-6 py-4 font-semibold">Репартиация</td><td class="px-6 py-4">В худшем случае — отправка тела на родину</td></tr>
+            <tr class="border-b border-gray-100"><td class="px-6 py-4 font-semibold">Репатриация</td><td class="px-6 py-4">В худшем случае — отправка тела на родину</td></tr>
             <tr class="border-b border-gray-100 bg-gray-50"><td class="px-6 py-4 font-semibold">Отмена поездки</td><td class="px-6 py-4">Если придётся отменить из-за болезни</td></tr>
             <tr class="border-b border-gray-100"><td class="px-6 py-4 font-semibold">Потеря багажа</td><td class="px-6 py-4">Стандартное покрытие</td></tr>
             <tr class="bg-gray-50"><td class="px-6 py-4 font-semibold">Круглосуточная горячая линия</td><td class="px-6 py-4">Обязательно с англоговорящими операторами</td></tr>
@@ -111,6 +127,20 @@ const description = "Зачем нужна туристическая страх
         </div>
       </div>
     </div>
+
+    <div class="mt-12 mb-8 not-prose">
+      <h2 id="faq" class="text-2xl font-bold text-gray-900 mb-6">❓ Частые вопросы о страховке в Китай (FAQ)</h2>
+      <div class="space-y-4">
+        {faqs.map(faq => (
+          <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6">
+            <h3 class="text-lg font-bold text-gray-900 mb-2">{faq.question}</h3>
+            <p class="text-gray-700 leading-relaxed">{faq.answer}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <FAQPage items={faqs} />
 
     <div class="border-t border-gray-100 pt-6 mt-8">
       <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5 not-prose">

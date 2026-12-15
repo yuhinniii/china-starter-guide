@@ -1,8 +1,24 @@
 ---
 import Layout from '@layouts/Layout.astro';
 import ConsultingCTA from '../../../../components/ConsultingCTA.astro';
-const title = '中国税関規制：中国に持ち込めるもの・持ち込めないもの';
-const description = '観光客向け中国税関完全ガイド — 免税枠、禁止品、申告物、選ぶべきゲートまで。';
+import FAQPage from '../../../../components/FAQPage.astro';
+const title = '中国 持ち込み禁止リスト【2026最新】税関ルール・免税枠・モバイルバッテリー';
+const description = '【2026年12月更新】中国入国の持ち込み禁止品と税関ルール完全ガイド。肉製品・果物・モバイルバッテリー（3C認証）・酒タバコ免税枠・現金申告ラインをわかりやすく解説。';
+
+const faqs = [
+  {
+    question: "中国への持ち込みが禁止されている食品は何ですか？",
+    answer: "生の果物・野菜、生肉、卵、乳製品のほか、ビーフジャーキー・ソーセージ・肉エキス入りのレトルトやカップ麺などの肉加工品も検疫対象となり没収されます。"
+  },
+  {
+    question: "中国旅行に日本のモバイルバッテリーは持ち込めますか？",
+    answer: "機内持ち込みのみ可能で、定格容量100Wh以下が目安（100〜160Whは航空会社承認が必要）です。さらに中国国内線では3C認証マークのないモバイルバッテリーが保安検査で没収されるケースが増えているため注意が必要です。"
+  },
+  {
+    question: "中国に持ち込める現金と免税範囲はいくらまでですか？",
+    answer: "人民元は20,000元まで、外貨は5,000米ドル相当を超えると赤色ゲートでの申告が必要です。酒類は1.5L（香港・マカオ経由は0.75L）、タバコは400本（同200本）が免税上限です。"
+  }
+];
 ---
 
 <Layout title={title} description={description} lang="ja">
@@ -19,11 +35,11 @@ const description = '観光客向け中国税関完全ガイド — 免税枠、
     <header class="mb-12">
       <p class="text-sm text-gray-500 mb-3">🛂 入国・ビザ</p>
       <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">
-        中国税関規制：中国に持ち込めるもの・持ち込めないもの
+        中国 持ち込み禁止リスト＆税関規制（2026最新）
       </h1>
       <p class="text-xl text-gray-600 mb-6">中国に入国する観光客向け税関ルールの実践ガイド。</p>
       <div class="flex items-center gap-4 text-sm text-gray-500">
-        <span>📅 最終更新：2026年6月</span>
+        <span>📅 最終更新：2026年12月</span>
         <span>⏱️ 読了時間：約5分</span>
       </div>
     </header>
@@ -36,7 +52,7 @@ const description = '観光客向け中国税関完全ガイド — 免税枠、
       </p>
       <div class="overflow-x-auto mb-4">
         <table class="w-full text-sm bg-white rounded-xl overflow-hidden shadow-sm">
-<caption class="text-sm text-gray-500 italic mb-2 text-center">中国の関税免税限度額と禁止物品</caption>
+<caption class="text-sm text-gray-500 italic mb-2 text-center">中国入国の持ち込みOK・要注意・持ち込み禁止品 早見表（2026）</caption>
           <thead>
             <tr class="bg-blue-600 text-white">
               <th class="px-4 py-2 text-left">✅ 持ってきてOK</th>
@@ -97,7 +113,7 @@ const description = '観光客向け中国税関完全ガイド — 免税枠、
 
       <div class="overflow-x-auto mb-8 not-prose">
         <table class="w-full text-left border-collapse bg-white rounded-2xl overflow-hidden shadow-sm">
-<caption class="text-sm text-gray-500 italic mb-2 text-center">中国の関税免税限度額と禁止物品</caption>
+<caption class="text-sm text-gray-500 italic mb-2 text-center">中国に置いていく贈り物・お土産の免税枠（2026）</caption>
           <thead>
             <tr class="bg-gray-900 text-white">
               <th class="px-5 py-3 font-bold">あなたは...</th>
@@ -124,7 +140,7 @@ const description = '観光客向け中国税関完全ガイド — 免税枠、
 
       <div class="overflow-x-auto mb-4 not-prose">
         <table class="w-full text-left border-collapse bg-white rounded-2xl overflow-hidden shadow-sm">
-<caption class="text-sm text-gray-500 italic mb-2 text-center">中国の関税免税限度額と禁止物品</caption>
+<caption class="text-sm text-gray-500 italic mb-2 text-center">中国税関の酒類・タバコ免税限度額（2026）</caption>
           <thead>
             <tr class="bg-gray-900 text-white">
               <th class="px-5 py-3 font-bold">品目</th>
@@ -171,7 +187,7 @@ const description = '観光客向け中国税関完全ガイド — 免税枠、
       <h3 class="text-xl font-bold text-gray-800 mb-4">現金</h3>
       <div class="overflow-x-auto mb-8 not-prose">
         <table class="w-full text-left border-collapse bg-white rounded-2xl overflow-hidden shadow-sm">
-<caption class="text-sm text-gray-500 italic mb-2 text-center">中国の関税免税限度額と禁止物品</caption>
+<caption class="text-sm text-gray-500 italic mb-2 text-center">中国入国時の現金持ち込み制限と申告ライン（2026）</caption>
           <thead>
             <tr class="bg-gray-900 text-white">
               <th class="px-5 py-3 font-bold">通貨</th>
@@ -216,7 +232,7 @@ const description = '観光客向け中国税関完全ガイド — 免税枠、
 
       <div class="overflow-x-auto mb-8 not-prose">
         <table class="w-full text-left border-collapse bg-white rounded-2xl overflow-hidden shadow-sm">
-<caption class="text-sm text-gray-500 italic mb-2 text-center">中国の関税免税限度額と禁止物品</caption>
+<caption class="text-sm text-gray-500 italic mb-2 text-center">中国税関の赤色ゲート・緑色ゲート判定チェックリスト（2026）</caption>
           <thead>
             <tr class="bg-gray-900 text-white">
               <th class="px-5 py-3 font-bold text-center">#</th>
@@ -343,6 +359,20 @@ const description = '観光客向け中国税関完全ガイド — 免税枠、
       </ol>
 
     </div>
+
+    <div class="mt-12 mb-8 not-prose">
+      <h2 id="faq" class="text-2xl font-bold text-gray-900 mb-6">❓ 中国税関・持ち込み禁止に関するよくある質問（FAQ）</h2>
+      <div class="space-y-4">
+        {faqs.map(faq => (
+          <div class="bg-gray-50 border border-gray-200 rounded-2xl p-6">
+            <h3 class="text-lg font-bold text-gray-900 mb-2">{faq.question}</h3>
+            <p class="text-gray-700 leading-relaxed">{faq.answer}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <FAQPage items={faqs} />
 
     <div class="not-prose mt-12 pt-8 border-t border-gray-200">
   <h3 class="text-base font-bold text-gray-900 mb-4 flex items-center gap-2">📚 Sources</h3>

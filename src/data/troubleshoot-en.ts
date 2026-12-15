@@ -346,5 +346,196 @@ export const TROUBLESHOOT_ITEMS: TroubleshootItem[] = [
         a: 'The three most common causes are scanning your regular payment QR instead of the city-specific Transport QR, having the wrong city selected at the top of Alipay Transport, or screen glare washing out the scanner.'
       }
     ]
+  },
+  {
+    slug: 'power-bank-3c-airport-security',
+    cat: 'trains',
+    catLabel: '🚄 Transport & Trains',
+    title: 'China Airport Security Confiscating Your Power Bank (No 3C Logo)?',
+    shortDesc: 'Why CAAC bans non-CCC power banks on domestic flights (even Anker/CE/FCC), 100Wh limits, and how to avoid losing a $70 battery.',
+    updated: 'Dec 2026',
+    rant: '“Security at Beijing/Shanghai airport took my brand-new Anker power bank before my domestic flight because it didn’t have a ‘3C’ logo on it!”',
+    why: 'Under a Civil Aviation Administration of China (CAAC) safety rule that took effect on June 28, 2025, power banks without a clear China Compulsory Certification (CCC / 3C) mark printed directly on the body — or from recalled batches — are banned on mainland domestic flights. Foreign CE, FCC, or UL stamps do not count.',
+    quickSteps: [
+      'Flip your power bank over right now: look for the oval “CCC” mark printed directly on the casing (packaging or receipts don’t count).',
+      'Check the rated capacity: under 100Wh (about 27,000mAh at 3.7V) needs no approval, 100–160Wh requires airline approval, over 160Wh is banned, max 2 per person, carry-on only.',
+      'No 3C mark and flying domestically in China? Leave it at home and rent shared power banks (Meituan / Monster Charging) via Alipay for ¥3–5/hour instead.',
+      'Caught at airport security? Ask about the airport’s SF Express (顺丰) courier desk or temporary storage before signing a voluntary surrender form.'
+    ],
+    fixes: [
+      {
+        heading: '1. Know When the 3C Rule Bites Hardest',
+        body: 'The CAAC 3C rule strictly targets mainland China domestic flights and domestic transfers. If you fly international-only into and out of China (for example, London → Shanghai → London) and take high-speed trains between Chinese cities, railway security does not currently check for the 3C logo — though trains still strictly enforce clear, legible capacity/voltage markings (no faded, unlabeled, or damaged batteries) and a 100Wh limit.'
+      },
+      {
+        heading: '2. Skip Packing a Foreign Battery — Rent or Buy Locally',
+        body: 'Shared power bank kiosks (Meituan, Monster Charging, Energy Monster) sit inside nearly every café, mall, and convenience store in China. Scan with Alipay, pay ¥3–5 per hour, and return it at any matching kiosk. Or pick up a 3C-marked 10,000mAh power bank at a Chinese electronics shop or JD/Meituan for ¥70–120.'
+      },
+      {
+        heading: '3. Save an Expensive Battery at the Airport',
+        body: 'Don’t immediately toss a $80 power bank into the bin. Major Chinese airports (Beijing Capital/Daxing, Shanghai Pudong/Hongqiao, Guangzhou, Chengdu) often have an SF Express (顺丰) counter or short-term left-luggage desk near security where you can mail a non-recalled battery to your hotel or pick it up on return.'
+      }
+    ],
+    chineseCard: {
+      label: 'SHOW AT AIRPORT SECURITY IF YOUR POWER BANK IS FLAGGED',
+      zh: '你好，这个充电宝没有3C标识。请问机场附近可以办理【顺丰快递寄回酒店】或者【暂存服务】吗？谢谢！',
+      en: 'Hello, my power bank doesn’t have a 3C logo. Is there an SF Express counter nearby to mail it to my hotel, or a temporary storage service? Thank you!'
+    },
+    relatedGuide: {
+      href: '/en/life/packing-guide/',
+      label: 'Full guide: China Packing Checklist & Electronics Rules →'
+    },
+    faqs: [
+      {
+        q: 'Do CE, FCC, or UL certifications count instead of China’s 3C mark?',
+        a: 'No. For mainland China domestic flights under the June 28, 2025 CAAC notice, the physical CCC (3C) logo must be clearly visible on the power bank casing itself.'
+      },
+      {
+        q: 'Are non-3C power banks allowed on Chinese high-speed trains?',
+        a: 'Yes, for now. China Railway (12306) has confirmed that train security does not enforce CAAC’s domestic flight 3C mark — instead, railway security strictly checks two things: clearly legible capacity/voltage markings on the casing (no worn-off or unlabeled batteries) and a 100Wh (about 27,000mAh) single-battery limit.'
+      }
+    ]
+  },
+  {
+    slug: 'wechat-friend-verification-blocked',
+    cat: 'apps',
+    catLabel: '📱 Apps & eSIM',
+    title: 'WeChat Blocked or Stuck on “Ask a Friend to Scan QR Code”?',
+    shortDesc: 'How to register & warm up WeChat weeks before China so you don’t get blocked, official unblock/appeal steps, and what to do if locked out.',
+    updated: 'Dec 2026',
+    rant: '“I registered WeChat right before my China trip, got hit with a QR verification wall — or got blocked two days after landing!”',
+    why: 'Unlike Chinese mobile numbers (which are real-name registered by law), most overseas prepaid SIMs and VoIP numbers are anonymous. To stop automated spam farms, WeChat screens new overseas signups right at the gate and aggressively freezes brand-new accounts (<14 days old) that suddenly jump IPs, swap SIMs, or start scanning/adding people rapidly.',
+    quickSteps: [
+      'Register as soon as you decide to visit China (at least 2–4 weeks early) on plain home Wi-Fi with VPN OFF and your real carrier mobile number — never wait until the night before your flight.',
+      'Warm up the account naturally before flying: add 1–2 real friends or travel companions, chat normally over a few days, and link your bank card calmly so WeChat sees normal human activity.',
+      'Hit the QR screen during signup? Try “Verify via Payment Card” if shown, or ask a real friend/colleague whose WeChat is 6+ months old (never post your QR publicly or pay unblock services — that triggers permanent bans).',
+      'Already blocked? Run the in-app unblock flow (SMS / card / friend assist) or submit an official appeal at help.wechat.com with your phone number and screenshot (~3 business days).'
+    ],
+    fixes: [
+      {
+        heading: '1. The Best Fix Is Prevention: Register Early & Warm Up Your Account',
+        body: 'Most travel bans happen to brand-new accounts (<14 days old) created right before departure. As soon as you book your China trip, register WeChat on your home network (VPN off, real carrier SIM — no Google Voice/VoIP), add your travel partner or a friend, and exchange a few normal messages over 2–3 weeks. An aged, naturally used account rarely gets flagged when you land and switch to a China eSIM.'
+      },
+      {
+        heading: '2. Stuck on Signup QR vs. Already Blocked: Know the Exact Unblock Rules',
+        body: 'For a brand-new signup, your account doesn’t exist yet — so any eligible user (registered 6+ months, in good standing, within the 1/month · 2/6-month · 3/year helper quota) can scan your QR without being on your friend list. If an already-active overseas account gets blocked later and asks for Unblock Assist, an overseas helper still doesn’t need to be your friend, but a mainland China helper MUST already be on your friend list.'
+      },
+      {
+        heading: '3. Submit an Official Appeal via WeChat Help Center (help.wechat.com)',
+        body: 'If self-service unblock fails (common when a <14-day account is frozen), do not pay third-party “unblock” services. Submit an official manual review ticket via In-App Help & Feedback or help.wechat.com with your country code, phone number, and a screenshot of the restriction screen — WeChat support typically replies within ~3 working days.'
+      }
+    ],
+    relatedGuide: {
+      href: '/en/payment/setup-wechat/',
+      label: 'Full guide: Setting Up WeChat & WeChat Pay for Foreigners →'
+    },
+    faqs: [
+      {
+        q: 'Why won’t strangers on Reddit scan my WeChat verification QR code?',
+        a: 'WeChat ties the helper’s account standing to the new account they vouch for, and limits each user to 1 verification per month (3 per year). Real users avoid risking their daily account for strangers.'
+      },
+      {
+        q: 'How early should I register WeChat before flying to China?',
+        a: 'Register at least 2–4 weeks before departure on your normal home network (VPN off), add 1–2 real friends or travel companions, and send normal messages so your account passes the fragile 14-day new-account window before you switch SIMs or cross borders.'
+      }
+    ]
+  },
+  {
+    slug: 'nia-online-arrival-card-qr-error',
+    cat: 'visa',
+    catLabel: '🛂 Visa & Entry',
+    title: 'China Online Arrival Card QR Code Expired, Failing, or Missing Your Port?',
+    shortDesc: 'Why the NIA digital arrival card QR expires in 24 hours, Hong Kong West Kowloon port quirk, UK dropdown bug, and airport paper fallback.',
+    updated: 'Dec 2026',
+    rant: '“I filled out China’s online arrival card two days before my flight and the QR expired on landing — or the site won’t let me pick Hong Kong West Kowloon or scan my passport!”',
+    why: 'China’s National Immigration Administration (NIA) digital arrival card QR code is only valid for 24 hours from submission. On top of that, its OCR passport scanner rejects wide/glare photos, and land/rail checkpoints from Hong Kong are nested under Guangdong → Shenzhen rather than Hong Kong.',
+    quickSteps: [
+      'Use only the official NIA portals: s.nia.gov.cn, the NIA 12367 app, or the NIA 12367 mini-program inside Alipay/WeChat.',
+      'Submit it within 24 hours of reaching immigration (ideally 1–2 hours before landing or at the airport Wi-Fi) — QR codes expire after 24 hours.',
+      'Entering via Hong Kong West Kowloon high-speed rail or Shenzhen land borders? Pick Province: Guangdong → City: Shenzhen first, then choose your checkpoint.',
+      'Site glitching or OCR refusing your passport? Don’t panic — physical paper arrival cards and self-service kiosks are still available right before immigration counters.'
+    ],
+    fixes: [
+      {
+        heading: '1. Beat the 24-Hour QR Expiry & Save an Offline Screenshot',
+        body: 'Filling out the online arrival card 3 days ahead wastes your time because the generated QR code expires after 24 hours. Complete it on departure day or after landing, then take an immediate screenshot in case airport cellular signal drops inside the immigration hall.'
+      },
+      {
+        heading: '2. Fix the Two Classic Form Quirks (Hong Kong Rail & Country Name)',
+        body: 'Two UI quirks trip up thousands of travelers: (a) if you are taking the high-speed train from Hong Kong West Kowloon Station, select Guangdong → Shenzhen to find the port; (b) if you can’t find the UK under “U”, scroll to “The United Kingdom” under “T”. For passport scan errors, crop tightly around the photo page in portrait orientation on a plain desk.'
+      },
+      {
+        heading: '3. Know When You Can Skip It (or Use the Paper Backup)',
+        body: 'You do NOT need an arrival card if you hold a Chinese Foreign Permanent Resident ID Card, are on an eligible 24-hour direct air transit staying strictly inside the restricted transit zone, or use automated E-channels. And if the website throws an error, simply grab a physical blue paper arrival card or use the airport kiosk before joining the queue.'
+      }
+    ],
+    chineseCard: {
+      label: 'SHOW AT IMMIGRATION HALL IF ONLINE QR FAILS',
+      zh: '你好，我在网上填的电子入境卡二维码打不开/过期了，请问纸质入境卡或者自助填表机在哪里？谢谢！',
+      en: 'Hello, my online arrival card QR code won’t open or expired — where can I find a paper arrival card or self-service kiosk? Thank you!'
+    },
+    relatedGuide: {
+      href: '/en/visa/arrival-card/',
+      label: 'Full guide: China Arrival Card Step-by-Step (Digital & Paper) →'
+    },
+    faqs: [
+      {
+        q: 'How early can I fill out China’s online arrival card before flying?',
+        a: 'Fill it out within 24 hours of clearing Chinese immigration. The NIA digital arrival card QR code expires 24 hours after generation, so completing it right before boarding or upon landing is safest.'
+      },
+      {
+        q: 'What if the NIA online arrival card website crashes when I land in China?',
+        a: 'Nothing bad happens. Physical paper arrival cards and touch-screen kiosks remain available in the immigration hall at all major Chinese airports and land checkpoints.'
+      }
+    ]
+  },
+  {
+    slug: 'forbidden-city-tickets-sold-out-foreigner',
+    cat: 'trains',
+    catLabel: '🚄 Trains & Tickets',
+    title: 'Forbidden City Tickets “Sold Out” Online? Foreign Passport Workarounds',
+    shortDesc: 'The exact 7-day 20:00 Beijing Time drop, Monday closure, why there is no regular walk-up box office, and realistic backups.',
+    updated: 'Dec 2026',
+    rant: '“I checked the Forbidden City website 5 days before my Beijing trip and every single slot is sold out — and the WeChat mini-program asks for a Chinese phone number!”',
+    why: 'The Palace Museum abolished regular on-site box offices and sells tickets strictly via real-name advance booking, released 7 days ahead at 20:00 (8:00 PM) Beijing Time. Peak dates sell out in minutes, and the museum is closed every Monday (except statutory holidays).',
+    quickSteps: [
+      'Set an alarm for 19:55 Beijing Time exactly 7 days before your visit and pre-register on the official English site (bookingticket.dpm.org.cn) with your exact passport name and number.',
+      'Double-check the calendar: the Forbidden City is CLOSED every Monday (except public holidays), and there is NO regular same-day ticket window.',
+      'Missed the official drop? Check authorized foreign allocations on Trip.com or Klook, or book a licensed small-group tour that bundles confirmed admission.',
+      'Already in Beijing and completely out of options? As a last resort only, the Meridian Gate East Comprehensive Service Window sometimes offers humanitarian on-site assistance for foreign passport holders facing digital payment barriers around 8:30 AM — strictly subject to remaining quota, with zero guarantee (almost impossible on weekends, summer, or holidays).'
+    ],
+    fixes: [
+      {
+        heading: '1. Book at 20:00 Beijing Time Sharp on the Official English Portal',
+        body: 'Skip lookalike agencies and create your account ahead of time on bookingticket.dpm.org.cn (English). Enter your name and passport number character-for-character as printed on the machine-readable bio page. Your physical passport IS your ticket — photos or photocopies are rejected at the gate.'
+      },
+      {
+        heading: '2. Enter via Donghuamen to Skip Tiananmen Square Reservation',
+        body: 'Tiananmen Square requires its own separate advance reservation and heavy security queue. If you only want to visit the Forbidden City, walk along the moat from Donghuamen (东华门 / East Flowery Gate) straight to the Meridian Gate (午门) entrance — no separate Tiananmen Square booking needed.'
+      },
+      {
+        heading: '3. Last-Resort Service Desk (No Guarantee) & ¥2 Panoramic Backup',
+        body: 'Officially, the Forbidden City does not sell same-day walk-up tickets — never plan your trip around buying at the gate. In practice, foreign travelers who genuinely cannot use Chinese apps have occasionally received emergency assistance at the Meridian Gate East Comprehensive Service Window (午门东侧综合服务窗口) right at 8:30 AM with an original passport, only if daily quota remains (expect a “no” during summer, weekends, and public holidays). If it’s completely full, cross the north street to Jingshan Park (¥2) for the best panoramic view overlooking the entire palace.'
+      }
+    ],
+    chineseCard: {
+      label: 'SHOW AT MERIDIAN GATE (午门) VISITOR SERVICE DESK',
+      zh: '你好，我是外国游客，没有中国手机号，网上预约遇到了困难。我带了护照原件，请问今天现场还能协助办理故宫门票吗？谢谢！',
+      en: 'Hello, I am a foreign visitor without a Chinese phone number and had trouble booking online. I brought my original passport — is it possible to get assistance with a Forbidden City ticket today? Thank you!'
+    },
+    relatedGuide: {
+      href: '/en/cities/beijing-guide/',
+      label: 'Full guide: Beijing Travel Guide & Must-Know Logistics →'
+    },
+    faqs: [
+      {
+        q: 'What time do Forbidden City tickets go on sale?',
+        a: 'Tickets release exactly 7 days in advance at 20:00 (8:00 PM) Beijing Time (UTC+8) on the official Palace Museum portal (bookingticket.dpm.org.cn). Remember the museum is closed every Monday except statutory holidays.'
+      },
+      {
+        q: 'Do I need a separate Tiananmen Square reservation to enter the Forbidden City?',
+        a: 'No, as long as you walk to the Meridian Gate (午门) via the side moat path from Donghuamen (东华门) or Xihuamen instead of walking through Tiananmen Square.'
+      }
+    ]
   }
 ];

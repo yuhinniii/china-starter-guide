@@ -1,0 +1,349 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = '【2026–2027】야부리·베이다후 스키 가이드｜하얼빈 고속열차·리프트권·장비 렌탈 총정리';
+const description = '중국 스키 여행 야부리 vs 베이다후 완벽 비교: 하얼빈발 고속열차 이동법, 설질, 리프트권, 장비 렌탈, 추천 스키 시즌까지.';
+
+const faqs = [
+  {
+    question: "야부리와 베이다후의 중국 스키 시즌은 언제인가요?",
+    answer: "12월 초부터 3월 중순까지입니다. 1월은 적설량이 가장 풍부하지만 연휴 인파도 가장 많고, 춘절 이후인 2월 중하순이 맑은 하늘, 탄탄한 설질, 짧은 리프트 대기줄을 모두 누릴 수 있는 최적기입니다."
+  },
+  {
+    question: "야부리와 베이다후 중 어디를 선택해야 할까요?",
+    answer: "하얼빈 빙설대세계와 스키를 함께 즐기며 가장 간편한 고속열차 연결(약 1~1.5시간)을 원한다면 야부리를 추천합니다. 하얼빈 시내 관광보다 설질, 가파른 슬로프, 최신 스키인/스키아웃 빌리지가 더 중요하다면 베이다후가 좋습니다."
+  },
+  {
+    question: "겨울 여행에 중국 스키 일정을 추가할 가치가 있나요?",
+    answer: "네, 특히 하얼빈 빙설제를 방문하거나 겨울에 아시아를 여행 중이라면 강력 추천합니다. 하루 약 ¥350–650(약 $48–90 USD)에 리프트권과 풀 장비 렌탈까지 포함되며, 보송한 파우더 설질과 2025 동계 아시안게임에 맞춰 업그레이드된 시설을 홋카이도나 알프스의 일부 비용으로 하얼빈에서 기차로 1시간 만에 즐길 수 있습니다."
+  },
+  {
+    question: "하얼빈에서 야부리까지는 어떻게 가나요?",
+    answer: "하얼빈역 또는 하얼빈 서역에서 고속열차를 타고 야부리 서역(1시간 5분~1시간 20분)에 내린 뒤, 연계 셔틀버스나 택시(20~25분)로 슬로프까지 이동하면 됩니다. 하얼빈 타이핑 공항에서 출발하는 동계 직행 셔틀도 운행합니다."
+  }
+];
+---
+
+<Layout title={title} description={description} lang="ko" type="Article" publishedDate="2026-12-15" modifiedDate="2026-12-15" ogImage="https://chinastarterhub.com/images/yabuli/yabuli-hero.jpg">
+  <nav class="mb-8 not-prose"> <a href="/ko/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group"> <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path> </svg>
+도시 가이드로 돌아가기
+</a> </nav> <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">⛷️ 도시 &amp; 자연</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">야부리 &amp; 베이다후 스키 가이드: 중국 동북의 파우더 스노우</h1>
+      <p class="text-xl text-gray-600 mb-6">중국 스키 여행 야부리 vs 베이다후 완벽 비교: 하얼빈발 고속열차 이동법, 설질, 리프트권, 장비 렌탈, 추천 스키 시즌까지.</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 최종 업데이트: 2026년 12월</span>
+        <span>⏱️ 읽는 시간 5분</span>
+      </div>
+    </header>
+
+    <figure class="hero-fig not-prose">
+      <img src="/images/yabuli/yabuli-hero.jpg" alt="맑은 겨울 하늘 아래 눈 덮인 야부리 스키장 능선 위로 올라가는 파란 곤돌라" />
+      <figcaption class="fig-cap">수목 한계선 위로 올라가는 야부리 곤돌라 — 최고 해발 1,374m 봉우리에 40개 이상의 슬로프가 펼쳐집니다.</figcaption>
+    </figure>
+
+    <div class="qa-sky border-l-4 border-sky-500 rounded-r-2xl p-8 mb-8 not-prose">
+      <h2 class="text-2xl font-bold text-sky-800 mb-4">⚡ 핵심 요약</h2>
+      <p class="text-lg text-gray-700 leading-relaxed m-0">중국 최고의 스키장 두 곳은 모두 동북 지역에 있습니다. 헤이룽장성의 <strong>야부리(亚布力)</strong>는 길고 잘 정돈된 크루저 슬로프가 강점이며(하얼빈에서 고속열차 약 1~1.5시간), 지린성의 <strong>베이다후(北大湖)</strong>는 더 깊은 파우더 설질과 스키인/스키아웃 호텔을 자랑합니다(창춘/지린에서 약 1.5~2시간). <strong>12월 초~3월 중순</strong> 시즌 동안 리프트권과 장비 렌탈 포함 하루 <strong>¥350–650(약 $48–90 USD)</strong> 선입니다.</p>
+    </div>
+
+    <!-- High-intent quick booking strip -->
+    <div class="quick-book not-prose">
+      <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">⛷️ 야부리 스키 패스</span>
+<span class="qb-sub">¥350–600 · 리프트권 + 장비</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">🏨 야부리 스키 호텔</span>
+<span class="qb-sub">리조트 베이스 &amp; 상즈 · 약 $21~</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">🚄 하얼빈 → 야부리 고속열차</span>
+<span class="qb-sub">1시간 5~20분 · ¥80–110 · 15일 전 오픈</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-6 mb-10 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 목차</h3>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2">
+        <li><a href="#why-visit" class="text-blue-600 hover:underline">🎿 왜 중국에서 스키를 탈까요?</a></li>
+        <li><a href="#how-many-days" class="text-blue-600 hover:underline">📅 며칠 일정이 적당할까요?</a></li>
+        <li><a href="#spots" class="text-blue-600 hover:underline">🎯 꼭 가볼 만한 핵심 스키장은?</a></li>
+        <li><a href="#getting-around" class="text-blue-600 hover:underline">🚄 이동 방법 &amp; 장비 렌탈</a></li>
+        <li><a href="#where-to-stay" class="text-blue-600 hover:underline">🏨 숙소는 어디에 잡을까요?</a></li>
+        <li><a href="#what-to-eat" class="text-blue-600 hover:underline">🍜 스키 후 꼭 먹어야 할 음식은?</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ 자주 묻는 질문</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="why-visit" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎿 왜 중국에서 스키를 탈까요?</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">중국 동북 지역은 아시아에서 가성비가 가장 뛰어난 스키 여행지 중 하나입니다. 보송보송한 파우더 설질, 자작나무와 소나무 숲 사이를 시원하게 가르는 표고차, 그리고 <strong>2025 동계 아시안게임</strong>을 위해 새롭게 업그레이드된 고속 곤돌라까지 갖추고 있습니다. 리프트권에 스키·부츠·헬멧 풀 렌탈을 다 합쳐도 홋카이도나 알프스 리프트권 한 장 값 수준입니다.</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">하얼빈 빙설대세계 일정에 스키 2~3일을 붙이면 쉽고 알찬 겨울 콤보 여행이 완성됩니다. 오전에는 맑은 푸른 하늘 아래 긴 슬로프를 마음껏 타고, 저녁에는 1인당 ¥100(약 $14 USD) 미만으로 숯불 구리 솥 양고기 샤부샤부와 수제 물만두로 얼어붙은 몸을 녹일 수 있습니다.</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">동아시아, 동남아시아, 호주에 거주하거나 겨울에 중국 북부를 여행할 계획이라면 두 스키장 모두 기대 이상의 만족감을 선사할 것입니다.</p>
+    <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-base leading-relaxed text-gray-800"><strong class="text-amber-800">솔직한 조언:</strong> 스키 퀄리티는 확실하지만 베이스 분위기와 혼잡 시기는 고려해야 합니다. 야부리 베이스는 아기자기하게 걸어 다니는 알프스 마을보다는 리조트 호텔들이 길게 늘어진 형태에 가깝고, 주말과 춘절에는 리프트 대기줄이 길어집니다. 1월 평일이나 춘절 이후 2월을 노리고, 오밀조밀한 스키인/스키아웃 빌리지 분위기를 원한다면 베이다후를 선택하세요.</p>
+    </div>
+
+    <h2 id="how-many-days" class="text-3xl font-bold text-gray-900 mb-6 mt-12">📅 야부리 &amp; 베이다후, 며칠이 적당할까요?</h2>
+    <p class="text-gray-600 italic mb-6">짧은 겨울 낮 시간(리프트는 보통 <strong>오후 4시경 마감</strong>)과 역-슬로프 간 현실적인 이동 시간을 기준으로 짠 일정입니다.</p>
+    <div class="trip-list not-prose mb-12">
+      <div class="trip-row">
+        <div class="trip-label"><strong>1일 코스</strong><span>빡빡한 당일치기</span></div>
+        <div class="trip-body">하얼빈에서 이른 고속열차로 야부리 서역 이동(약 1시간 15분) + 셔틀 25분 → 오전 10:30~오후 3:30 스키(간단한 슬로프 점심) → 저녁 열차로 복귀 <em>(왕복 이동 시간만 총 4~5시간이라 꽤 피곤하므로 1박 이상을 강력 추천합니다)</em></div>
+      </div>
+      <div class="trip-row trip-rec">
+        <div class="trip-label"><strong>2~3일 코스</strong><span class="rec-badge">★ 추천</span></div>
+        <div class="trip-body">
+          <p class="trip-p"><span class="day-tag day-tag-blue">1일차 · 도착 &amp; 워밍업</span>오전 열차/셔틀 도착, 체크인 및 장비 렌탈 후 오후 워밍업 활주 + 샤부샤부 저녁.</p>
+          <p class="trip-p"><span class="day-tag day-tag-blue">2일차 · 종일 스키</span>오전 8:30 첫 리프트 탑승, 상단 슬로프 종일 활주 &amp; 점심 물만두로 체온 회복.</p>
+          <p class="trip-p"><span class="day-tag day-tag-gray">3일차 · 선택</span>오전 가볍게 몇 런 더 탄 뒤 오후 열차로 복귀.</p>
+        </div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>4~5일 코스</strong><span>+ 하얼빈 또는 두 곳 연계</span></div>
+        <div class="trip-body"><strong>하얼빈 빙설대세계</strong>에서 2일을 보낸 뒤 고속열차로 <strong>야부리</strong>로 이동해 2~3일 스키를 즐기거나, 하얼빈/창춘 철도망을 이용해 4~5일을 <strong>야부리</strong>와 <strong>베이다후</strong>로 나누어 여행</div>
+      </div>
+    </div>
+
+    <h2 id="spots" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎯 꼭 가볼 만한 핵심 스키장은?</h2>
+
+    <!-- Flagship card: Yabuli Ski Resort -->
+    <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden mb-6 not-prose">
+      <figure class="relative m-0">
+        <img src="/images/yabuli/yabuli-slopes.jpg" alt="눈 덮인 자작나무 숲 사이로 펼쳐진 야부리 스키장의 넓고 정돈된 슬로프를 활주하는 스키어들" class="img-band" loading="lazy" />
+        <figcaption class="fig-cap">야부리의 정설 크루저 슬로프 — 눈이 소복이 쌓인 자작나무 숲을 가로지르는 넓고 여유로운 코스.</figcaption>
+      </figure>
+      <div class="p-6 md:p-8">
+        <div class="spot-head">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <span class="pill pill-sky">⭐ 중국 최대 스키장</span>
+              <span class="pill pill-gray">🎫 ¥350–600 리프트+장비</span>
+              <span class="pill pill-gray">🕗 오전 8:30 – 오후 4:00</span>
+              <span class="pill pill-gray">⏱ 1~2일 풀데이</span>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900">야부리 스키장 (亚布力滑雪场)</h3>
+            <p class="text-sm text-gray-500 mt-1">1996 &amp; 2025 동계 아시안게임 개최지 · 최고 1,374m, 40개+ 슬로프 · 선 마운틴 &amp; 뉴 야부리 통합권</p>
+          </div>
+          <div class="flex-shrink-0">
+            <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🛒 야부리 리프트권 &amp; 렌탈 예약 →</a>
+            <span class="cta-note">1일 ¥350–600 · 장비 렌탈 시 실물 여권 지참</span>
+          </div>
+        </div>
+
+        <p class="card-copy mb-3">야부리는 1996년과 2025년 동계 아시안게임을 모두 개최한 중국 최대·최고 인지도의 스키장입니다. 최고 해발 <strong>1,374m</strong>에 달하는 연결된 봉우리들 위로 <strong>40개 이상의 슬로프</strong>가 펼쳐지며, 길게 정설된 중급 코스 <strong>A-라인</strong>이 대표적입니다. 폭이 넓고 완만하게 이어져 얼음판 병목 없이 경치를 감상하며 길게 타기 좋아하는 중급자에게 제격입니다.</p>
+        <p class="card-copy mb-6">A-라인은 분명 재미있는 중급 크루저 코스이지만, 정상에서 바닥까지 한 번에 가파르게 내리꽂는 형태라기보다 중단 연결 구간과 완만한 하단 구간이 섞여 있습니다. 허벅지가 타는 극한 활강보다는 풍경을 즐기는 워밍업 코스로 생각하는 편이 알맞습니다.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="mini-box">
+            <h4>⏱ 추천 스키 시간</h4>
+            <ul class="mini-list">
+              <li><strong>종일권 (오전 8:30~오후 4:00):</strong> 리프트는 대략 오전 8:30~오후 4:00에 운영되며 겨울 해가 빨리 집니다. 첫 리프트에 맞춰 시작하고 마감 전에 여유 있게 마지막 런을 마무리하세요.</li>
+              <li><strong>1~2일이 최적:</strong> 도착일 오후에 가볍게 몸을 풀고, 다음 날 하루 종일 상단 슬로프를 탄 뒤 하얼빈으로 돌아가는 구성이 가장 좋습니다.</li>
+            </ul>
+          </div>
+          <div class="mini-box">
+            <h4>🎒 장비 렌탈 &amp; 강습</h4>
+            <ul class="mini-list">
+              <li><strong>장비 포함 가성비:</strong> 종일 리프트권 + 기본 스키/스노보드 렌탈은 평일/주말 및 구역에 따라 대략 <strong>¥350–600(약 $48–83 USD)</strong>입니다.</li>
+              <li><strong>여권 필수 지참:</strong> 렌탈 보증금 처리에 실물 여권이 필요하며, 영어 가능 강사는 성수기 기준 며칠 전에 미리 예약해야 합니다.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="fact-strip">
+          <div class="fact-card"><strong class="fact-k">🗺️ 두 구역 통합 이용</strong>핵심 구역인 <strong>선 마운틴(阳光度假村)</strong>과 <strong>뉴 야부리(新体委)</strong>가 통합 패스로 연결되어 티켓 한 장으로 양쪽을 모두 이용할 수 있습니다.</div>
+          <div class="fact-card"><strong class="fact-k">⛷️ 슬로프 성향</strong>폭이 넓고 안정적으로 정설된 크루저 코스 위주라 중급자와 자신감 있는 초급자에게 잘 맞으며, 고도 대비 빙판 병목이 적은 편입니다.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/yabuli/beidahu.jpg" alt="베이스 빌리지 위로 눈 덮인 산자락을 따라 뻗은 베이다후 스키장 슬로프 항공 전경" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">베이다후 스키 리조트 (北大湖滑雪度假区)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">📍 지린성</span>
+          <span class="pill pill-gray">🎫 장비 포함 ¥400–650</span>
+          <span class="pill pill-gray">⛷️ 전 레벨 (중급 60%)</span>
+          <span class="pill pill-gray">🌙 야간 스키</span>
+        </div>
+        <p class="card-copy m-0">베이다후는 지린성에 자리한 상급 스키어들의 최애 리조트입니다. 바람을 막아주는 봉우리들에 둘러싸여 야부리보다 <strong>더 깊고 보송한 설질</strong>을 유지하며, <strong>경사가 가파른 슬로프와 트리런/오프피스테 구역</strong>도 확실히 뛰어납니다. 베이스 빌리지가 더 새롭고 콤팩트하게 조성되어 진정한 스키인/스키아웃이 가능합니다. 호텔 문을 나서자마자 스키를 신고, 슬로프 옆에서 커피를 마시며, 하단 슬로프에서는 야간 스키까지 즐길 수 있습니다.</p>
+        <div class="card-tip"><strong>💡 참고 팁:</strong> 종일 리프트권 + 장비 렌탈은 대략 <strong>¥400–650(약 $55–90 USD)</strong>입니다. 코스는 초급 20%, 중급 60%, 상급 20% 비율이며 리프트는 오전 8:30~오후 4:00 운영 + 지정일 야간 스키가 열립니다. <strong>창춘 룽자 국제공항</strong>(약 1.5~2시간) 또는 <strong>지린역</strong>(약 1.5시간)에서 리조트 셔틀로 이동합니다.</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/yongji/beidahu-ski-resort-10758211/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 베이다후 스키 패스 예약 (¥400–650) →</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-12">
+      <div class="spot-media">
+        <img src="/images/yabuli/resort-base.jpg" alt="해 질 녘 산속에서 따뜻한 조명을 밝힌 눈 덮인 스키 리조트 호텔들" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">리조트 베이스 &amp; 아프레 스키</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🏨 슬로프 인근 ¥400–900</span>
+          <span class="pill pill-gray">🍲 훠궈 &amp; 이른 휴식</span>
+          <span class="pill pill-gray">📅 2~4주 전 예약</span>
+        </div>
+        <p class="card-copy m-0">이곳의 아프레 스키는 시끄러운 심야 바보다는 뜨거운 음식, 따뜻한 객실, 일찍 쉬는 힐링에 초점이 맞춰져 있습니다. 두 리조트 베이스 모두 최신 렌탈샵, 편의점, 영하 15°C 리프트 추위를 녹여줄 김이 모락모락 나는 훠궈 식당을 자체적으로 갖추고 있습니다. 저녁 산책은 보행자 빌리지가 잘 꾸며진 베이다후가 더 쾌적하고, 야부리는 메인 리조트 도로를 따라 호텔들이 넓게 퍼져 있습니다.</p>
+        <div class="card-tip"><strong>💡 사전 예약 필수:</strong> 겨울 주말과 춘절 연휴에는 객실이 빠르게 매진되므로, 1월 말~2월 일정은 <strong>2~4주 전</strong>에 미리 예약하세요.</div>
+      </div>
+    </div>
+
+    <h2 id="getting-around" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🚄 이동 방법 &amp; 장비 렌탈</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/yabuli/yabuli-train.jpg" alt="하얼빈–야부리 노선의 눈 덮인 시골 풍경을 달리는 CRH 고속열차" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">하얼빈 → 야부리 고속열차</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">⏱ 1시간 5~20분</span>
+          <span class="pill pill-gray">🎫 2등석 ¥80–110</span>
+          <span class="pill pill-gray">📅 15일 전 오픈</span>
+        </div>
+        <p class="card-copy m-0"><strong>하얼빈역(哈尔滨站)</strong> 또는 <strong>하얼빈 서역(哈尔滨西站)</strong>에서 <strong>야부리 서역(亚布力西站)</strong>까지 고속열차로 <strong>1시간 5분~1시간 20분</strong>(2등석 약 ¥80–110 / 약 $11–15 USD) 걸리며, 역에서 슬로프까지는 리조트 셔틀이나 택시로 20~25분 거리입니다. 겨울 성수기에는 스키장 바로 옆 <strong>야부리 남역(亚布力南站)</strong> 정차 열차도 일부 운행하며, <strong>하얼빈 타이핑 국제공항(哈尔滨太平国际机场, 약 2.5~3시간)</strong>에서 직행 셔틀도 다닙니다.</p>
+        <div class="card-tip"><strong>💡 열차 예매 팁:</strong> 중국철도는 12306과 Trip.com에서 <strong>출발 15일 전</strong> 티켓을 오픈합니다. 겨울 주말 야부리 서역행 열차는 금방 매진되니 오픈 직후 예매하거나 12306 <strong>대기 예매(候补)</strong> 기능을 켜두세요.</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🚄 하얼빈 → 야부리 열차표 확인 →</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚌</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">창춘 / 지린 → 베이다후</h3>
+        <ul class="transit-list">
+          <li><strong>공항 출발:</strong> <strong>창춘 룽자 국제공항(长春龙嘉国际机场)</strong>에서 리조트 직행 스키 셔틀로 약 <strong>1.5~2시간</strong>.</li>
+          <li><strong>기차역 출발:</strong> <strong>지린역(吉林站)</strong>에서 리조트 셔틀로 약 <strong>1.5시간</strong>.</li>
+          <li><strong>하얼빈에서 열차 연계:</strong> <strong>하얼빈 서역</strong>에서 고속열차로 창춘역(약 1시간) 또는 지린역(약 2시간) 이동.</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🔗</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">두 스키장 함께 묶기</h3>
+        <ul class="transit-list">
+          <li><strong>하얼빈 → 창춘:</strong> 하얼빈 서역에서 창춘역까지 고속열차 약 <strong>1시간</strong>.</li>
+          <li><strong>하얼빈 → 지린:</strong> 고속열차로 약 <strong>2시간</strong>.</li>
+          <li><strong>베스트 조합:</strong> 하얼빈 빙설대세계를 중심으로 두고 <strong>4~5일</strong>을 야부리와 베이다후로 나누어 즐기세요.</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🎒</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">장비 렌탈</h3>
+        <ul class="transit-list">
+          <li><strong>현장 대여:</strong> 두 리조트 모두 최신 스키, 스노보드, 부츠, 헬멧, 스키복을 대여합니다.</li>
+          <li><strong>개인 지참 추천:</strong> 착용감에 민감하다면 고글, 보온 장갑, 잘 맞는 개인 부츠를 챙기세요.</li>
+          <li><strong>보증금:</strong> 렌탈 보증금 확인을 위해 실물 여권을 꼭 지참하세요.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-white border border-gray-200 rounded-2xl p-5 mb-12 not-prose">
+      <h3 class="text-base font-bold text-gray-900 mb-2">🧥 영하 15°C 리프트 대비 준비물</h3>
+      <p class="text-sm text-gray-700 leading-relaxed m-0">스키, 보드, 부츠, 헬멧, 외투는 모두 현장에서 빌릴 수 있지만, 스키를 자주 타는 분들은 <strong>개인 고글, 보온 장갑, 발에 맞는 부츠</strong>를 챙기는 편을 선호합니다. 긴 리프트 탑승에 대비해 겹겹이 보온 레이어를 입고, 렌탈 보증금용 실물 여권을 항상 소지하세요.</p>
+    </div>
+
+    <h2 id="where-to-stay" class="text-3xl font-bold text-gray-900 mb-6 mt-12 sec-h2">🏨 숙소는 어디에 잡을까요?</h2>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-5 not-prose stay-top card-hover">
+      <span class="badge-top">🏆 스키인/스키아웃 최고 추천</span>
+      <h3 class="text-xl font-bold text-gray-900 mb-2">슬로프 직결 / 스키인-스키아웃 (베이다후 또는 야부리)</h3>
+      <p class="card-copy m-0">베이다후나 야부리 베이스 숙소는 겨울 성수기 <strong>1박 ¥400–900(약 $55–125 USD)</strong> 선입니다. 영하 15°C 아침에 무거운 스키 부츠를 들고 셔틀버스를 타지 않아도 되므로 충분히 투자할 가치가 있습니다.</p>
+      <div class="mt-4">
+        <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🏨 야부리 스키 호텔 확인하기 →</a>
+        <span class="cta-note">Trip.com에서 무료 취소 가능한 리조트 베이스 및 상즈 호텔 비교</span>
+      </div>
+    </div>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-12 not-prose card-hover">
+      <h3 class="text-xl font-bold text-gray-900 mb-2">인근 리조트 타운 호텔</h3>
+      <p class="card-copy m-0"><strong>1박 ¥200–500(약 $28–70 USD)</strong>으로 훨씬 합리적이며, 아침마다 슬로프까지 가는 정기 셔틀이 운행합니다.</p>
+    </div>
+
+    <h2 id="what-to-eat" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🍜 스키 후 꼭 먹어야 할 음식은?</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/copper-pot-hotpot.webp" alt="얇게 썬 양고기 접시 옆에서 보글보글 끓고 있는 전통 숯불 구리 솥 훠궈" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">동북 구리 솥 샤부샤부 (东北铜锅涮肉)</h3>
+          <p>스키 후 빠질 수 없는 필수 저녁 메뉴입니다. 숯불로 달군 구리 솥에 얇게 썬 양고기, 배추, 당면을 데쳐 고소한 참깨 소스에 찍어 먹습니다. 1인당 <strong>¥60–120(약 $8–17 USD)</strong>.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/northeast-dumplings.webp" alt="찍어 먹는 소스와 함께 접시에 담긴 동북식 물만두" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">동북 물만두 (东北水饺)</h3>
+          <p>피가 쫄깃하고 속이 든든해 스키장 점심의 정석으로 통합니다. 돼지고기 부추 만두와 절인 배추(솬차이) 돼지고기 만두가 현지 인기 메뉴입니다. <strong>¥15–30(약 $2–4 USD)</strong>.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/ginseng-chicken-soup.webp" alt="검은 뚝배기에 끓여 낸 인삼 삼계탕" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">인삼 삼계탕 (人参鸡汤)</h3>
+          <p>현지 <strong>창바이산(백두산) 인삼</strong>을 넣고 푹 고아 낸 지린성 별미로, 추운 오후 리프트를 타고 내려온 뒤 몸을 데우기에 딱 좋습니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-12">❓ 자주 묻는 질문</h2>
+    <div class="mb-12 not-prose">
+      <details class="faq-item" open>
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">야부리와 베이다후의 중국 스키 시즌은 언제인가요?</h3></summary>
+        <div class="faq-a">12월 초부터 3월 중순까지입니다. 1월은 적설량이 가장 풍부하지만 연휴 인파도 가장 많고, 춘절 이후인 2월 중하순이 맑은 하늘, 탄탄한 설질, 짧은 리프트 대기줄을 모두 누릴 수 있는 최적기입니다.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">야부리와 베이다후 중 어디를 선택해야 할까요?</h3></summary>
+        <div class="faq-a">하얼빈 빙설대세계와 스키를 함께 즐기며 가장 간편한 고속열차 연결(약 1~1.5시간)을 원한다면 <strong>야부리</strong>를 추천합니다. 하얼빈 시내 관광보다 설질, 가파른 슬로프, 최신 스키인/스키아웃 빌리지가 더 중요하다면 <strong>베이다후</strong>가 좋습니다.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">겨울 여행에 중국 스키 일정을 추가할 가치가 있나요?</h3></summary>
+        <div class="faq-a">네, 특히 하얼빈 빙설제를 방문하거나 겨울에 아시아를 여행 중이라면 강력 추천합니다. 하루 약 ¥350–650(약 $48–90 USD)에 리프트권과 풀 장비 렌탈까지 포함되며, 보송한 파우더 설질과 2025 동계 아시안게임에 맞춰 업그레이드된 시설을 홋카이도나 알프스의 일부 비용으로 하얼빈에서 기차로 1시간 만에 즐길 수 있습니다.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">하얼빈에서 야부리까지는 어떻게 가나요?</h3></summary>
+        <div class="faq-a">하얼빈역 또는 하얼빈 서역에서 고속열차를 타고 <strong>야부리 서역</strong>(1시간 5분~1시간 20분)에 내린 뒤, 연계 셔틀버스나 택시(20~25분)로 슬로프까지 이동하면 됩니다. 하얼빈 타이핑 공항에서 출발하는 동계 직행 셔틀도 운행합니다.</div>
+      </details>
+    </div>
+
+    <div class="checklist-box not-prose">
+      <h3 class="text-xl font-bold text-white m-0 mb-1">🧳 출발 전 예약 체크리스트 (이 3가지는 먼저 확보하세요)</h3>
+      <p class="text-sm text-gray-300 m-0 mb-4">겨울 주말과 춘절 연휴가 가장 먼저 매진됩니다. 일정을 확정하기 전에 아래 세 가지부터 챙기세요.</p>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">1. 하얼빈 → 야부리 고속열차</strong><span class="block text-xs text-gray-300 mt-0.5">15일 전 오픈 · 야부리 서역(亚布力西站) 하차 후 셔틀 20~25분</span></div>
+        <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">열차 확인 →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">2. 스키인 / 스키아웃 호텔 (2~3박)</strong><span class="block text-xs text-gray-300 mt-0.5">1월 말~2월 일정은 2~4주 전 사전 예약 권장</span></div>
+        <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">호텔 비교 →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">3. 종일 리프트권 + 장비 렌탈</strong><span class="block text-xs text-gray-300 mt-0.5">1일 ¥350–650 · 렌탈 보증금용 실물 여권 지참</span></div>
+        <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">스키 패스 예약 →</a>
+      </div>
+    </div>
+
+    <h2 id="sources" class="text-2xl font-bold text-gray-900 mb-4 mt-12">출처</h2>
+    <ol class="list-decimal pl-6 space-y-2 text-sm text-gray-600 mb-12">
+      <li><strong>야부리 리조트 공식 사이트</strong> — 슬로프, 리프트권 및 셔틀 안내: <a href="http://www.yabuli.com/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.yabuli.com/</a></li>
+      <li><strong>베이다후 리조트 공식 사이트</strong> — 적설 현황 및 시즌 일정: <a href="http://www.beidahu.cn/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.beidahu.cn/</a></li>
+      <li><strong>중국철도 12306</strong> — 하얼빈–야부리 및 창춘/지린 열차 시간표: <a href="https://www.12306.cn/en/index.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.12306.cn/en/index.html</a></li>
+    </ol>
+
+    <ConsultingCTA lang="ko" />
+
+    <div class="not-prose mt-16"> <div class="border-t border-gray-100 pt-6 mt-8"> <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5 not-prose"> <div class="flex items-center justify-between gap-4 flex-wrap"> <h3 class="text-sm font-bold text-gray-900">📚 함께 읽으면 좋은 가이드</h3> <div class="flex flex-wrap gap-2"> <a href="/ko/cities/harbin-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏙️ 하얼빈 여행 가이드 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/ko/cities/hainan-visa-free/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏝️ 하이난 여행 가이드 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/ko/cities/beijing-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏛️ 베이징 여행 가이드 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> </div> </div> </div> </div> </div> </article>
+  <FAQPage items={faqs} />
+</Layout>

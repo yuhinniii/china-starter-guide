@@ -1,0 +1,349 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = 'Горные лыжи в Ябули и Бэйдаху (2026–2027): лучшие курорты Китая';
+const description = 'Сравнение Ябули и Бэйдаху для катания в Китае: скоростной поезд из Харбина, качество снега, ски-пассы, прокат снаряжения и лучшие месяцы для поездки.';
+
+const faqs = [
+  {
+    question: "Когда длится горнолыжный сезон в Ябули и Бэйдаху?",
+    answer: "С начала декабря до середины марта. В январе самый глубокий снег и больше всего отдыхающих на праздниках; середина и конец февраля (после китайского Нового года) обычно идеальны — солнечная погода, плотный снег и короткие очереди на подъёмники."
+  },
+  {
+    question: "Что выбрать — Ябули или Бэйдаху?",
+    answer: "Выбирайте Ябули, если совмещаете катание с харбинским «Миром льда и снега» и хотите самую удобную дорогу на скоростном поезде (~1–1,5 часа). Выбирайте Бэйдаху, если качество снега, более крутой рельеф и современная деревня ski-in/ski-out для вас важнее прогулок по Харбину."
+  },
+  {
+    question: "Стоит ли добавлять горные лыжи в Китае к зимней поездке?",
+    answer: "Да — особенно если вы уже едете в Харбин на ледовый фестиваль или путешествуете по Азии зимой. Примерно за ¥350–650 (~$48–90 USD) в день со ски-пассом и полным комплектом проката вы получаете сухой пушистый снег, обновлённую к Зимним Азиатским играм 2025 года инфраструктуру и простую поездку в 1 час на скоростном поезде от Харбина — за малую долю цен Хоккайдо или Альп."
+  },
+  {
+    question: "Как добраться из Харбина в Ябули?",
+    answer: "Садитесь на скоростной поезд с вокзала Харбин или Харбин-Западный до станции Ябули-Западный (1 ч 05 мин – 1 ч 20 мин), а затем пересаживайтесь на курортный шаттл или такси (20–25 минут) до склонов. Зимой также ходят прямые шаттлы из аэропорта Харбин Тайпин."
+  }
+];
+---
+
+<Layout title={title} description={description} lang="ru" type="Article" publishedDate="2026-12-15" modifiedDate="2026-12-15" ogImage="https://chinastarterhub.com/images/yabuli/yabuli-hero.jpg">
+  <nav class="mb-8 not-prose"> <a href="/ru/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group"> <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path> </svg>
+Назад к путеводителям по городам
+</a> </nav> <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">⛷️ Города и природа</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">Гид по Ябули и Бэйдаху: пушистый снег Северо-Восточного Китая</h1>
+      <p class="text-xl text-gray-600 mb-6">Сравнение Ябули и Бэйдаху для катания в Китае: скоростной поезд из Харбина, качество снега, ски-пассы, прокат снаряжения и лучшие месяцы для поездки.</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 Обновлено: декабрь 2026</span>
+        <span>⏱️ Время чтения: 5 мин</span>
+      </div>
+    </header>
+
+    <figure class="hero-fig not-prose">
+      <img src="/images/yabuli/yabuli-hero.jpg" alt="Синие кабины гондольного подъёмника поднимаются над заснеженными вершинами курорта Ябули под ясным зимним небом" />
+      <figcaption class="fig-cap">Гондола Ябули поднимается выше линии леса — более 40 трасс на склонах до 1374 м.</figcaption>
+    </figure>
+
+    <div class="qa-sky border-l-4 border-sky-500 rounded-r-2xl p-8 mb-8 not-prose">
+      <h2 class="text-2xl font-bold text-sky-800 mb-4">⚡ Короткий ответ</h2>
+      <p class="text-lg text-gray-700 leading-relaxed m-0">Два главных горнолыжных курорта Китая находятся на северо-востоке: <strong>Ябули (亚布力)</strong> в провинции Хэйлунцзян — ради длинных подготовленных трасс (~1–1,5 ч на скоростном поезде из Харбина) и <strong>Бэйдаху (北大湖)</strong> в провинции Цзилинь — ради более глубокого паудера и отелей ski-in/ski-out (~1,5–2 ч от Чанчуня/Цзилиня). Закладывайте <strong>¥350–650 (~$48–90 USD)</strong> в день на ски-пасс с прокатом снаряжения в сезон с <strong>начала декабря до середины марта</strong>.</p>
+    </div>
+
+    <!-- High-intent quick booking strip -->
+    <div class="quick-book not-prose">
+      <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">⛷️ Ски-пассы Ябули</span>
+<span class="qb-sub">¥350–600 · Подъёмник + прокат</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">🏨 Отели в Ябули</span>
+<span class="qb-sub">У склонов и в Шанчжи · от ~$21</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">🚄 Поезд Харбин → Ябули</span>
+<span class="qb-sub">1 ч 05 – 1 ч 20 · ¥80–110 · продажа за 15 дней</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-6 mb-10 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 В этом путеводителе</h3>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2">
+        <li><a href="#why-visit" class="text-blue-600 hover:underline">🎿 Зачем кататься на лыжах в Китае?</a></li>
+        <li><a href="#how-many-days" class="text-blue-600 hover:underline">📅 Сколько дней заложить?</a></li>
+        <li><a href="#spots" class="text-blue-600 hover:underline">🎯 Какие курорты и зоны выбрать?</a></li>
+        <li><a href="#getting-around" class="text-blue-600 hover:underline">🚄 Как добраться и перемещаться?</a></li>
+        <li><a href="#where-to-stay" class="text-blue-600 hover:underline">🏨 Где лучше остановиться?</a></li>
+        <li><a href="#what-to-eat" class="text-blue-600 hover:underline">🍜 Что попробовать после катания?</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ Частые вопросы</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="why-visit" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎿 Зачем кататься на лыжах в Китае?</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">Северо-Восточный Китай — одно из лучших горнолыжных направлений Азии по соотношению цены и качества. Вас ждут сухой морозный снег, достойный перепад высот среди белых берёз и сосен и скоростные гондолы, только что обновлённые к <strong>Зимним Азиатским играм 2025 года</strong> — и всё это по цене, где полный ски-пасс вместе с лыжами, ботинками и шлемом обходится примерно столько же, сколько один лишь подъёмник на Хоккайдо или в Альпах.</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">Связка из двух-трёх дней на склонах и харбинского «Мира льда и снега» превращает зимний отпуск в насыщенное и простое по логистике путешествие. Утром вы раскатываете длинные трассы под ярко-синим небом, а вечером отогреваетесь за бурлящим медным котлом с бараниной и домашними пельменями меньше чем за ¥100 (~$14 USD) с человека.</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">Если вы живёте в Восточной или Юго-Восточной Азии, Австралии или уже планируете зимнюю поездку на север Китая, оба курорта подарят гораздо больше удовольствия, чем ожидает большинство туристов.</p>
+    <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-base leading-relaxed text-gray-800"><strong class="text-amber-800">Честно о минусах:</strong> Катание здесь отличное, но подвох — в атмосфере у подножия и в пиковых толпах. База Ябули больше напоминает растянутую полосу курортных отелей, чем уютную пешеходную альпийскую деревню, а по выходным и на китайский Новый год на подъёмники выстраиваются длинные очереди. Приезжайте в будни в январе или в феврале (после Нового года) и выбирайте Бэйдаху, если хотите компактную деревню формата ski-in/ski-out.</p>
+    </div>
+
+    <h2 id="how-many-days" class="text-3xl font-bold text-gray-900 mb-6 mt-12">📅 Сколько дней нужно на Ябули и Бэйдаху?</h2>
+    <p class="text-gray-600 italic mb-6">План рассчитан на короткий зимний световой день (подъёмники обычно закрываются около <strong>16:00</strong>) и реальное время трансфера от вокзала до склонов.</p>
+    <div class="trip-list not-prose mb-12">
+      <div class="trip-row">
+        <div class="trip-label"><strong>1 день</strong><span>впритык</span></div>
+        <div class="trip-body">Ранний скоростной поезд из Харбина до Ябули-Западного (~1 ч 15 мин) + 25 мин трансфер → катание с 10:30 до 15:30 с быстрым обедом на склоне → вечерний поезд обратно <em>(утомительно из-за ~4–5 часов дороги от двери до двери; с ночёвкой намного комфортнее)</em></div>
+      </div>
+      <div class="trip-row trip-rec">
+        <div class="trip-label"><strong>2–3 дня</strong><span class="rec-badge">★ Рекомендуем</span></div>
+        <div class="trip-body">
+          <p class="trip-p"><span class="day-tag day-tag-blue">День 1 · Приезд и раскатка</span>Утренний приезд поездом или шаттлом, заселение, получение проката, дневная раскатка и ужин с хотпотом.</p>
+          <p class="trip-p"><span class="day-tag day-tag-blue">День 2 · Полный день на горе</span>Первый подъём в 8:30, целый день на верхних трассах с перерывом на горячие пельмени в полдень.</p>
+          <p class="trip-p"><span class="day-tag day-tag-gray">День 3 · По желанию</span>Утренние спуски перед дневным поездом обратно.</p>
+        </div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>4–5 дней</strong><span>+ Харбин или оба курорта</span></div>
+        <div class="trip-body">Проведите 2 дня в <strong>«Мире льда и снега» в Харбине</strong>, затем переезжайте на скоростном поезде в <strong>Ябули</strong> на 2–3 дня катания — или разделите 4–5 дней между <strong>Ябули</strong> и <strong>Бэйдаху</strong> через ж/д узел Харбин/Чанчунь</div>
+      </div>
+    </div>
+
+    <h2 id="spots" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎯 Какие курорты и зоны выбрать?</h2>
+
+    <!-- Flagship card: Yabuli Ski Resort -->
+    <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden mb-6 not-prose">
+      <figure class="relative m-0">
+        <img src="/images/yabuli/yabuli-slopes.jpg" alt="Лыжники спускаются по широкой подготовленной трассе среди заснеженных берёз на курорте Ябули" class="img-band" loading="lazy" />
+        <figcaption class="fig-cap">Подготовленные трассы Ябули — широкие и комфортные спуски сквозь заснеженный берёзовый лес.</figcaption>
+      </figure>
+      <div class="p-6 md:p-8">
+        <div class="spot-head">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <span class="pill pill-sky">⭐ Крупнейший курорт Китая</span>
+              <span class="pill pill-gray">🎫 ¥350–600 ски-пасс + прокат</span>
+              <span class="pill pill-gray">🕗 8:30 – 16:00</span>
+              <span class="pill pill-gray">⏱ 1–2 полных дня</span>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900">Горнолыжный курорт Ябули (亚布力滑雪场)</h3>
+            <p class="text-sm text-gray-500 mt-1">Принимал Зимние Азиатские игры 1996 и 2025 гг. · 40+ трасс до 1374 м · единый ски-пасс для Sun Mountain и New Yabuli</p>
+          </div>
+          <div class="flex-shrink-0">
+            <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🛒 Забронировать ски-пасс и прокат в Ябули →</a>
+            <span class="cta-note">¥350–600/день · для проката нужен оригинал паспорта</span>
+          </div>
+        </div>
+
+        <p class="card-copy mb-3">Ябули принимал Зимние Азиатские игры в 1996 и 2025 годах. Это крупнейший и самый известный горнолыжный курорт Китая: более <strong>40 трасс</strong> на связанных между собой вершинах высотой до <strong>1374 м</strong>, а главная звезда — длинная синяя подготовленная трасса <strong>A-line</strong>. Она широкая, прощает ошибки и отлично подходит лыжникам среднего уровня, которым нравятся долгие видовые спуски без ледяных «бутылочных горлышек».</p>
+        <p class="card-copy mb-6">A-line — действительно приятный спуск среднего уровня, но учитывайте, что в середине горы есть переходный участок и пологий выкат внизу, а не один непрерывный крутой спуск. Воспринимайте её как живописную разминку, а не испытание для ног от вершины до самого низа.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="mini-box">
+            <h4>⏱ Сколько времени кататься</h4>
+            <ul class="mini-list">
+              <li><strong>Полный день (8:30–16:00):</strong> Подъёмники работают примерно с 8:30 до 16:00, а зимний свет быстро уходит — выходите к первому креслу и планируйте последний спуск с запасом до закрытия.</li>
+              <li><strong>1–2 дня — золотая середина:</strong> Совместите дневную раскатку в день приезда с одним полноценным днём на верхних трассах перед возвращением в Харбин.</li>
+            </ul>
+          </div>
+          <div class="mini-box">
+            <h4>🎒 Прокат и инструкторы</h4>
+            <ul class="mini-list">
+              <li><strong>Снаряжение включено:</strong> Дневной ски-пасс плюс базовый прокат лыж или сноуборда обходится примерно в <strong>¥350–600 (~$48–83 USD)</strong> в зависимости от дня недели и зоны катания.</li>
+              <li><strong>Берите паспорт:</strong> Оригинал загранпаспорта обязателен для залога в прокате, а англоязычных инструкторов в высокий сезон лучше бронировать за несколько дней.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="fact-strip">
+          <div class="fact-card"><strong class="fact-k">🗺️ Две связанные зоны</strong>Основные зоны <strong>Sun Mountain (阳光度假村)</strong> и <strong>New Yabuli (新体委)</strong> работают по общему ски-пассу — один билет открывает обе стороны курорта.</div>
+          <div class="fact-card"><strong class="fact-k">⛷️ Характер трасс</strong>Широкие, комфортные подготовленные трассы, прощающие ошибки, для среднего уровня и уверенных новичков — ледяных узких мест здесь намного меньше, чем можно ожидать на такой высоте.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/yabuli/beidahu.jpg" alt="Вид с воздуха на горнолыжный курорт Бэйдаху с подготовленными трассами среди заснеженных гор над курортной деревней" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">Горнолыжный курорт Бэйдаху (北大湖滑雪度假区)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">📍 Провинция Цзилинь</span>
+          <span class="pill pill-gray">🎫 ¥400–650 с прокатом</span>
+          <span class="pill pill-gray">⛷️ Все уровни (60% средние)</span>
+          <span class="pill pill-gray">🌙 Ночное катание</span>
+        </div>
+        <p class="card-copy m-0">Бэйдаху — фаворит опытных лыжников в провинции Цзилинь. Защищённый от ветра окружающими вершинами, курорт держит <strong>более глубокий и сухой снег</strong> и предлагает заметно <strong>более крутые трассы и лесные/фрирайд-зоны</strong>, чем Ябули. Курортная деревня новее, компактнее и построена по настоящему принципу ski-in/ski-out: вы встёгиваетесь в лыжи прямо у дверей отеля, пьёте кофе у склона и даже можете застать вечернее катание на освещённых нижних трассах.</p>
+        <div class="card-tip"><strong>💡 Полезно знать:</strong> Дневной ски-пасс с прокатом стоит примерно <strong>¥400–650 (~$55–90 USD)</strong>. Трассы распределены примерно как 20% для новичков, 60% среднего уровня и 20% сложные; подъёмники работают около 8:30–16:00 плюс отдельные вечерние сеансы. Добраться можно курортным шаттлом из <strong>аэропорта Чанчунь Лунцзя</strong> (~1,5–2 ч) или с <strong>вокзала Цзилинь</strong> (~1,5 ч).</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/yongji/beidahu-ski-resort-10758211/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 Забронировать ски-пасс в Бэйдаху (¥400–650) →</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-12">
+      <div class="spot-media">
+        <img src="/images/yabuli/resort-base.jpg" alt="Заснеженные отели горнолыжного курорта с тёплым светом в окнах в горах на закате" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">Курортные базы и апре-ски</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🏨 У склонов ¥400–900</span>
+          <span class="pill pill-gray">🍲 Хотпот и ранний отбой</span>
+          <span class="pill pill-gray">📅 Бронь за 2–4 недели</span>
+        </div>
+        <p class="card-copy m-0">Местное апре-ски — это горячая еда, тёплые номера и ранний сон, а не шумные ночные бары. Обе базы автономны: современные пункты проката, минимаркеты и уютные рестораны с горячим хотпотом, созданные для того, чтобы оттаять после кресельных подъёмников в -15°C. В сумерках приятнее гулять по компактной пешеходной деревне Бэйдаху, тогда как отели Ябули вытянуты вдоль главной курортной дороги.</p>
+        <div class="card-tip"><strong>💡 Бронируйте заранее:</strong> Номера быстро заканчиваются на зимние выходные и китайский Новый год — резервируйте за <strong>2–4 недели</strong> на даты конца января и февраля.</div>
+      </div>
+    </div>
+
+    <h2 id="getting-around" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🚄 Как добраться и перемещаться?</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/yabuli/yabuli-train.jpg" alt="Скоростной поезд CRH Harmony идёт по заснеженной сельской местности на линии Харбин — Ябули" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">Харбин → Ябули на скоростном поезде</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">⏱ 1 ч 05 – 1 ч 20</span>
+          <span class="pill pill-gray">🎫 ¥80–110 2-й класс</span>
+          <span class="pill pill-gray">📅 Продажа за 15 дней</span>
+        </div>
+        <p class="card-copy m-0">Скоростные поезда с <strong>вокзала Харбин (哈尔滨站)</strong> или <strong>Харбин-Западного (哈尔滨西站)</strong> до станции <strong>Ябули-Западный (亚布力西站)</strong> идут <strong>1 ч 05 мин – 1 ч 20 мин</strong> (2-й класс ~¥80–110 / ~$11–15 USD), далее 20–25 минут на курортном шаттле или такси до склонов. В пик зимы часть поездов останавливается на станции <strong>Ябули-Южный (亚布力南站)</strong> прямо рядом с зоной катания, а из <strong>международного аэропорта Харбин Тайпин (哈尔滨太平国际机场, ~2,5–3 ч)</strong> ходят прямые зимние шаттлы.</p>
+        <div class="card-tip"><strong>💡 Совет по билетам:</strong> Китайские железные дороги открывают продажу за <strong>15 дней</strong> на 12306 и Trip.com. Зимние поезда выходного дня до Ябули-Западного раскупают быстро, поэтому берите билеты сразу на старте продаж или включайте <strong>лист ожидания (候补)</strong> на 12306.</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🚄 Проверить билеты на поезд Харбин → Ябули →</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚌</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">Чанчунь / Цзилинь → Бэйдаху</h3>
+        <ul class="transit-list">
+          <li><strong>Из аэропорта:</strong> Прямые курортные шаттлы от <strong>международного аэропорта Чанчунь Лунцзя (长春龙嘉国际机场)</strong> идут около <strong>1,5–2 ч</strong>.</li>
+          <li><strong>С вокзала:</strong> Курортные шаттлы с <strong>вокзала Цзилинь (吉林站)</strong> занимают около <strong>1,5 ч</strong>.</li>
+          <li><strong>Поездом из Харбина:</strong> С вокзала <strong>Харбин-Западный</strong> до Чанчуня (~1 ч) или Цзилиня (~2 ч) на скоростном поезде.</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🔗</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">Как совместить оба курорта</h3>
+        <ul class="transit-list">
+          <li><strong>Харбин → Чанчунь:</strong> Скоростной поезд с вокзала Харбин-Западный до Чанчуня примерно за <strong>1 ч</strong>.</li>
+          <li><strong>Харбин → Цзилинь:</strong> Около <strong>2 ч</strong> на скоростном поезде.</li>
+          <li><strong>Лучшая связка:</strong> Разделите <strong>4–5 дней</strong> между Ябули и Бэйдаху, сделав «Мир льда и снега» в Харбине базой зимнего маршрута.</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🎒</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">Прокат снаряжения</h3>
+        <ul class="transit-list">
+          <li><strong>На месте:</strong> На обоих курортах сдают современные лыжи, сноуборды, ботинки, шлемы и горнолыжную одежду.</li>
+          <li><strong>Лучше взять с собой:</strong> Маску, тёплые перчатки и хорошо сидящие собственные ботинки, если важен комфорт.</li>
+          <li><strong>Залог:</strong> Обязательно берите оригинал загранпаспорта для оформления проката.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-white border border-gray-200 rounded-2xl p-5 mb-12 not-prose">
+      <h3 class="text-base font-bold text-gray-900 mb-2">🧥 Что взять для кресельных подъёмников в -15°C</h3>
+      <p class="text-sm text-gray-700 leading-relaxed m-0">В прокате есть лыжи, сноуборды, ботинки, шлемы и костюмы, но тем, кто катается регулярно, комфортнее со своими <strong>маской, утеплёнными перчатками и привычными ботинками</strong>. Одевайтесь слоями для долгих подъёмов на креселке и держите под рукой оригинал паспорта для залога.</p>
+    </div>
+
+    <h2 id="where-to-stay" class="text-3xl font-bold text-gray-900 mb-6 mt-12 sec-h2">🏨 Где лучше остановиться?</h2>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-5 not-prose stay-top card-hover">
+      <span class="badge-top">🏆 №1 для формата Ski-In / Ski-Out</span>
+      <h3 class="text-xl font-bold text-gray-900 mb-2">На горе / ski-in-ski-out (Бэйдаху или Ябули)</h3>
+      <p class="card-copy m-0">Отели у склонов в Бэйдаху или Ябули стоят <strong>¥400–900/ночь (~$55–125 USD)</strong> в пик зимы — переплата полностью оправдана, чтобы не таскать лыжные ботинки в шаттлах морозным утром при -15°C.</p>
+      <div class="mt-4">
+        <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🏨 Смотреть отели у склонов Ябули →</a>
+        <span class="cta-note">Сравните отели у трасс и в Шанчжи с бесплатной отменой на Trip.com</span>
+      </div>
+    </div>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-12 not-prose card-hover">
+      <h3 class="text-xl font-bold text-gray-900 mb-2">Отели в ближайшем курортном городке</h3>
+      <p class="card-copy m-0">Более бюджетный вариант — <strong>¥200–500/ночь (~$28–70 USD)</strong>, с регулярными утренними шаттлами к подъёмникам.</p>
+    </div>
+
+    <h2 id="what-to-eat" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🍜 Что попробовать после катания?</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/copper-pot-hotpot.webp" alt="Традиционный медный самовар-хотпот на углях рядом с тарелкой тонко нарезанной баранины" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">Северо-восточный хотпот в медном котле (东北铜锅涮肉)</h3>
+          <p>Обязательный ужин после склонов — тончайшие ломтики баранины, пекинская капуста и фунчоза в бульоне на углях с кунжутным соусом. <strong>¥60–120 (~$8–17 USD)</strong> на человека.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/northeast-dumplings.webp" alt="Тарелка горячих северо-восточных китайских пельменей с соусом" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">Северо-восточные пельмени (东北水饺)</h3>
+          <p>Сытные, с плотным тестом — классический обед прямо между спусками. Местные хиты: свинина с джусаем или свинина с квашеной капустой. <strong>¥15–30 (~$2–4 USD)</strong>.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/ginseng-chicken-soup.webp" alt="Куриный суп с женьшенем в корейском стиле, томлённый в чёрном каменном горшочке" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">Куриный суп с женьшенем (人参鸡汤)</h3>
+          <p>Согревающий деликатес провинции Цзилинь с местным <strong>женьшенем с гор Чанбайшань</strong> — идеально после морозного дня на подъёмниках.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-12">❓ Частые вопросы</h2>
+    <div class="mb-12 not-prose">
+      <details class="faq-item" open>
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">Когда длится горнолыжный сезон в Ябули и Бэйдаху?</h3></summary>
+        <div class="faq-a">С начала декабря до середины марта. В январе самый глубокий снег и больше всего отдыхающих на праздниках; середина и конец февраля (после китайского Нового года) обычно идеальны — солнечная погода, плотный снег и короткие очереди на подъёмники.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">Что выбрать — Ябули или Бэйдаху?</h3></summary>
+        <div class="faq-a">Выбирайте <strong>Ябули</strong>, если совмещаете катание с харбинским «Миром льда и снега» и хотите самую удобную дорогу на скоростном поезде (~1–1,5 часа). Выбирайте <strong>Бэйдаху</strong>, если качество снега, более крутой рельеф и современная деревня ski-in/ski-out для вас важнее прогулок по Харбину.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">Стоит ли добавлять горные лыжи в Китае к зимней поездке?</h3></summary>
+        <div class="faq-a">Да — особенно если вы уже едете в Харбин на ледовый фестиваль или путешествуете по Азии зимой. Примерно за ¥350–650 (~$48–90 USD) в день со ски-пассом и полным комплектом проката вы получаете сухой пушистый снег, обновлённую к Зимним Азиатским играм 2025 года инфраструктуру и простую поездку в 1 час на скоростном поезде от Харбина — за малую долю цен Хоккайдо или Альп.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">Как добраться из Харбина в Ябули?</h3></summary>
+        <div class="faq-a">Садитесь на скоростной поезд с вокзала Харбин или Харбин-Западный до станции <strong>Ябули-Западный</strong> (1 ч 05 мин – 1 ч 20 мин), а затем пересаживайтесь на курортный шаттл или такси (20–25 минут) до склонов. Зимой также ходят прямые шаттлы из аэропорта Харбин Тайпин.</div>
+      </details>
+    </div>
+
+    <div class="checklist-box not-prose">
+      <h3 class="text-xl font-bold text-white m-0 mb-1">🧳 Чек-лист перед поездкой (забронируйте эти 3 пункта первыми)</h3>
+      <p class="text-sm text-gray-300 m-0 mb-4">Зимние выходные и китайский Новый год раскупают в первую очередь — закройте эти три пункта, прежде чем окончательно утвердить даты.</p>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">1. Скоростной поезд Харбин → Ябули</strong><span class="block text-xs text-gray-300 mt-0.5">Продажа за 15 дней · станция Ябули-Западный (亚布力西站), затем шаттл 20–25 мин</span></div>
+        <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">Проверить поезда →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">2. Отель Ski-In / Ski-Out (2–3 ночи)</strong><span class="block text-xs text-gray-300 mt-0.5">Бронируйте за 2–4 недели на даты конца января и февраля</span></div>
+        <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">Сравнить отели →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">3. Дневной ски-пасс + прокат снаряжения</strong><span class="block text-xs text-gray-300 mt-0.5">¥350–650/день · берите оригинал паспорта для залога</span></div>
+        <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">Забронировать ски-пасс →</a>
+      </div>
+    </div>
+
+    <h2 id="sources" class="text-2xl font-bold text-gray-900 mb-4 mt-12">Источники</h2>
+    <ol class="list-decimal pl-6 space-y-2 text-sm text-gray-600 mb-12">
+      <li><strong>Официальный сайт курорта Ябули</strong> — трассы, билеты и информация о шаттлах: <a href="http://www.yabuli.com/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.yabuli.com/</a></li>
+      <li><strong>Официальный сайт курорта Бэйдаху</strong> — снежная обстановка и даты сезона: <a href="http://www.beidahu.cn/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.beidahu.cn/</a></li>
+      <li><strong>Китайские железные дороги 12306</strong> — расписание поездов Харбин — Ябули и Чанчунь/Цзилинь: <a href="https://www.12306.cn/en/index.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.12306.cn/en/index.html</a></li>
+    </ol>
+
+    <ConsultingCTA lang="ru" />
+
+    <div class="not-prose mt-16"> <div class="border-t border-gray-100 pt-6 mt-8"> <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5 not-prose"> <div class="flex items-center justify-between gap-4 flex-wrap"> <h3 class="text-sm font-bold text-gray-900">📚 Читайте далее</h3> <div class="flex flex-wrap gap-2"> <a href="/ru/cities/harbin-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏙️ Путеводитель по Харбину <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/ru/cities/hainan-visa-free/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏝️ Путеводитель по Хайнаню <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/ru/cities/beijing-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏛️ Путеводитель по Пекину <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> </div> </div> </div> </div> </div> </article>
+  <FAQPage items={faqs} />
+</Layout>

@@ -1,0 +1,402 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = '【2026–2027】하얼빈 빙설제 완벽 가이드｜빙설대세계 티켓·지하철 2호선·방한복·2일 코스';
+const description = '2026–2027 하얼빈 겨울 여행 총정리: 제28회 빙설대세계 개장 일정, ¥328 티켓, 지하철 2호선 이동법, 현지 방한복 도매상가, 현실적인 2일 일정까지.';
+
+const faqs = [
+  {
+    question: "2026–2027 하얼빈 빙설대세계 개장 시기와 입장권 가격은 어떻게 되나요?",
+    answer: "제28회 하얼빈 빙설대세계는 2026년 12월 중순 개장을 목표로 하며(사전 예매권은 2026년 12월 24일부터 사용 가능), 2027년 2월 중하순까지 운영됩니다. 공식 시 축제 개막식은 1월 5일입니다. 기온이 일찍 오르면 조기 폐장할 수 있으므로 2월 말 끝자락은 피하는 것이 좋습니다. 성인 일반 입장권은 ¥328(우대권 약 ¥240)이며, 며칠 전 미리 예매하고 실물 여권을 꼭 지참하세요."
+  },
+  {
+    question: "하얼빈은 얼마나 춥나요? 영하 25°C를 어떻게 버티나요?",
+    answer: "1월에는 영하 20~25°C까지 내려가지만, 바닷가처럼 습한 추위가 아니라 건조한 추위입니다. 보온 내의, 기모 바지, 방풍 패딩을 겹쳐 입고, 휴대폰 뒷면에 붙이는 핫팩을 부착하세요(추위 때문에 배터리가 빠르게 닳습니다). 60~90분마다 실내에 들어가 몸을 녹이는 것이 핵심입니다."
+  },
+  {
+    question: "하얼빈에 가기 전에 비싼 방한복을 미리 사야 하나요?",
+    answer: "아니요. 따뜻한 지역에서 출발하거나 부피 큰 외투를 챙기기 싫다면, 도착 후 하얼빈 현지 도매상가에서 저렴하게 구매할 수 있습니다. 특히 성 소피아 성당 맞은편 맨해튼 플라자 지하 1층(曼哈顿商厦B1), 터우룽 국제상품성(透笼国际商品城), 훙보 광장(红博广场)에서 따뜻한 패딩, 방한화, 모자, 장갑을 합리적인 가격에 살 수 있습니다."
+  },
+  {
+    question: "하얼빈에 가는 가장 좋은 방법과 빙설대세계 이동법은 무엇인가요?",
+    answer: "베이징 차오양역에서 고속열차(4시간 30분~6시간)를 타거나 하얼빈 타이핑 국제공항(HRB)으로 입국하면 됩니다. 시내에서는 지하철 2호선을 타고 빙설대세계역(冰雪大世界站) 3번 또는 4번 출구로 바로 이동하세요. 저녁 퇴근·입장 러시 시간대에는 택시보다 훨씬 빠르고 확실합니다."
+  }
+];
+---
+
+<Layout title={title} description={description} lang="ko" type="Article" publishedDate="2026-12-15" modifiedDate="2026-12-15" ogImage="https://chinastarterhub.com/images/harbin/ice-snow-world.jpg">
+  <nav class="mb-8 not-prose"> <a href="/ko/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group"> <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path> </svg>
+도시 가이드로 돌아가기
+</a> </nav> <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">🏙️ 하얼빈</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">하얼빈 여행 가이드: 얼음의 도시와 환상의 빙설 왕국</h1>
+      <p class="text-xl text-gray-600 mb-6">2026–2027 하얼빈 겨울 여행 총정리: 제28회 빙설대세계 개장 일정, ¥328 티켓, 지하철 2호선 이동법, 현지 방한복 도매상가, 현실적인 2일 일정까지.</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 최종 업데이트: 2026년 12월</span>
+        <span>⏱️ 읽는 시간 6분</span>
+      </div>
+    </header>
+
+    <figure class="hero-fig not-prose">
+      <img src="/images/harbin/ice-snow-world.jpg" alt="어둠이 내린 뒤 조명이 켜진 하얼빈 빙설대세계의 얼음 성과 탑들 사이를 걷는 방문객들" />
+      <figcaption class="fig-cap">해 질 녘 이후의 빙설대세계 — 오후 4시경 점등되어 폐장 시간까지 화려하게 빛납니다.</figcaption>
+    </figure>
+
+    <div class="qa-sky border-l-4 border-sky-500 rounded-r-2xl p-8 mb-8 not-prose">
+      <h2 class="text-2xl font-bold text-sky-800 mb-4">⚡ 핵심 요약</h2>
+      <p class="text-lg text-gray-700 leading-relaxed m-0"><strong>제28회 하얼빈 빙설대세계</strong>(2026–2027)는 <strong>2026년 12월 중순</strong> 개장(사전 예매권 <strong>12월 24일</strong>부터 사용 가능, 공식 개막식 <strong>2027년 1월 5일</strong>)해 기상 조건에 따라 2월 중하순까지 운영됩니다. 성인 일반 입장권은 <strong>¥328(약 $45 USD)</strong>이며 여권 정보로 사전 예매가 필요합니다. 빙설대세계, 꽁꽁 언 쑹화강, 태양도, 중앙대가를 둘러보려면 <strong>2일 일정</strong>이 가장 알맞고, 영하 25°C용 방한 장비는 도착 직후 현지에서 저렴하게 마련할 수 있습니다.</p>
+    </div>
+
+    <!-- High-intent quick booking strip -->
+    <div class="quick-book not-prose">
+      <a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div><span class="qb-title">🎫 빙설대세계 입장권</span><span class="qb-sub">¥328 (약 $45) · 여권 전자티켓</span></div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/hotels/harbin-hotels-list-5/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div><span class="qb-title">🏨 하얼빈 호텔</span><span class="qb-sub">중앙대가 / 다오리구 약 $29~</span></div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div><span class="qb-title">🚄 베이징 → 하얼빈 고속열차</span><span class="qb-sub">4.5~6시간 · 출발 15일 전 오픈</span></div>
+        <span class="qb-arrow">→</span>
+      </a>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-6 mb-10 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 목차</h3>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2">
+        <li><a href="#why-visit" class="text-blue-600 hover:underline">🏛️ 왜 하얼빈에 가야 할까요?</a></li>
+        <li><a href="#how-many-days" class="text-blue-600 hover:underline">📅 하얼빈 여행은 며칠이 적당할까요?</a></li>
+        <li><a href="#spots" class="text-blue-600 hover:underline">🎯 꼭 가볼 만한 핵심 명소는?</a></li>
+        <li><a href="#getting-around" class="text-blue-600 hover:underline">🚇 교통편 &amp; 방한복 현지 구매처</a></li>
+        <li><a href="#where-to-stay" class="text-blue-600 hover:underline">🏨 숙소는 어느 지역이 좋을까요?</a></li>
+        <li><a href="#what-to-eat" class="text-blue-600 hover:underline">🍜 하얼빈에서 꼭 먹어야 할 음식은?</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ 자주 묻는 질문</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="why-visit" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🏛️ 왜 하얼빈에 가야 할까요?</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">지구 어디에서도 이 정도 스케일로 겨울을 빚어내는 곳은 없습니다. 매년 12월이면 하얼빈은 꽁꽁 언 쑹화강에서 수십만 톤의 투명한 천연 얼음을 잘라내 축구장 175개 크기의 빛나는 얼음 도시를 세웁니다. 10층 높이의 얼음 성, 거대한 대관람차, 수백 미터 길이의 얼음 미끄럼틀까지 완성한 뒤 두 달 만에 다시 녹여 보내는 장관이 펼쳐집니다.</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">하얼빈의 진짜 매력은 영하 25°C에서도 도시 전체가 활기로 넘친다는 점입니다. 대부분의 추운 도시들이 겨울이면 조용해지지만, 하얼빈은 거대한 거리 축제를 엽니다. 수만 명이 야외 설원 파티에서 함께 춤추고, 가족들이 얼어붙은 강 한가운데서 눈썰매 튜브를 타며, 현지인들은 눈밭에서 녹지도 않는 ¥5 바닐라 아이스크림을 아무렇지 않게 베어 뭅니다.</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">여기에 1900년대 러시아 양파 돔 성당, 자갈이 깔린 유럽풍 거리, 바삭한 꿔바로우와 보글보글 끓는 철솥 찜(铁锅炖)을 내어주는 김이 모락모락 나는 동북 식당까지 더해집니다. 중국 물가답게 부담 없는 비용으로 상트페테르부르크의 낭만, 극지 모험, 초대형 겨울 축제를 한 번에 경험할 수 있습니다.</p>
+    <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-base leading-relaxed text-gray-800"><strong class="text-amber-800">솔직한 조언:</strong> 유일한 걸림돌은 영하 25°C의 강추위와 1월 성수기 인파뿐입니다. 보온 레이어를 제대로 챙겨 입거나 도착 직후 현지 도매상가에서 저렴하게 방한복을 구입하고, 휴대폰 뒷면에 핫팩을 붙인 뒤 중간중간 실내에서 몸을 녹이세요. 이 세 가지만 지키면 하얼빈에서의 이틀은 중국 겨울 여행 최고의 하이라이트가 됩니다.</p>
+    </div>
+
+    <h2 id="how-many-days" class="text-3xl font-bold text-gray-900 mb-6 mt-12">📅 하얼빈 여행은 며칠이 적당할까요?</h2>
+    <p class="text-gray-600 italic mb-6">영하 25°C 추위와 이른 일몰(12월 말 오후 3:45경, 1월 중순 오후 4:15경)에 맞춰 강 남쪽과 북쪽 동선을 묶어 짰습니다. <strong>두꺼운 방한복 없이 도착하셨나요?</strong> 호텔 체크인 직후 맨해튼 플라자 B1, 터우룽, 훙보 광장 중 한 곳을 첫 일정으로 들러 영하 25°C 대비 복장을 먼저 갖추고 야외 관광을 시작하세요.</p>
+    <div class="trip-list not-prose mb-12">
+      <div class="trip-row">
+        <div class="trip-label"><strong>1일 코스</strong><span>빡빡한 일정</span></div>
+        <div class="trip-body">이른 출발(오전 9:00): 성 소피아 성당 + 중앙대가 &amp; 얼어붙은 쑹화강 → 따뜻한 점심 &amp; 호텔 휴식 → 오후 2:00~2:30 지하철 2호선으로 빙설대세계 이동 후 야간 파티까지 <em>(해 질 녘 점등된 성 소피아 성당은 놓치게 됩니다)</em></div>
+      </div>
+      <div class="trip-row trip-rec">
+        <div class="trip-label"><strong>2일 코스</strong><span class="rec-badge">★ 추천</span></div>
+        <div class="trip-body">
+          <p class="trip-p"><span class="day-tag day-tag-blue">1일차 · 강 남쪽 / 다오리구</span>중앙대가 산책 → 얼어붙은 쑹화강에서 일몰(시기에 따라 오후 3:15~4:15경)까지 액티비티 즐기기 → 중앙대가 인근에서 따뜻한 저녁 식사 → 도보 10분 이동해 야간 조명이 켜진 성 소피아 성당 감상(밤 9시 이후까지 점등).</p>
+          <p class="trip-p"><span class="day-tag day-tag-gray">2일차 · 강 북쪽 / 2호선</span>오전 9:00~9:30 태양도 눈조각 박람회 시작 → 정오쯤 2호선으로 두 정거장 돌아와 중앙대가에서 따뜻한 점심, 휴대폰 충전 &amp; 새 핫팩 교체 → 오후 2:00~2:30 다시 2호선으로 빙설대세계 입장 + 야간 설원 파티.</p>
+        </div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>3일 코스</strong><span>여유로운 일정</span></div>
+        <div class="trip-body">2일 코스에 <strong>3일차</strong> 추가: 오전 강 북쪽 시베리아 호랑이 공원(东北虎林园), 오후 <strong>중화 바로크 거리(中华巴洛克)</strong>에서 구시가지 간식 투어, 또는 초대형 동북 목욕탕(洗浴中心)에서 몸 녹이기</div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>4~5일 코스</strong><span>+ 스키 연계</span></div>
+        <div class="trip-body">하얼빈 2~3일 일정 후 고속열차로 <strong>야부리(Yabuli)</strong>로 이동해 1~2박 체류 <em>(야부리 당일치기는 비추천 — 왕복 이동 시간만 약 6시간 걸리고 리프트는 오후 4시경 마감합니다)</em></div>
+      </div>
+    </div>
+
+        <h2 id="spots" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎯 꼭 가볼 만한 핵심 명소는?</h2>
+
+    <!-- Flagship card: Ice &amp; Snow World -->
+    <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden mb-6 not-prose">
+      <figure class="relative m-0">
+        <img src="/images/harbin/dream-stage.jpg" alt="하얼빈 빙설대세계 드림 스테이지 앞에서 야간 설원 파티를 즐기며 춤추는 관중들" class="img-band" loading="lazy" />
+        <figcaption class="fig-cap">해가 진 뒤 파크 안에서 펼쳐지는 드림 스테이지 야간 설원 파티.</figcaption>
+      </figure>
+      <div class="p-6 md:p-8">
+        <div class="spot-head">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <span class="pill pill-sky">⭐ 하얼빈 메인 하이라이트</span>
+              <span class="pill pill-gray">🎫 ¥328 (약 $45)</span>
+              <span class="pill pill-gray">🕔 오전 11:00 – 오후 9:30</span>
+              <span class="pill pill-gray">⏱ 반나절 · 4~5시간</span>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900">빙설대세계 (冰雪大世界)</h3>
+            <p class="text-sm text-gray-500 mt-1">며칠 전 사전 예매 · 실물 여권 지참 필수 · 지하철 2호선 3/4번 출구</p>
+          </div>
+          <div class="flex-shrink-0">
+            <a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🛒 빙설대세계 티켓 예매하기 →</a>
+            <span class="cta-note">1월 성수기 매진 주의 · 여권 전자티켓</span>
+          </div>
+        </div>
+
+        <p class="card-copy mb-3"><strong>오후 2:00~2:30</strong>쯤 입장하면 해가 지기 전 1시간 동안 투명한 얼음 성을 낮빛 아래 감상하고 인기 어트랙션 예약도 먼저 잡을 수 있습니다. <strong>오후 4시경</strong> 하늘이 어두워지면 파크 전체에 불이 일제히 켜지며 10층 높이의 얼음 탑들이 화려한 네온빛으로 변신합니다.</p>
+        <p class="card-copy mb-6">사진만으로는 이 압도적인 규모가 다 담기지 않습니다. 바로 앞에 서면 비현실적일 정도입니다. 차가운 바람을 가르며 <strong>슈퍼 얼음 미끄럼틀(超级冰滑梯)</strong>을 타고 내려오고, <strong>눈꽃 대관람차(雪花摩天轮)</strong>에 올라 불빛으로 가득 찬 파크 전경을 한눈에 담아보세요.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="mini-box">
+            <h4>⏱ 추천 체류 시간</h4>
+            <ul class="mini-list">
+              <li><strong>일반 방문객 (오후 2:00~2:30 입장):</strong> <strong>4~5시간</strong>(오후 7:00~7:30경 퇴장) 머물면 영하 25°C에서 지치지 않고 핵심 볼거리를 모두 즐길 수 있습니다.</li>
+              <li><strong>얼리버드 (오후 1:00 입장):</strong> 슈퍼 얼음 미끄럼틀이나 실내 공연 <strong>하얼빈 아이스쇼(哈冰秀)</strong>를 먼저 보고 싶다면 일찍 들어가 실내에서 몸을 녹인 뒤 오후 4시 점등을 기다리세요.</li>
+            </ul>
+          </div>
+          <div class="mini-box">
+            <h4>📱 파크 내부 꿀팁</h4>
+            <ul class="mini-list">
+              <li><strong>입장 즉시 어트랙션 예약:</strong> 게이트를 통과하자마자 현장 WeChat QR코드를 스캔해 슈퍼 얼음 미끄럼틀과 대관람차 시간대를 잡으세요(외국인 여권은 예약 키오스크 직원이 도와줍니다).</li>
+              <li><strong>실내 보온 휴식:</strong> 파크 안 난방 푸드홀에서 따뜻한 음료, KFC, 만두 등을 살 수 있습니다. 본격적인 식사는 시내로 돌아가 양꼬치나 철솥 찜으로 즐기는 편이 좋습니다.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-sky-50 border border-sky-200 rounded-2xl p-5 mb-6">
+          <h4 class="text-base font-bold text-gray-900 mb-1.5">🔥 야간 설원 파티 놓치지 마세요 (梦想大舞台)</h4>
+          <p class="text-sm font-semibold text-sky-800 mb-2.5">대략 오후 4:30~9:00 · 오후 5:30~7:00가 가장 뜨거움 · 앞자리는 15~20분 전 도착 추천.</p>
+          <p class="card-copy m-0"><strong>드림 스테이지(梦想大舞台)</strong>는 거대한 야외 설원 레이브 파티장으로 변신합니다. 파크의 명물 진행자 ‘쭤여우거(左右哥)’의 리드에 맞춰 수만 명이 영하 20°C 공기 속에서 함께 뛰고 노래하고 춤을 춥니다. DJ 공연, 관객 게임, 깜짝 게스트까지 이어져 5분만 뛰어도 몸이 금세 후끈해집니다.</p>
+        </div>
+
+        <div class="fact-strip">
+          <div class="fact-card"><strong class="fact-k">🎫 입장권 · 제28회 시즌 (2026–2027)</strong>성인 일반 ¥328(약 $45 USD), 우대권 약 ¥240, 신장 1.2m 이하 또는 만 6세 이하 무료.</div>
+          <div class="fact-card"><strong class="fact-k">📅 운영 기간</strong>2026년 12월 중순 개장(사전 예매권 12월 24일부터 사용 가능, 공식 개막식 2027년 1월 5일). 조기 해빙으로 일찍 닫을 수 있어 2월 말은 피하세요.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/harbin/songhua-river.png" alt="하얼빈의 얼어붙은 쑹화강 위에서 연결된 눈썰매 튜브를 타는 가족들" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">얼어붙은 쑹화강 (松花江)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🎫 도보 입장 무료</span>
+          <span class="pill pill-gray">🎠 액티비티 ¥20–100</span>
+          <span class="pill pill-gray">🌅 일몰 오후 3:15–4:15</span>
+        </div>
+        <p class="card-copy m-0">강변에서 몇 걸음만 내려서면 거대한 얼음 강 한가운데에 서게 됩니다. 두께 1m에 달하는 얼음 위가 거대한 야외 놀이터로 바뀌어 눈썰매 튜브, 얼음 자전거, 마차 썰매를 즐길 수 있고, 수영복 차림으로 얼음 구멍에 뛰어드는 현지 어르신들의 겨울 수영에 환호가 터져 나옵니다.</p>
+        <div class="card-tip"><strong>💡 추천 시간대:</strong> 중앙대가 북쪽 끝에서 바로 이어집니다. 겨울 수영은 <strong>늦은 오전~이른 오후</strong>에 보기 좋고, 일몰을 보려면 <strong>오후 3:15~4:15</strong>(12월 말 오후 3:45경 / 1월 중순 오후 4:15경)에 맞춰 가세요. 탈것을 타기 전에는 가격을 먼저 확인하세요.</div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/harbin/saint-sophia.png" alt="초록색 양파 돔 위에 눈이 쌓인 하얼빈 성 소피아 성당의 야경" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">성 소피아 성당 (圣索菲亚教堂)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🎫 광장 무료</span>
+          <span class="pill pill-gray">🖼 내부 박물관 ¥20</span>
+          <span class="pill pill-gray">🌙 야경 추천</span>
+        </div>
+        <p class="card-copy m-0">번화한 중국 도심을 걷다 눈을 돌리면 1907년에 지어진 붉은 벽돌과 초록 양파 돔의 러시아 정교회 성당이 나타납니다. 따뜻한 조명이 켜지는 해 질 녘이나 밤에 찾아가세요. 눈까지 내리면 겨울 영화 속 한 장면 그대로입니다. 꼭 안에 들어가지 않아도 광장에 머무는 것만으로 충분히 아름답습니다.</p>
+        <div class="card-tip"><strong>💡 참고 팁:</strong> 내부 박물관은 ¥20(오전 8:30~오후 9:00경)이며, 바로 길 건너 <strong>맨해튼 플라자 B1</strong>에서 몸을 녹이거나 저렴한 방한복을 살 수 있습니다. 광장 주변에서 <strong>하얀 북극여우와 사진 촬영(¥20–30)</strong>을 권하기도 하는데, 동물이 지치거나 스트레스받아 보이면 이용하지 마세요.</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/harbin/saint-sophia-cathedral-77064/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 성 소피아 박물관 티켓 확인 (¥20) →</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/harbin/central-street.webp" alt="블루 아워 시간대 조명 아치와 유럽풍 건축물이 빛나는 하얼빈 중앙대가" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">중앙대가 (中央大街)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🍦 ¥5 마디얼 아이스크림</span>
+          <span class="pill pill-gray">🚶 쑹화강과 바로 연결</span>
+          <span class="pill pill-gray">🌆 블루 아워 추천</span>
+        </div>
+        <p class="card-copy m-0">오래된 유럽풍 건축물, 러시아 베이커리, 길거리 꼬치 노점이 늘어선 활기찬 자갈 보행자 거리입니다. 이곳의 필수 코스는 간단합니다. 원조 창구에서 <strong>¥5 마디얼 아이스크림</strong>을 사서 영하 20°C 야외에서 그대로 먹는 것! 전혀 녹지 않고 진하고 고소한 우유 맛이 일품이며, 두꺼운 패딩을 입은 수백 명이 강추위 속에 아이스크림을 맛있게 먹는 풍경 자체가 유쾌합니다.</p>
+        <div class="card-tip"><strong>💡 추천 동선:</strong> 1.4km 보행자 거리를 따라 북쪽으로 쭉 걸어가면 얼어붙은 쑹화강으로 바로 연결됩니다.</div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-12">
+      <div class="spot-media">
+        <img src="/images/harbin/sun-island-snow-expo.webp" alt="하얼빈 태양도 눈조각 예술 박람회의 거대한 순백 눈조각" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">태양도 눈조각 예술 박람회 (太阳岛雪博会)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🎫 ¥198 (우대 ¥128)</span>
+          <span class="pill pill-gray">✈️ 탑승권 할인 약 ¥178</span>
+          <span class="pill pill-gray">⏱ 반나절</span>
+        </div>
+        <p class="card-copy m-0">둘째 날 여유가 있다면 빙설대세계와 함께 묶어 가기 좋은 곳입니다. 화려한 네온과 시끄러운 음악 대신 맑은 푸른 하늘 아래 거대하고 정교한 순백의 눈조각이 펼쳐집니다. 훨씬 한적하고 걷기 편하며, 눈이 자연 반사판 역할을 해 낮 사진이 정말 잘 나옵니다.</p>
+        <div class="card-tip"><strong>💡 추천 연계 동선:</strong> <strong>오전 9:00~9:30</strong>에 지하철 2호선(태양도역)으로 방문한 뒤, 두 정거장 돌아와 중앙대가에서 따뜻한 점심을 먹고 오후에 빙설대세계로 이동하세요.</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-sun-island-scenic-spot-77060/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 태양도 눈조각 박람회 티켓 예매 (¥198) →</a></p>
+      </div>
+    </div>
+
+    <h2 id="getting-around" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🚇 교통편 &amp; 방한복 현지 구매처</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚄</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">고속열차</h3>
+        <ul class="transit-list">
+          <li><strong>노선:</strong> 베이징 차오양역(北京朝阳站) → 하얼빈 <strong>4.5~6시간</strong>, 2등석 <strong>¥580–650(약 $80–90)</strong>.</li>
+          <li><strong>도착역:</strong> 하얼빈 서역(약 25~30분 소요) 말고 중앙대가에서 약 10분 거리인 <strong>하얼빈역(哈尔滨站)</strong>을 선택하세요.</li>
+          <li><strong>예매:</strong> 12306 및 <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="text-blue-600 hover:underline font-semibold" target="_blank" rel="nofollow sponsored noopener">Trip.com 기차표</a>에서 <strong>출발 15일 전</strong> 오픈. 1월에는 12306 대기 예매(候补)를 활용하세요. <a href="/ko/transport/high-speed-rail/" class="text-blue-600 hover:underline">고속열차 가이드 →</a></li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">✈️</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">공항(HRB) → 시내</h3>
+        <ul class="transit-list">
+          <li><strong>거리:</strong> 중앙대가 남서쪽 약 37km.</li>
+          <li><strong>가장 저렴한 방법:</strong> <strong>공항버스 3호선(机场大巴3号线)</strong> — <strong>¥20</strong>, 20~30분 간격(중앙대가까지 직행 약 50~65분).</li>
+          <li><strong>가장 빠른 방법:</strong> <a href="/ko/payment/setup-alipay/" class="text-blue-600 hover:underline">Alipay</a>에서 <strong>DiDi</strong> 호출(<strong>¥85–130</strong>, 약 45분). 입국장 호객꾼은 무시하세요.</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚇</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">지하철 2호선</h3>
+        <ul class="transit-list">
+          <li><strong>빙설대세계 이동:</strong> <strong>지하철 2호선(地铁2号线)</strong>을 타고 <strong>빙설대세계역(冰雪大世界站)</strong> 3번 또는 4번 출구 하차.</li>
+          <li><strong>지하철을 타야 하는 이유:</strong> 택시가 꼼짝 못 하는 악명 높은 저녁 다리 정체를 완벽히 피할 수 있습니다.</li>
+          <li><strong>주요 정차역:</strong> <strong>태양도</strong>와 <strong>중앙대가</strong>도 바로 연결되며 막차는 밤 10:30~11:00경입니다.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-white border border-gray-200 rounded-2xl p-5 mb-6 not-prose">
+      <h3 class="text-base font-bold text-gray-900 mb-2">🧥 실내외 45°C 기온 차에 맞는 옷차림</h3>
+      <p class="text-sm text-gray-700 leading-relaxed">하얼빈 실내는 난방이 매우 강해 <strong>22~25°C</strong>에 달합니다. 따라서 <strong>벗고 입기 쉬운 레이어드</strong>가 필수입니다. 실내에서 땀이 난 상태로 영하 25°C 밖으로 나가면 순식간에 체온이 떨어집니다. 일반 청바지는 바람이 그대로 통과하므로 피하고, 보온 내의 + 플리스 또는 울 미드레이어 + 방풍 패딩, 기모 바지, 미끄럼 방지 방한화, 귀를 덮는 모자, 보온 장갑을 갖추세요.</p>
+    </div>
+
+    <div class="bg-sky-50 border border-sky-200 rounded-2xl p-6 mb-12 not-prose">
+      <h3 class="text-xl font-bold text-gray-900 mb-1">🧣 도착 직후 저렴하게 영하 25°C 방한복 사기</h3>
+      <p class="text-sm text-gray-600 mb-5">부피 큰 외투를 짐에 싸기 싫다면 호텔 체크인 직후 아래 세 곳 중 한 곳에 먼저 들르세요. 야외 관광 전에 영하 25°C 대비 복장을 바로 갖출 수 있습니다.</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="bg-white rounded-xl p-4 border border-sky-200">
+          <h4 class="text-sm font-bold text-gray-900 mb-1">맨해튼 플라자 B1</h4>
+          <p class="text-xs text-gray-500 mb-2">曼哈顿商厦B1层 · 성 소피아 성당 맞은편</p>
+          <p class="text-sm text-gray-700">짧은 일정에 가장 빠른 선택지입니다. 두꺼운 패딩, 기모 바람막이, 방한 바지가 대략 <strong>¥100–300</strong> 선입니다.</p>
+        </div>
+        <div class="bg-white rounded-xl p-4 border border-sky-200">
+          <h4 class="text-sm font-bold text-gray-900 mb-1">터우룽 국제상품성</h4>
+          <p class="text-xs text-gray-500 mb-2">透笼国际商品城 · 중앙대가에서 도보 이동</p>
+          <p class="text-sm text-gray-700">현지 대형 도매시장(1~2층): 모자, 터치 장갑, 울 양말, 핫팩, 외투를 아주 저렴하게 살 수 있습니다. 정중하게 흥정해 보세요.</p>
+        </div>
+        <div class="bg-white rounded-xl p-4 border border-sky-200">
+          <h4 class="text-sm font-bold text-gray-900 mb-1">훙보 광장</h4>
+          <p class="text-xs text-gray-500 mb-2">红博广场 · 하얼빈역 바로 옆</p>
+          <p class="text-sm text-gray-700">현지인들이 오래 애용하는 곳으로, 튼튼하고 평소에도 입기 좋은 패딩과 방한 의류를 합리적인 정찰제로 판매합니다.</p>
+        </div>
+      </div>
+    </div>
+
+<h2 id="where-to-stay" class="text-3xl font-bold text-gray-900 mb-6 mt-12 sec-h2">🏨 숙소는 어느 지역이 좋을까요?</h2>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-5 not-prose stay-top card-hover">
+      <span class="badge-top">🏆 첫 방문자 최고의 추천 지역</span>
+      <h3 class="text-xl font-bold text-gray-900 mb-2">중앙대가 / 성 소피아 성당 주변 (다오리구)</h3>
+      <p class="card-copy m-0">단연 1순위입니다. 중앙대가, 얼어붙은 쑹화강, 성 소피아 성당, 맨해튼 플라자 B1을 모두 걸어서 갈 수 있고 빙설대세계로 바로 가는 지하철 2호선 접근성도 뛰어납니다. 1월 성수기에는 <strong>1박 ¥250–600</strong> 정도이며 미리 예약하는 것이 좋습니다.</p>
+      <div class="mt-4">
+        <a href="https://www.trip.com/hotels/harbin-hotels-list-5/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🏨 중앙대가 인근 하얼빈 호텔 보기 →</a>
+        <span class="cta-note">Trip.com에서 무료 취소 가능한 외국인 투숙 가능 호텔 비교</span>
+      </div>
+    </div>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-12 not-prose card-hover">
+      <h3 class="text-xl font-bold text-gray-900 mb-2">빙설대세계 인근 (쑹베이구)</h3>
+      <p class="card-copy m-0">파크 바로 옆 리조트형 호텔을 원할 때만 편리하지만, 밤에는 한적하고 식당도 적습니다. 대부분의 여행자는 시내 중심에 묵으면서 지하철 2호선으로 강을 건너갑니다.</p>
+    </div>
+
+        <h2 id="what-to-eat" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🍜 하얼빈에서 꼭 먹어야 할 음식은?</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/guo-bao-rou.webp" alt="호박빛 새콤달콤한 소스를 입힌 바삭한 하얼빈 꿔바로우" class="food-img-lg" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">꿔바로우 (锅包肉)</h3>
+          <p>하얼빈의 대표 요리이자 누구나 좋아하는 메뉴입니다. 얇게 썬 돼지 안심을 바삭하게 튀겨 윤기 흐르는 새콤달콤한 호박빛 소스에 버무려 냅니다. 원조로 꼽히는 100년 전통 식당 <strong>라오추자(老厨家)</strong>에서 맛보세요. 한 접시 <strong>¥55–75</strong>.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/iron-pot-stew.webp" alt="거위고기, 감자, 옥수수 전병이 어우러진 동북 철솥 찜" class="food-img-lg" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">철솥 찜 (铁锅炖)</h3>
+          <p>영하 25°C 추위를 녹여주는 최고의 보양식입니다. 테이블에 매립된 거대한 장작 철솥에 거위, 닭, 민물고기를 감자, 당면과 함께 푹 끓이고 솥 가장자리에 노릇한 옥수수 전병을 붙여 익혀 먹습니다. 1인당 <strong>¥60–100</strong>.</p>
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/madieer-popsicle.webp" alt="밤의 중앙대가에서 들어 올린 마디얼 아이스크림" class="food-img-sm" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">마디얼 아이스크림 (马迭尔冰棍)</h3>
+          <p>1906년부터 이어진 중앙대가 명물 바닐라 우유 아이스크림으로, 영하의 날씨라 정말 녹지 않아 야외에서 먹기 좋습니다. 원조 창구에서 <strong>¥5–10</strong>에 즐겨보세요.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/harbin-red-sausage.webp" alt="청화백자 접시에 썰어 담은 하얼빈 홍창 소시지" class="food-img-sm" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">하얼빈 홍창 (哈尔滨红肠)</h3>
+          <p>러시아 영향을 받은 훈제 마늘 돼지고기 소시지입니다. <strong>추린 리다오스(秋林里道斯)</strong>나 <strong>상웨이(商委)</strong> 브랜드가 유명하며 길거리에서 따뜻하게 바로 먹으면 별미입니다. <strong>¥10–25</strong>.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/northeastern-bbq.webp" alt="동북 바비큐 그릴 숯불 위에서 구워지는 양꼬치" class="food-img-sm" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">동북 바비큐 (东北烧烤)</h3>
+          <p>숯불에 구운 야식 양꼬치와 현지 하얼빈 맥주, 혹은 보글보글 끓는 구리 솥 양고기 샤부샤부는 빙설대세계 관람 후 얼어붙은 몸을 녹이는 가장 좋은 방법입니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-12">❓ 자주 묻는 질문</h2>
+    <div class="mb-12 not-prose">
+      <details class="faq-item" open>
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">2026–2027 하얼빈 빙설대세계 개장 시기와 입장권 가격은 어떻게 되나요?</h3></summary>
+        <div class="faq-a">제28회 하얼빈 빙설대세계는 2026년 12월 중순 개장을 목표로 하며(사전 예매권은 2026년 12월 24일부터 사용 가능), 2027년 2월 중하순까지 운영됩니다. 공식 시 축제 개막식은 1월 5일입니다. 기온이 일찍 오르면 조기 폐장할 수 있으므로 2월 말 끝자락은 피하는 것이 좋습니다. 성인 일반 입장권은 ¥328(우대권 약 ¥240)이며, 며칠 전 미리 예매하고 실물 여권을 꼭 지참하세요.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">하얼빈은 얼마나 춥나요? 영하 25°C를 어떻게 버티나요?</h3></summary>
+        <div class="faq-a">1월에는 영하 20~25°C까지 내려가지만, 바닷가처럼 습한 추위가 아니라 건조한 추위입니다. 보온 내의, 기모 바지, 방풍 패딩을 겹쳐 입고, 휴대폰 뒷면에 붙이는 핫팩을 부착하세요(추위 때문에 배터리가 빠르게 닳습니다). 60~90분마다 실내에 들어가 몸을 녹이는 것이 핵심입니다.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">하얼빈에 가기 전에 비싼 방한복을 미리 사야 하나요?</h3></summary>
+        <div class="faq-a">아니요. 따뜻한 지역에서 출발하거나 부피 큰 외투를 챙기기 싫다면, 도착 후 하얼빈 현지 도매상가에서 저렴하게 구매할 수 있습니다. 특히 성 소피아 성당 맞은편 맨해튼 플라자 지하 1층(曼哈顿商厦B1), 터우룽 국제상품성(透笼国际商品城), 훙보 광장(红博广场)에서 따뜻한 패딩, 방한화, 모자, 장갑을 합리적인 가격에 살 수 있습니다.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">하얼빈에 가는 가장 좋은 방법과 빙설대세계 이동법은 무엇인가요?</h3></summary>
+        <div class="faq-a">베이징 차오양역에서 고속열차(4시간 30분~6시간)를 타거나 하얼빈 타이핑 국제공항(HRB)으로 입국하면 됩니다. 시내에서는 지하철 2호선을 타고 빙설대세계역(冰雪大世界站) 3번 또는 4번 출구로 바로 이동하세요. 저녁 퇴근·입장 러시 시간대에는 택시보다 훨씬 빠르고 확실합니다.</div>
+      </details>
+    </div>
+
+    <div class="checklist-box not-prose">
+      <h3 class="text-xl font-bold text-white m-0 mb-1">🧳 출발 전 예약 체크리스트 (이 3가지는 먼저 확보하세요)</h3>
+      <p class="text-sm text-gray-300 m-0 mb-4">1월은 하얼빈 겨울 극성수기입니다. 아래 세 가지를 미리 예약해 두면 현지에서 몇 시간씩 고생하는 일을 줄일 수 있습니다.</p>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">1. 베이징 → 하얼빈 고속열차</strong><span class="block text-xs text-gray-300 mt-0.5">출발 15일 전 오픈 · 하얼빈역(哈尔滨站) 선택</span></div>
+        <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">열차 확인 →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">2. 중앙대가 / 다오리구 호텔 (2박 이상)</strong><span class="block text-xs text-gray-300 mt-0.5">주요 명소 도보 이동 + 지하철 2호선 직결</span></div>
+        <a href="https://www.trip.com/hotels/harbin-hotels-list-5/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">호텔 비교 →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">3. 빙설대세계 입장권 (¥328)</strong><span class="block text-xs text-gray-300 mt-0.5">며칠 전 사전 예매 · 게이트 입장 시 실물 여권 지참</span></div>
+        <a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">티켓 예매 →</a>
+      </div>
+    </div>
+
+<h2 id="sources" class="text-2xl font-bold text-gray-900 mb-4 mt-12">출처</h2>
+    <ol class="list-decimal pl-6 space-y-2 text-sm text-gray-600 mb-12">
+      <li><strong>하얼빈 빙설대세계 공식 사이트</strong> — 제28회 시즌(2026–2027) 개장 일정, 파크 규모 및 ¥328 입장권 안내: <a href="http://www.iceandsnowworld.com/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.iceandsnowworld.com/</a></li>
+      <li><strong>하얼빈시 정부 / 문화관광국</strong> — 성 소피아 성당, 중앙대가, 태양도 눈조각 박람회 및 겨울 교통 안내: <a href="https://www.harbin.gov.cn/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.harbin.gov.cn/</a></li>
+      <li><strong>중국철도 12306</strong> — 베이징 차오양–하얼빈 고속열차 시간표: <a href="https://www.12306.cn/en/index.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.12306.cn/en/index.html</a></li>
+    </ol>
+
+    <ConsultingCTA lang="ko" />
+
+    <div class="not-prose mt-16"> <div class="border-t border-gray-100 pt-6 mt-8"> <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5 not-prose"> <div class="flex items-center justify-between gap-4 flex-wrap"> <h3 class="text-sm font-bold text-gray-900">📚 함께 읽으면 좋은 가이드</h3> <div class="flex flex-wrap gap-2"> <a href="/ko/cities/yabuli-beidahu-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">⛷️ 야부리 &amp; 베이다후 스키 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/ko/cities/hainan-visa-free/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏝️ 하이난 여행 가이드 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/ko/cities/beijing-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏛️ 베이징 여행 가이드 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> </div> </div> </div> </div> </div> </article>
+  <FAQPage items={faqs} />
+</Layout>

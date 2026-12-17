@@ -1,0 +1,349 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = '【2026–2027】亜布力（ヤブリ）＆北大湖スキー完全ガイド｜中国東北の極上ゲレンデ比較';
+const description = '亜布力と北大湖を徹底比較：ハルビンからの高速鉄道アクセス、雪質、リフト券・レンタル料金、ベストシーズンまで中国スキー旅行の要点を解説。';
+
+const faqs = [
+  {
+    question: "亜布力と北大湖のスキーシーズンはいつですか？",
+    answer: "12月上旬から3月中旬までです。1月は積雪量が最も多い一方で休暇の混雑もピークを迎えます。春節（旧正月）明けの2月中旬〜下旬は、晴天率が高く雪質も安定しており、リフト待ちも少ないベストタイミングです。"
+  },
+  {
+    question: "亜布力と北大湖、どちらを選ぶべきですか？",
+    answer: "ハルビン氷雪大世界と組み合わせて、高速鉄道での手軽なアクセス（約1〜1.5時間）を重視するなら亜布力がおすすめです。ハルビン観光よりも雪質、急斜面を含む本格的なコース、新しいスキーイン・スキーアウト対応のベース村を重視するなら北大湖を選びましょう。"
+  },
+  {
+    question: "冬の中国旅行にスキーを組み込む価値はありますか？",
+    answer: "はい、大いにあります。特にハルビン氷雪祭で訪れる方や、冬にアジア圏を旅する方にはぴったりです。リフト券とフルセットのギアレンタル込みで1日約¥350〜650（約48〜90米ドル）と、北海道やアルプスよりはるかに手頃な価格で、乾いた粉雪と2025年アジア冬季競技大会向けに刷新された設備、ハルビンから1時間という気軽さを楽しめます。"
+  },
+  {
+    question: "ハルビンから亜布力へはどうやって行きますか？",
+    answer: "ハルビン駅またはハルビン西駅から高速鉄道で亜布力西駅へ向かい（1時間05分〜1時間20分）、駅からは接続シャトルバスまたはタクシーで20〜25分でゲレンデに到着します。冬季はハルビン太平国際空港からの直行シャトルも運行しています。"
+  }
+];
+---
+
+<Layout title={title} description={description} lang="ja" type="Article" publishedDate="2026-12-15" modifiedDate="2026-12-15" ogImage="https://chinastarterhub.com/images/yabuli/yabuli-hero.jpg">
+  <nav class="mb-8 not-prose"> <a href="/ja/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group"> <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path> </svg>
+都市ガイド一覧へ戻る
+</a> </nav> <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">⛷️ 都市と自然</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">亜布力＆北大湖スキーガイド：中国東北のパウダースノー</h1>
+      <p class="text-xl text-gray-600 mb-6">亜布力と北大湖を徹底比較：ハルビンからの高速鉄道アクセス、雪質、リフト券・レンタル料金、ベストシーズンまで中国スキー旅行の要点を解説。</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 最終更新：2026年12月</span>
+        <span>⏱️ 読了目安 5分</span>
+      </div>
+    </header>
+
+    <figure class="hero-fig not-prose">
+      <img src="/images/yabuli/yabuli-hero.jpg" alt="澄んだ冬空の下、雪化粧した山々の上を登っていく亜布力スキー場の青いゴンドラ" />
+      <figcaption class="fig-cap">森林限界を超えて登る亜布力のゴンドラ——標高最大1,374mの峰々に40本以上のコースが広がります。</figcaption>
+    </figure>
+
+    <div class="qa-sky border-l-4 border-sky-500 rounded-r-2xl p-8 mb-8 not-prose">
+      <h2 class="text-2xl font-bold text-sky-800 mb-4">⚡ クイックまとめ</h2>
+      <p class="text-lg text-gray-700 leading-relaxed m-0">中国トップクラスの2大スキーリゾートはどちらも東北地方にあります。ロングな圧雪コースが魅力の黒竜江省<strong>亜布力（亚布力）</strong>（ハルビンから高速鉄道で約1〜1.5時間）と、より深いパウダースノーとスキーイン・スキーアウト対応ホテルが揃う吉林省<strong>北大湖（北大湖）</strong>（長春・吉林から約1.5〜2時間）です。シーズンは<strong>12月上旬〜3月中旬</strong>、リフト券＋ギアレンタル込みで1日<strong>¥350〜650（約48〜90米ドル）</strong>が目安です。</p>
+    </div>
+
+    <!-- High-intent quick booking strip -->
+    <div class="quick-book not-prose">
+      <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">⛷️ 亜布力スキーパス</span>
+<span class="qb-sub">¥350–600 · リフト券＋ギアレンタル</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">🏨 亜布力スキーホテル</span>
+<span class="qb-sub">ゲレンデ麓＆尚志エリア · 約$21〜</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">🚄 ハルビン → 亜布力高速鉄道</span>
+<span class="qb-sub">1時間05〜20分 · ¥80–110 · 15日前発売</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-6 mb-10 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 このガイドの目次</h3>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2">
+        <li><a href="#why-visit" class="text-blue-600 hover:underline">🎿 なぜ中国東北でスキー？</a></li>
+        <li><a href="#how-many-days" class="text-blue-600 hover:underline">📅 何日間の滞在がおすすめ？</a></li>
+        <li><a href="#spots" class="text-blue-600 hover:underline">🎯 2大リゾートの魅力と違い</a></li>
+        <li><a href="#getting-around" class="text-blue-600 hover:underline">🚄 アクセス・移動方法＆ギアレンタル</a></li>
+        <li><a href="#where-to-stay" class="text-blue-600 hover:underline">🏨 宿泊エリアの選び方</a></li>
+        <li><a href="#what-to-eat" class="text-blue-600 hover:underline">🍜 アフタースキーのご当地グルメ</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ よくある質問</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="why-visit" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎿 なぜ中国東北でスキー？</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">中国東北地方は、アジアでも屈指のコスパを誇るスキー旅先です。サラサラと舞う乾いた粉雪、白樺や松林を駆け抜ける本格的な標高差、さらに<strong>2025年アジア冬季競技大会</strong>のために刷新された高速ゴンドラまで揃っています。それでいて、1日リフト券にスキー板・ブーツ・ヘルメットのレンタルをすべて付けても、北海道やヨーロッパ・アルプスのリフト券単体と同程度の予算で収まります。</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">ハルビン氷雪大世界に2〜3日のスキーを組み合わせれば、満足度抜群の冬旅が完成します。午前中は真っ青な空の下でロングコースを滑走し、夜は炭火の銅鍋でぐつぐつ煮える羊肉しゃぶしゃぶと手作り水餃子で体を温めても、1人¥100（約14米ドル）未満で済みます。</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">東アジア・東南アジア・オーストラリア在住の方はもちろん、冬に中国北部を訪れる予定がある方なら、どちらの山も想像以上の楽しさを届けてくれるはずです。</p>
+    <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-base leading-relaxed text-gray-800"><strong class="text-amber-800">正直なアドバイス：</strong>スキー自体のクオリティは本物ですが、ベースエリアの雰囲気と混雑時期には注意が必要です。亜布力の麓はアルプスのような歩いて回れる温泉街というより、道路沿いにリゾートホテルが点在する造りで、週末や春節はリフト待ちも長くなります。狙い目は1月または春節後の2月の平日。まとまりのあるスキーイン・スキーアウトの村の雰囲気を求めるなら北大湖がおすすめです。</p>
+    </div>
+
+    <h2 id="how-many-days" class="text-3xl font-bold text-gray-900 mb-6 mt-12">📅 亜布力＆北大湖は何日必要？</h2>
+    <p class="text-gray-600 italic mb-6">短い冬の日照時間（リフト終了は通常<strong>16:00頃</strong>）と、駅からゲレンデまでの実際の移動時間を踏まえた日程案です。</p>
+    <div class="trip-list not-prose mb-12">
+      <div class="trip-row">
+        <div class="trip-label"><strong>日帰り</strong><span>かなりの強行</span></div>
+        <div class="trip-body">早朝の高速鉄道でハルビン→亜布力西駅（約1時間15分）＋送迎25分 → 10:30〜15:30で滑走（軽めの昼食）→ 夕方の列車で帰還 <em>（往復のドア・ツー・ドア移動だけで約4〜5時間かかりハードなので、1泊以上が断然おすすめです）</em></div>
+      </div>
+      <div class="trip-row trip-rec">
+        <div class="trip-label"><strong>2〜3日プラン</strong><span class="rec-badge">★ 一番おすすめ</span></div>
+        <div class="trip-body">
+          <p class="trip-p"><span class="day-tag day-tag-blue">1日目 · 到着＆足慣らし</span>午前中に列車・シャトルで到着、チェックイン後にギアを借りて午後から数本ウォームアップ滑走＋夜は火鍋。</p>
+          <p class="trip-p"><span class="day-tag day-tag-blue">2日目 · 1日フル滑走</span>8:30のファーストチェアに乗り、昼にアツアツの水餃子を挟みながら上部コースを丸一日満喫。</p>
+          <p class="trip-p"><span class="day-tag day-tag-gray">3日目 · オプション</span>午前中にもうひと滑りしてから、午後の列車で帰路へ。</p>
+        </div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>4〜5日プラン</strong><span>＋ハルビン or 両リゾート</span></div>
+        <div class="trip-body"><strong>ハルビン氷雪大世界</strong>を2日間楽しんだ後、高速鉄道で<strong>亜布力</strong>へ移動して2〜3日滑る——またはハルビン／長春の鉄道網を使って<strong>亜布力</strong>と<strong>北大湖</strong>の両方を4〜5日でハシゴするプランも人気です</div>
+      </div>
+    </div>
+
+    <h2 id="spots" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎯 2大リゾートの魅力と違い</h2>
+
+    <!-- Flagship card: Yabuli Ski Resort -->
+    <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden mb-6 not-prose">
+      <figure class="relative m-0">
+        <img src="/images/yabuli/yabuli-slopes.jpg" alt="雪をかぶった白樺林に囲まれた亜布力スキー場の広大な圧雪コースを滑るスキーヤー" class="img-band" loading="lazy" />
+        <figcaption class="fig-cap">亜布力の圧雪コース——雪をまとった白樺林の間を走る、幅広で滑りやすいロングラン。</figcaption>
+      </figure>
+      <div class="p-6 md:p-8">
+        <div class="spot-head">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <span class="pill pill-sky">⭐ 中国最大のスキーエリア</span>
+              <span class="pill pill-gray">🎫 ¥350–600 リフト＋ギア</span>
+              <span class="pill pill-gray">🕗 8:30 – 16:00</span>
+              <span class="pill pill-gray">⏱ 1〜2日間</span>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900">亜布力スキー場 (亚布力滑雪场)</h3>
+            <p class="text-sm text-gray-500 mt-1">1996年＆2025年アジア冬季大会会場 · 標高最大1,374mに40本以上のコース · 陽光＆新体委の共通券対応</p>
+          </div>
+          <div class="flex-shrink-0">
+            <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🛒 亜布力リフト券＆レンタルを予約 →</a>
+            <span class="cta-note">¥350–600/日 · レンタル時にパスポート原本が必要</span>
+          </div>
+        </div>
+
+        <p class="card-copy mb-3">1996年と2025年の2度にわたりアジア冬季競技大会を開催した、中国最大かつ最も有名なスキーエリアです。標高<strong>1,374m</strong>まで連なる峰々に<strong>40本以上のコース</strong>が広がり、看板の中級圧雪コース<strong>「Aライン」</strong>は幅広で滑りやすく、アイスバーンの狭い難所が少ないため、景色を楽しみながらロングクルージングしたい中級者に最適です。</p>
+        <p class="card-copy mb-6">Aラインは爽快な中級コースですが、中腹につなぎ区間があり麓は緩やかなランアウトになるため、山頂から一気に急斜面を攻め下るタイプではありません。絶景を味わいながらのウォームアップランとして楽しむのがぴったりです。</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="mini-box">
+            <h4>⏱ 滑走スケジュールの目安</h4>
+            <ul class="mini-list">
+              <li><strong>終日営業（8:30〜16:00）：</strong>リフトは16:00頃に終了し、冬は日没も早いため、朝一の便から動き出して余裕を持って最終滑走を終えましょう。</li>
+              <li><strong>1〜2日がちょうどいい：</strong>到着日の午後に足慣らしをし、翌日に上部ゲレンデを丸一日楽しんでからハルビンへ戻る流れが王道です。</li>
+            </ul>
+          </div>
+          <div class="mini-box">
+            <h4>🎒 レンタル＆インストラクター</h4>
+            <ul class="mini-list">
+              <li><strong>手ぶらでも安心：</strong>1日リフト券＋基本のスキー／スノボレンタルで約<strong>¥350〜600（約$48〜83）</strong>（平日・週末やエリアで変動）。</li>
+              <li><strong>パスポート必携：</strong>レンタルのデポジットにパスポート原本が必要です。繁忙期に英語対応インストラクターを頼む場合は数日前に予約しておきましょう。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="fact-strip">
+          <div class="fact-card"><strong class="fact-k">🗺️ 2大エリアが連結</strong>中心の<strong>陽光リゾート（阳光度假村）</strong>と<strong>新体委（新体委）</strong>エリアは共通リフト券で連結されており、1枚で両サイドを滑れます。</div>
+          <div class="fact-card"><strong class="fact-k">⛷️ コースの特徴</strong>中級者や自信のある初級者に優しい幅広の圧雪コースが充実。標高のわりに氷結したボトルネックが少ないのも好印象です。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/yabuli/beidahu.jpg" alt="ベース村の上方に広がる雪山に圧雪コースが刻まれた北大湖スキーリゾートの空撮" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">北大湖スキーリゾート (北大湖滑雪度假区)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">📍 吉林省</span>
+          <span class="pill pill-gray">🎫 ギア込み ¥400–650</span>
+          <span class="pill pill-gray">⛷️ 全レベル（中級60%）</span>
+          <span class="pill pill-gray">🌙 ナイター営業あり</span>
+        </div>
+        <p class="card-copy m-0">本格的なスキーヤーから絶大な支持を集める吉林省の名門リゾート。風を遮る山々に囲まれているため、亜布力よりも<strong>深くて乾いたパウダースノー</strong>が保たれ、<strong>急斜面やツリーラン／オフピステエリア</strong>も充実しています。ベース村は新しくコンパクトで、まさに理想のスキーイン・スキーアウト環境。ホテルのドアを出てすぐ板を履き、ゲレンデ脇でコーヒーを飲み、夜は下部コースでナイター滑走まで楽しめます。</p>
+        <div class="card-tip"><strong>💡 知っておきたい情報：</strong>1日リフト券＋ギアレンタルは約<strong>¥400〜650（約$55〜90）</strong>。コース構成は初級20%・中級60%・上級20%、日中営業は8:30〜16:00頃＋ナイター営業日あり。<strong>長春龍嘉国際空港</strong>から直行シャトルで約1.5〜2時間、<strong>吉林駅</strong>から約1.5時間です。</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/yongji/beidahu-ski-resort-10758211/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 北大湖スキーパスを予約（¥400–650）→</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-12">
+      <div class="spot-media">
+        <img src="/images/yabuli/resort-base.jpg" alt="夕暮れの雪山の中で温かな明かりを灯すスキーリゾートのホテル群" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">ベースエリア＆アフタースキー</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🏨 麓ホテル ¥400–900</span>
+          <span class="pill pill-gray">🍲 火鍋＆早めの就寝</span>
+          <span class="pill pill-gray">📅 2〜4週間前に予約</span>
+        </div>
+        <p class="card-copy m-0">ここでのアフタースキーは、騒がしい深夜バーよりも「温かい料理、暖かい部屋、早めの就寝」が基本スタイル。どちらのベースも最新のレンタル設備、コンビニ、そして-15°Cのリフトで冷えた体を解きほぐす湯気たっぷりの火鍋店が完結しています。夕暮れの散策はコンパクトな歩行者エリアがある北大湖が心地よく、亜布力はメイン道路沿いにホテルが点在しています。</p>
+        <div class="card-tip"><strong>💡 早めの予約を：</strong>冬の週末と春節期間はすぐに満室になります。1月下旬〜2月の日程は<strong>2〜4週間前</strong>までに宿を押さえましょう。</div>
+      </div>
+    </div>
+
+    <h2 id="getting-around" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🚄 アクセス・移動方法＆ギアレンタル</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/yabuli/yabuli-train.jpg" alt="ハルビン〜亜布力間の雪原を駆け抜ける高速鉄道CRH和諧号" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">ハルビン → 亜布力（高速鉄道）</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">⏱ 1時間05〜20分</span>
+          <span class="pill pill-gray">🎫 二等席 ¥80–110</span>
+          <span class="pill pill-gray">📅 15日前から発売</span>
+        </div>
+        <p class="card-copy m-0"><strong>ハルビン駅（哈尔滨站）</strong>または<strong>ハルビン西駅（哈尔滨西站）</strong>から<strong>亜布力西駅（亚布力西站）</strong>まで<strong>1時間05分〜1時間20分</strong>（二等席約¥80〜110／約$11〜15）。日本のパスポート原本を自動改札機にかざすだけでスムーズに乗車でき、到着後はリゾートシャトルまたはタクシーで20〜25分でゲレンデに着きます。冬季ピーク時はゲレンデ至近の<strong>亜布力南駅（亚布力南站）</strong>に停車する便もあり、<strong>ハルビン太平国際空港</strong>からの直行冬季シャトル（約2.5〜3時間）も運行しています。</p>
+        <div class="card-tip"><strong>💡 チケット確保のコツ：</strong>中国鉄路12306とTrip.comは<strong>15日前</strong>から販売開始。冬の週末の亜布力西駅行きはすぐ埋まるため、発売直後に予約するか12306の<strong>キャンセル待ち（候补）</strong>を設定しましょう。現地の支払いは日本のVisa・JCBカードを紐づけたAlipayが便利です。</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🚄 ハルビン → 亜布力の列車チケットを確認 →</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚌</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">長春 / 吉林 → 北大湖</h3>
+        <ul class="transit-list">
+          <li><strong>空港から：</strong><strong>長春龍嘉国際空港（长春龙嘉国际机场）</strong>からリゾート直行スキーバスで約<strong>1.5〜2時間</strong>。</li>
+          <li><strong>鉄道駅から：</strong><strong>吉林駅（吉林站）</strong>からリゾートシャトルで約<strong>1.5時間</strong>。</li>
+          <li><strong>ハルビンから鉄道で：</strong><strong>ハルビン西駅</strong>から長春駅（約1時間）または吉林駅（約2時間）へ高速鉄道で接続可能。</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🔗</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">2大リゾートを巡る</h3>
+        <ul class="transit-list">
+          <li><strong>ハルビン → 長春：</strong>ハルビン西駅から長春駅まで高速鉄道で約<strong>1時間</strong>。</li>
+          <li><strong>ハルビン → 吉林：</strong>高速鉄道で約<strong>2時間</strong>。</li>
+          <li><strong>おすすめ構成：</strong>ハルビン氷雪大世界を起点に、<strong>4〜5日間</strong>で亜布力と北大湖を両方楽しむ贅沢ルート。</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🎒</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">ギアレンタル</h3>
+        <ul class="transit-list">
+          <li><strong>現地で借りられるもの：</strong>両リゾートとも新しいスキー板、スノボ、ブーツ、ヘルメット、ウェアを完備。</li>
+          <li><strong>持参がおすすめ：</strong>ゴーグル、防寒グローブ、履き心地にこだわる方はマイブーツ。</li>
+          <li><strong>デポジット：</strong>レンタル保証金手続きにパスポート原本が必要です。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-white border border-gray-200 rounded-2xl p-5 mb-12 not-prose">
+      <h3 class="text-base font-bold text-gray-900 mb-2">🧥 -15°Cのリフト乗車に備える持ち物</h3>
+      <p class="text-sm text-gray-700 leading-relaxed m-0">板、ブーツ、ヘルメット、ウェアは現地で借りられますが、滑り慣れた方は<strong>ゴーグル、防寒グローブ、足に合うマイブーツ</strong>を持参すると快適さが段違いです。長めのリフト乗車では風が冷たいため重ね着を徹底し、レンタル用のパスポート原本も手元に用意しておきましょう。</p>
+    </div>
+
+    <h2 id="where-to-stay" class="text-3xl font-bold text-gray-900 mb-6 mt-12 sec-h2">🏨 宿泊エリアの選び方</h2>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-5 not-prose stay-top card-hover">
+      <span class="badge-top">🏆 スキーイン・スキーアウト最優先</span>
+      <h3 class="text-xl font-bold text-gray-900 mb-2">ゲレンデ直結 / 麓ホテル（北大湖または亜布力）</h3>
+      <p class="card-copy m-0">繁忙期のベースロッジは<strong>1泊¥400〜900（約$55〜125）</strong>が目安。-15°Cの朝に重いスキーブーツを抱えてシャトルバスに乗る手間を省けるので、少し奮発する価値は十分あります。</p>
+      <div class="mt-4">
+        <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🏨 亜布力のスキーホテルを見る →</a>
+        <span class="cta-note">Trip.comでゲレンデ麓＆尚志エリアの無料キャンセル対応ホテルを比較</span>
+      </div>
+    </div>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-12 not-prose card-hover">
+      <h3 class="text-xl font-bold text-gray-900 mb-2">周辺のリゾートタウンホテル</h3>
+      <p class="card-copy m-0"><strong>1泊¥200〜500（約$28〜70）</strong>と予算を抑えやすく、朝はリフト乗り場行きの定期シャトルバスが運行しています。</p>
+    </div>
+
+    <h2 id="what-to-eat" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🍜 アフタースキーのご当地グルメ</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/copper-pot-hotpot.webp" alt="薄切りラム肉の皿の横で湯気を立てる伝統的な炭火銅鍋しゃぶしゃぶ" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">東北銅鍋しゃぶしゃぶ (东北铜锅涮肉)</h3>
+          <p>スキー後の王道ディナー。炭火で熱した銅鍋で薄切りラム肉や白菜、春雨をさっとくぐらせ、濃厚なごまダレでいただきます。1人<strong>¥60〜120（約$8〜17）</strong>。</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/northeast-dumplings.webp" alt="タレを添えた湯気立つ東北水餃子の一皿" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">東北水餃子 (东北水饺)</h3>
+          <p>もちもち厚めの皮に具がぎっしり詰まったゲレンデランチの定番。豚肉×ニラ、または豚肉×酸菜（発酵白菜）が地元の一番人気です。<strong>¥15〜30（約$2〜4）</strong>。</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/ginseng-chicken-soup.webp" alt="黒い石鍋でじっくり煮込まれた滋養たっぷりの朝鮮風参鶏湯" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">参鶏湯 (人参鸡汤)</h3>
+          <p>地元の<strong>長白山産高麗人参</strong>と一緒にじっくり煮込んだ吉林名物の温活スープ。極寒のリフトで冷え切った午後に染み渡ります。</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-12">❓ よくある質問</h2>
+    <div class="mb-12 not-prose">
+      <details class="faq-item" open>
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">亜布力と北大湖のスキーシーズンはいつですか？</h3></summary>
+        <div class="faq-a">12月上旬から3月中旬までです。1月は積雪量が最も多い一方で休暇の混雑もピークを迎えます。春節（旧正月）明けの2月中旬〜下旬は、晴天率が高く雪質も安定しており、リフト待ちも少ないベストタイミングです。</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">亜布力と北大湖、どちらを選ぶべきですか？</h3></summary>
+        <div class="faq-a">ハルビン氷雪大世界と組み合わせて、高速鉄道での手軽なアクセス（約1〜1.5時間）を重視するなら<strong>亜布力</strong>がおすすめです。ハルビン観光よりも雪質、急斜面を含む本格的なコース、新しいスキーイン・スキーアウト対応のベース村を重視するなら<strong>北大湖</strong>を選びましょう。</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">冬の中国旅行にスキーを組み込む価値はありますか？</h3></summary>
+        <div class="faq-a">はい、大いにあります。特にハルビン氷雪祭で訪れる方や、冬にアジア圏を旅する方にはぴったりです。リフト券とフルセットのギアレンタル込みで1日約¥350〜650（約48〜90米ドル）と、北海道やアルプスよりはるかに手頃な価格で、乾いた粉雪と2025年アジア冬季競技大会向けに刷新された設備、ハルビンから1時間という気軽さを楽しめます。</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">ハルビンから亜布力へはどうやって行きますか？</h3></summary>
+        <div class="faq-a">ハルビン駅またはハルビン西駅から高速鉄道で<strong>亜布力西駅</strong>へ向かい（1時間05分〜1時間20分）、駅からは接続シャトルバスまたはタクシーで20〜25分でゲレンデに到着します。冬季はハルビン太平国際空港からの直行シャトルも運行しています。</div>
+      </details>
+    </div>
+
+    <div class="checklist-box not-prose">
+      <h3 class="text-xl font-bold text-white m-0 mb-1">🧳 出発前の予約チェックリスト（まずこの3つを確保）</h3>
+      <p class="text-sm text-gray-300 m-0 mb-4">冬の週末と春節期間はすぐに埋まります。日程を確定する前に、この3つを最優先で押さえましょう。</p>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">1. ハルビン → 亜布力 高速鉄道</strong><span class="block text-xs text-gray-300 mt-0.5">15日前から販売 · 亜布力西駅（亚布力西站）下車後シャトル20〜25分</span></div>
+        <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">列車を検索 →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">2. スキーイン・スキーアウトホテル（2〜3泊）</strong><span class="block text-xs text-gray-300 mt-0.5">1月下旬・2月の宿泊は2〜4週間前までに予約</span></div>
+        <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">ホテルを比較 →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">3. 1日リフト券＋ギアレンタル</strong><span class="block text-xs text-gray-300 mt-0.5">¥350–650/日 · デポジット用にパスポート原本持参</span></div>
+        <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">リフト券を予約 →</a>
+      </div>
+    </div>
+
+    <h2 id="sources" class="text-2xl font-bold text-gray-900 mb-4 mt-12">参考情報・出典</h2>
+    <ol class="list-decimal pl-6 space-y-2 text-sm text-gray-600 mb-12">
+      <li><strong>亜布力リゾート 公式サイト</strong> — コース・チケット・シャトル案内：<a href="http://www.yabuli.com/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.yabuli.com/</a></li>
+      <li><strong>北大湖リゾート 公式サイト</strong> — 積雪状況・シーズン日程：<a href="http://www.beidahu.cn/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.beidahu.cn/</a></li>
+      <li><strong>中国鉄路 12306</strong> — ハルビン〜亜布力、長春・吉林方面の鉄道時刻表：<a href="https://www.12306.cn/en/index.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.12306.cn/en/index.html</a></li>
+    </ol>
+
+    <ConsultingCTA lang="ja" />
+
+    <div class="not-prose mt-16"> <div class="border-t border-gray-100 pt-6 mt-8"> <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5 not-prose"> <div class="flex items-center justify-between gap-4 flex-wrap"> <h3 class="text-sm font-bold text-gray-900">📚 あわせて読みたい</h3> <div class="flex flex-wrap gap-2"> <a href="/ja/cities/harbin-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏙️ ハルビン旅行ガイド <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/ja/cities/hainan-visa-free/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏝️ 海南島旅行ガイド <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/ja/cities/beijing-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏛️ 北京旅行ガイド <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> </div> </div> </div> </div> </div> </article>
+  <FAQPage items={faqs} />
+</Layout>

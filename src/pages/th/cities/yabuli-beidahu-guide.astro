@@ -1,0 +1,349 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = 'คู่มือเล่นสกียาปู้ลี่ & เป่ยต้าหู (2026–2027): ลานสกีที่ดีที่สุดในจีน';
+const description = 'เปรียบเทียบ Yabuli vs. Beidahu สำหรับทริปเล่นสกีในจีน: นั่งรถไฟความเร็วสูงจากฮาร์บิน คุณภาพหิมะ บัตรลิฟต์ เช่าอุปกรณ์ และเดือนที่เหมาะแก่การเล่นสกีที่สุด';
+
+const faqs = [
+  {
+    question: "ฤดูเล่นสกีที่ยาปู้ลี่และเป่ยต้าหูในจีนเริ่มเมื่อไร?",
+    answer: "ตั้งแต่ต้นเดือนธันวาคมถึงกลางเดือนมีนาคม เดือนมกราคมมีหิมะหนาที่สุดแต่คนช่วงวันหยุดก็เยอะที่สุดเช่นกัน ส่วนกลางถึงปลายเดือนกุมภาพันธ์ (หลังตรุษจีน) มักเป็นช่วงที่ลงตัวที่สุดเพราะฟ้าโปร่ง หิมะยังแน่น และคิวลิฟต์สั้นกว่า"
+  },
+  {
+    question: "ควรเลือกไปยาปู้ลี่ (Yabuli) หรือเป่ยต้าหู (Beidahu) ดี?",
+    answer: "เลือกยาปู้ลี่หากคุณจัดทริปคู่กับงาน Harbin Ice & Snow World และต้องการต่อรถไฟความเร็วสูงที่สะดวกที่สุด (ประมาณ 1–1.5 ชั่วโมง) เลือกเป่ยต้าหูหากคุณเน้นคุณภาพหิมะ ลานที่ชันกว่า และหมู่บ้านสกีแบบ ski-in/ski-out ที่ใหม่กว่าการเที่ยวในตัวเมืองฮาร์บิน"
+  },
+  {
+    question: "คุ้มไหมที่จะเพิ่มทริปเล่นสกีในจีนเข้าไว้ในแพลนหน้าหนาว?",
+    answer: "คุ้มมาก โดยเฉพาะหากคุณไปเที่ยวเทศกาลน้ำแข็งฮาร์บินอยู่แล้วหรือเที่ยวเอเชียช่วงหน้าหนาว ด้วยงบราว ¥350–650 (ประมาณ $48–90 USD) ต่อวัน รวมทั้งบัตรลิฟต์และเช่าอุปกรณ์ครบชุด คุณจะได้สัมผัสหิมะผงแห้งนุ่ม สิ่งอำนวยความสะดวกที่อัปเกรดใหม่รับเอเชียนเกมส์ฤดูหนาว 2025 และเดินทางต่อจากฮาร์บินด้วยรถไฟความเร็วสูงแค่ 1 ชั่วโมง ในราคาที่ถูกกว่าฮอกไกโดหรือเทือกเขาแอลป์หลายเท่า"
+  },
+  {
+    question: "จากฮาร์บินไปยาปู้ลี่เดินทางยังไง?",
+    answer: "นั่งรถไฟความเร็วสูงจากสถานี Harbin หรือ Harbin West ไปลงสถานี Yabuli West (1 ชม. 5 นาที – 1 ชม. 20 นาที) แล้วต่อรถชัตเทิลหรือแท็กซี่อีก 20–25 นาทีถึงลานสกี นอกจากนี้ยังมีรถบัสชัตเทิลตรงช่วงหน้าหนาวจากสนามบิน Harbin Taiping ด้วย"
+  }
+];
+---
+
+<Layout title={title} description={description} lang="th" type="Article" publishedDate="2026-12-15" modifiedDate="2026-12-15" ogImage="https://chinastarterhub.com/images/yabuli/yabuli-hero.jpg">
+  <nav class="mb-8 not-prose"> <a href="/th/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group"> <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path> </svg>
+กลับไปหน้าคู่มือเมืองต่างๆ
+</a> </nav> <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">⛷️ เมือง &amp; ธรรมชาติ</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">คู่มือเล่นสกียาปู้ลี่ &amp; เป่ยต้าหู: หิมะผงสุดฟินแห่งจีนตะวันออกเฉียงเหนือ</h1>
+      <p class="text-xl text-gray-600 mb-6">เปรียบเทียบ Yabuli vs. Beidahu สำหรับทริปเล่นสกีในจีน: นั่งรถไฟความเร็วสูงจากฮาร์บิน คุณภาพหิมะ บัตรลิฟต์ เช่าอุปกรณ์ และเดือนที่เหมาะแก่การเล่นสกีที่สุด</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 อัปเดตล่าสุด: ธันวาคม 2026</span>
+        <span>⏱️ ใช้เวลาอ่าน 5 นาที</span>
+      </div>
+    </header>
+
+    <figure class="hero-fig not-prose">
+      <img src="/images/yabuli/yabuli-hero.jpg" alt="กระเช้ากอนโดลาสีน้ำเงินกำลังไต่ระดับเหนือยอดเขาหิมะที่ Yabuli Ski Resort ใต้ท้องฟ้าหน้าหนาวที่สดใส" />
+      <figcaption class="fig-cap">กระเช้ากอนโดลาของยาปู้ลี่ไต่ระดับเหนือแนวป่า — มีลานสกีมากกว่า 40 เส้นทางบนยอดเขาสูงถึง 1,374 เมตร</figcaption>
+    </figure>
+
+    <div class="qa-sky border-l-4 border-sky-500 rounded-r-2xl p-8 mb-8 not-prose">
+      <h2 class="text-2xl font-bold text-sky-800 mb-4">⚡ สรุปสั้นๆ</h2>
+      <p class="text-lg text-gray-700 leading-relaxed m-0">สกีรีสอร์ตอันดับท็อป 2 แห่งของจีนตั้งอยู่ในภาคตะวันออกเฉียงเหนือ ได้แก่ <strong>ยาปู้ลี่ (亚布力)</strong> มณฑลเฮยหลงเจียง เด่นเรื่องลานยาวเรียบเล่นสบาย (นั่งรถไฟความเร็วสูงจากฮาร์บิน ~1–1.5 ชม.) และ <strong>เป่ยต้าหู (北大湖)</strong> มณฑลจี๋หลิน เด่นเรื่องหิมะผงหนานุ่มและโรงแรมแบบ ski-in/ski-out (จากฉางชุน/จี๋หลิน ~1.5–2 ชม.) เตรียมงบราว <strong>¥350–650 (~$48–90 USD)</strong> ต่อวันสำหรับบัตรลิฟต์พร้อมเช่าอุปกรณ์ ช่วง<strong>ต้นธันวาคมถึงกลางมีนาคม</strong></p>
+    </div>
+
+    <!-- High-intent quick booking strip -->
+    <div class="quick-book not-prose">
+      <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">⛷️ บัตรสกียาปู้ลี่</span>
+<span class="qb-sub">¥350–600 · บัตรลิฟต์ + อุปกรณ์</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">🏨 โรงแรมสกียาปู้ลี่</span>
+<span class="qb-sub">โซนรีสอร์ต &amp; ซ่างจื้อ · เริ่มต้น ~$21</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">🚄 รถไฟฮาร์บิน → ยาปู้ลี่</span>
+<span class="qb-sub">1 ชม. 05–20 นาที · ¥80–110 · จองล่วงหน้า 15 วัน</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-6 mb-10 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 เนื้อหาในคู่มือนี้</h3>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2">
+        <li><a href="#why-visit" class="text-blue-600 hover:underline">🎿 ทำไมต้องมาเล่นสกีที่จีน?</a></li>
+        <li><a href="#how-many-days" class="text-blue-600 hover:underline">📅 ควรอยู่เล่นสกีกี่วันดี?</a></li>
+        <li><a href="#spots" class="text-blue-600 hover:underline">🎯 ลานสกีไหนคุ้มค่าเวลาบ้าง?</a></li>
+        <li><a href="#getting-around" class="text-blue-600 hover:underline">🚄 การเดินทาง &amp; เช่าอุปกรณ์</a></li>
+        <li><a href="#where-to-stay" class="text-blue-600 hover:underline">🏨 ควรพักโซนไหนดี?</a></li>
+        <li><a href="#what-to-eat" class="text-blue-600 hover:underline">🍜 มาที่นี่ต้องกินอะไร?</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ คำถามที่พบบ่อย</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="why-visit" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎿 ทำไมต้องมาเล่นสกีที่จีน?</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">จีนตะวันออกเฉียงเหนือคือหนึ่งในทริปสกีที่คุ้มค่าที่สุดในเอเชีย คุณจะได้เล่นหิมะผงแห้งนุ่ม ลานลงเขาจริงจังที่ตัดผ่านป่าต้นเบิร์ชและป่าสน พร้อมกระเช้ากอนโดลาความเร็วสูงที่เพิ่งอัปเกรดใหม่สำหรับ<strong>เอเชียนเกมส์ฤดูหนาว 2025</strong> ทั้งหมดนี้ในราคาที่รวมทั้งบัตรลิฟต์ สกี รองเท้า และหมวกกันน็อกแล้ว พอๆ กับค่าบัตรลิฟต์อย่างเดียวในฮอกไกโดหรือเทือกเขาแอลป์</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">การจับคู่เล่นสกี 2–3 วันเข้ากับงาน Harbin Ice &amp; Snow World ทำให้ทริปหน้าหนาวสนุกและลงตัวมาก ช่วงเช้าไถลลงลานยาวๆ ใต้ฟ้าสีคราม ช่วงค่ำคลายหนาวด้วยชาบูหม้อทองแดงเตาถ่านเนื้อแกะและเกี๊ยวปั้นสดในงบไม่ถึง ¥100 (~$14 USD) ต่อคน</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">ถ้าคุณอาศัยอยู่ในเอเชียตะวันออก เอเชียตะวันออกเฉียงใต้ หรือออสเตรเลีย (หรือมีแผนเที่ยวจีนตอนเหนือช่วงหน้าหนาวอยู่แล้ว) ภูเขาทั้งสองแห่งนี้สนุกเกินความคาดหมายของนักท่องเที่ยวส่วนใหญ่แน่นอน</p>
+    <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-base leading-relaxed text-gray-800"><strong class="text-amber-800">พูดกันตรงๆ:</strong> ตัวลานสกีดีจริง แต่ข้อควรรู้คือบรรยากาศรอบฐานเขาและช่วงคนเยอะ โซนฐานเขาของยาปู้ลี่จะเป็นแนวถนนที่มีโรงแรมรีสอร์ตกระจายตัวมากกว่าจะเป็นหมู่บ้านเดินเล่นแบบยุโรป และช่วงเสาร์-อาทิตย์หรือตรุษจีนคิวลิฟต์จะยาว แนะนำไปวันธรรมดาเดือนมกราคมหรือกุมภาพันธ์ (หลังตรุษจีน) และเลือกเป่ยต้าหูถ้าอยากได้ฟีลหมู่บ้าน ski-in/ski-out ที่กระชับกว่า</p>
+    </div>
+
+    <h2 id="how-many-days" class="text-3xl font-bold text-gray-900 mb-6 mt-12">📅 ควรอยู่เล่นสกีที่ยาปู้ลี่ &amp; เป่ยต้าหูกี่วันดี?</h2>
+    <p class="text-gray-600 italic mb-6">จัดเวลาให้เหมาะกับช่วงกลางวันหน้าหนาวที่สั้น (ลิฟต์มักปิดราว <strong>16:00 น.</strong>) และเวลาต่อรถจากสถานีไปยังลานสกีจริง</p>
+    <div class="trip-list not-prose mb-12">
+      <div class="trip-row">
+        <div class="trip-label"><strong>ทริป 1 วัน</strong><span>แน่นมาก</span></div>
+        <div class="trip-body">นั่งรถไฟความเร็วสูงรอบเช้าจากฮาร์บินไป Yabuli West (~1 ชม. 15 นาที) + ต่อรถ 25 นาที → เล่นสกี 10:30–15:30 น. พักกินมื้อเที่ยงเร็วๆ บนลาน → นั่งรถไฟเย็นกลับ <em>(ค่อนข้างเหนื่อยเพราะเดินทางไป-กลับรวม ~4–5 ชม. แนะนำค้างคืนจะดีกว่ามาก)</em></div>
+      </div>
+      <div class="trip-row trip-rec">
+        <div class="trip-label"><strong>ทริป 2–3 วัน</strong><span class="rec-badge">★ แนะนำ</span></div>
+        <div class="trip-body">
+          <p class="trip-p"><span class="day-tag day-tag-blue">วันที่ 1 · เดินทางถึง &amp; วอร์มอัป</span>นั่งรถไฟ/ชัตเทิลมาถึงช่วงเช้า เช็กอิน รับอุปกรณ์เช่า เล่นวอร์มอัปช่วงบ่าย + มื้อเย็นหม้อไฟร้อนๆ</p>
+          <p class="trip-p"><span class="day-tag day-tag-blue">วันที่ 2 · เล่นเต็มวันบนเขา</span>ขึ้นลิฟต์รอบแรก 08:30 น. เล่นลานโซนบนเต็มวัน แวะพักกินเกี๊ยวร้อนๆ ตอนเที่ยง</p>
+          <p class="trip-p"><span class="day-tag day-tag-gray">วันที่ 3 · ตัวเลือกเสริม</span>เก็บอีกสักสองสามรอบช่วงเช้า ก่อนขึ้นรถไฟกลับตอนบ่าย</p>
+        </div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>ทริป 4–5 วัน</strong><span>+ ฮาร์บิน หรือเก็บทั้ง 2 แห่ง</span></div>
+        <div class="trip-body">เที่ยว <strong>Harbin Ice &amp; Snow World</strong> 2 วัน แล้วนั่งรถไฟความเร็วสูงไปเล่นสกีที่<strong>ยาปู้ลี่</strong> 2–3 วัน หรือแบ่ง 4–5 วันเล่นทั้ง<strong>ยาปู้ลี่</strong>และ<strong>เป่ยต้าหู</strong>ผ่านเส้นทางรถไฟฮาร์บิน/ฉางชุน</div>
+      </div>
+    </div>
+
+    <h2 id="spots" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎯 ลานสกีไหนคุ้มค่าเวลาบ้าง?</h2>
+
+    <!-- Flagship card: Yabuli Ski Resort -->
+    <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden mb-6 not-prose">
+      <figure class="relative m-0">
+        <img src="/images/yabuli/yabuli-slopes.jpg" alt="นักสกีกำลังไถลลงมาตามลานกว้างที่ปรับหิมะเรียบ ขนาบข้างด้วยป่าต้นเบิร์ชปกคลุมหิมะที่ Yabuli Ski Resort" class="img-band" loading="lazy" />
+        <figcaption class="fig-cap">ลานครูซเซอร์ปรับเรียบที่ยาปู้ลี่ — เส้นทางกว้าง เล่นสบาย ลัดเลาะผ่านป่าต้นเบิร์ชที่ปกคลุมด้วยหิมะ</figcaption>
+      </figure>
+      <div class="p-6 md:p-8">
+        <div class="spot-head">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <span class="pill pill-sky">⭐ ลานสกีใหญ่ที่สุดในจีน</span>
+              <span class="pill pill-gray">🎫 ¥350–600 ลิฟต์ + อุปกรณ์</span>
+              <span class="pill pill-gray">🕗 08:30 – 16:00 น.</span>
+              <span class="pill pill-gray">⏱ 1–2 วันเต็ม</span>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900">Yabuli Ski Resort (亚布力滑雪场)</h3>
+            <p class="text-sm text-gray-500 mt-1">เจ้าภาพเอเชียนเกมส์ฤดูหนาว 1996 &amp; 2025 · 40+ เส้นทางสูงถึง 1,374 ม. · บัตรเชื่อมระหว่าง Sun Mountain &amp; New Yabuli</p>
+          </div>
+          <div class="flex-shrink-0">
+            <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🛒 จองบัตรสกี &amp; เช่าอุปกรณ์ยาปู้ลี่ →</a>
+            <span class="cta-note">¥350–600/วัน · พกพาสปอร์ตตัวจริงสำหรับมัดจำอุปกรณ์</span>
+          </div>
+        </div>
+
+        <p class="card-copy mb-3">ยาปู้ลี่เคยเป็นเจ้าภาพเอเชียนเกมส์ฤดูหนาวทั้งปี 1996 และ 2025 เป็นสกีรีสอร์ตที่ใหญ่และมีชื่อเสียงที่สุดของจีน มีลานสกีมากกว่า <strong>40 เส้นทาง</strong> เชื่อมต่อข้ามยอดเขาสูงถึง <strong>1,374 เมตร</strong> โดยมีเส้นทางหลักคือ <strong>A-line</strong> ลานสีน้ำเงินยาวที่ปรับหิมะอย่างดี กว้าง เล่นง่าย เหมาะมากสำหรับสายระดับกลางที่อยากไถลยาวๆ ชมวิวโดยไม่เจอคอขวดที่เป็นแผ่นน้ำแข็ง</p>
+        <p class="card-copy mb-6">เส้นทาง A-line เล่นสนุกจริงสำหรับระดับกลาง แต่จะมีช่วงเชื่อมต่อกลางเขาและทางลาดเบาๆ ช่วงล่าง ไม่ใช่ทางชันดิ่งรวดเดียวจากยอดถึงตีนเขา เหมาะจะเล่นเป็นรอบวอร์มอัปชมวิวมากกว่าจะคาดหวังทางดิ่งสุดโหด</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="mini-box">
+            <h4>⏱ ควรเล่นนานแค่ไหน</h4>
+            <ul class="mini-list">
+              <li><strong>เต็มวัน (08:30–16:00 น.):</strong> ลิฟต์เปิดราว 08:30–16:00 น. และแสงหน้าหนาวมืดเร็ว แนะนำขึ้นลิฟต์รอบแรกและเผื่อเวลารอบสุดท้ายก่อนปิด</li>
+              <li><strong>1–2 วันกำลังดี:</strong> เล่นวอร์มอัปช่วงบ่ายวันเดินทางถึง แล้วจัดเต็มบนลานโซนบนอีกหนึ่งวันเต็มก่อนกลับฮาร์บิน</li>
+            </ul>
+          </div>
+          <div class="mini-box">
+            <h4>🎒 เช่าอุปกรณ์ &amp; ครูฝึก</h4>
+            <ul class="mini-list">
+              <li><strong>อุปกรณ์ครบ:</strong> บัตรลิฟต์เต็มวันพร้อมชุดเช่าสกี/สโนว์บอร์ดพื้นฐานอยู่ที่ราว <strong>¥350–600 (~$48–83 USD)</strong> ขึ้นอยู่กับวันธรรมดา/เสาร์-อาทิตย์ และโซนที่เลือก</li>
+              <li><strong>พกพาสปอร์ตไปด้วย:</strong> ต้องใช้พาสปอร์ตตัวจริงวางมัดจำอุปกรณ์ และหากต้องการครูฝึกพูดภาษาอังกฤษควรจองล่วงหน้าไม่กี่วันในช่วงพีค</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="fact-strip">
+          <div class="fact-card"><strong class="fact-k">🗺️ สองโซนเชื่อมถึงกัน</strong>โซนหลัก <strong>Sun Mountain (阳光度假村)</strong> และ <strong>New Yabuli (新体委)</strong> ใช้บัตรร่วมกันได้ ใบเดียวเล่นได้ทั้งสองฝั่ง</div>
+          <div class="fact-card"><strong class="fact-k">⛷️ ลักษณะลานสกี</strong>ลานครูซเซอร์กว้างปรับเรียบ เล่นสบาย เหมาะกับระดับกลางและมือใหม่ที่เริ่มมั่นใจ มีจุดน้ำแข็งลื่นน้อยกว่าที่คิดเมื่อเทียบกับระดับความสูง</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/yabuli/beidahu.jpg" alt="ภาพมุมสูงของ Beidahu Ski Resort เห็นเส้นทางสกีตัดผ่านภูเขาหิมะเหนือหมู่บ้านรีสอร์ต" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">Beidahu Ski Resort (北大湖滑雪度假区)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">📍 มณฑลจี๋หลิน</span>
+          <span class="pill pill-gray">🎫 ¥400–650 รวมอุปกรณ์</span>
+          <span class="pill pill-gray">⛷️ ทุกระดับ (ระดับกลาง 60%)</span>
+          <span class="pill pill-gray">🌙 สกีกลางคืน</span>
+        </div>
+        <p class="card-copy m-0">เป่ยต้าหูคือขวัญใจสายสกีตัวจริงในมณฑลจี๋หลิน ด้วยภูมิประเทศที่มียอดเขาโอบล้อมบังลม ทำให้ที่นี่มี<strong>หิมะที่หนาและแห้งกว่า</strong> พร้อม<strong>ลานที่ชันกว่าและโซนป่า/นอกลาน</strong>ที่ท้าทายกว่ายาปู้ลี่ชัดเจน หมู่บ้านฐานเขาสร้างใหม่กว่า กระชับกว่า และเป็นแบบ ski-in/ski-out แท้ๆ เดินออกประตูโรงแรมก็ใส่สกีไถลได้เลย จิบกาแฟริมลาน และยังมีรอบสกีกลางคืนเปิดไฟสว่างที่ลานด้านล่างด้วย</p>
+        <div class="card-tip"><strong>💡 ข้อมูลน่ารู้:</strong> บัตรลิฟต์เต็มวันพร้อมเช่าอุปกรณ์อยู่ที่ราว <strong>¥400–650 (~$55–90 USD)</strong> แบ่งเป็นมือใหม่ 20% ระดับกลาง 60% และระดับสูง 20% ลิฟต์เปิดราว 08:30–16:00 น. พร้อมรอบกลางคืนบางวัน เดินทางได้ด้วยรถชัตเทิลรีสอร์ตจาก<strong>สนามบินนานาชาติ Changchun Longjia</strong> (~1.5–2 ชม.) หรือ<strong>สถานี Jilin</strong> (~1.5 ชม.)</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/yongji/beidahu-ski-resort-10758211/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 จองบัตรสกีเป่ยต้าหู (¥400–650) →</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-12">
+      <div class="spot-media">
+        <img src="/images/yabuli/resort-base.jpg" alt="โรงแรมสกีรีสอร์ตที่ปกคลุมด้วยหิมะเปิดไฟสีอุ่นท่ามกลางหุบเขายามค่ำคืน" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">โซนฐานรีสอร์ต &amp; หลังเลิกสกี (Après-Ski)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🏨 บนลาน ¥400–900</span>
+          <span class="pill pill-gray">🍲 หม้อไฟ &amp; พักผ่อนเร็ว</span>
+          <span class="pill pill-gray">📅 จองล่วงหน้า 2–4 สัปดาห์</span>
+        </div>
+        <p class="card-copy m-0">บรรยากาศหลังเลิกสกีที่นี่เน้นของกินร้อนๆ ห้องพักอุ่นๆ และเข้านอนเร็วมากกว่าบาร์เสียงดัง ทั้งสองรีสอร์ตมีครบจบในตัว ทั้งร้านเช่าอุปกรณ์สมัยใหม่ ร้านสะดวกซื้อ และร้านหม้อไฟควันฉุยไว้คลายหนาวหลังนั่งลิฟต์ท่ามกลาง -15°C หมู่บ้านคนเดินขนาดกะทัดรัดของเป่ยต้าหูเดินเล่นตอนค่ำน่าเดินกว่า ส่วนโรงแรมที่ยาปู้ลี่จะกระจายตัวตามถนนสายหลักของรีสอร์ต</p>
+        <div class="card-tip"><strong>💡 จองล่วงหน้า:</strong> ห้องพักเต็มเร็วมากช่วงเสาร์-อาทิตย์หน้าหนาวและตรุษจีน ควรจองล่วงหน้า <strong>2–4 สัปดาห์</strong> สำหรับช่วงปลายมกราคมและกุมภาพันธ์</div>
+      </div>
+    </div>
+
+    <h2 id="getting-around" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🚄 การเดินทาง &amp; เช่าอุปกรณ์</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/yabuli/yabuli-train.jpg" alt="รถไฟความเร็วสูง CRH วิ่งผ่านทุ่งหิมะบนเส้นทางฮาร์บิน–ยาปู้ลี่" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">ฮาร์บิน → ยาปู้ลี่ ด้วยรถไฟความเร็วสูง</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">⏱ 1 ชม. 05–20 นาที</span>
+          <span class="pill pill-gray">🎫 ชั้น 2 ราคา ¥80–110</span>
+          <span class="pill pill-gray">📅 เปิดจองล่วงหน้า 15 วัน</span>
+        </div>
+        <p class="card-copy m-0">รถไฟความเร็วสูงจาก<strong>สถานี Harbin (哈尔滨站)</strong> หรือ<strong>สถานี Harbin West (哈尔滨西站)</strong> ไป<strong>สถานี Yabuli West (亚布力西站)</strong> ใช้เวลา <strong>1 ชม. 05 นาที – 1 ชม. 20 นาที</strong> (ชั้น 2 ราว ¥80–110 / ~$11–15 USD) แล้วต่อรถชัตเทิลรีสอร์ตหรือแท็กซี่อีก 20–25 นาทีถึงลานสกี ช่วงหน้าหนาวพีคมีบางขบวนจอดที่<strong>สถานี Yabuli South (亚布力南站)</strong> ใกล้ลานสกีเลย และมีรถชัตเทิลตรงจาก<strong>สนามบิน Harbin Taiping (哈尔滨太平国际机场, ~2.5–3 ชม.)</strong></p>
+        <div class="card-tip"><strong>💡 เคล็ดลับจองรถไฟ:</strong> การรถไฟจีนเปิดขายตั๋วล่วงหน้า <strong>15 วัน</strong> ทาง 12306 และ Trip.com ขบวนวันหยุดสุดสัปดาห์ไป Yabuli West เต็มไวมาก ควรรีบจองทันทีที่เปิดหรือเปิดระบบ<strong>รอคิว (候补)</strong> บน 12306</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🚄 เช็กตั๋วรถไฟ ฮาร์บิน → ยาปู้ลี่ →</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚌</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">ฉางชุน / จี๋หลิน → เป่ยต้าหู</h3>
+        <ul class="transit-list">
+          <li><strong>จากสนามบิน:</strong> รถชัตเทิลสกีตรงจาก<strong>สนามบินนานาชาติ Changchun Longjia (长春龙嘉国际机场)</strong> ใช้เวลาราว <strong>1.5–2 ชม.</strong></li>
+          <li><strong>จากสถานีรถไฟ:</strong> รถชัตเทิลรีสอร์ตจาก<strong>สถานี Jilin (吉林站)</strong> ใช้เวลาราว <strong>1.5 ชม.</strong></li>
+          <li><strong>ต่อรถไฟจากฮาร์บิน:</strong> นั่งรถไฟความเร็วสูงจาก<strong>สถานี Harbin West</strong> ไปสถานี Changchun (~1 ชม.) หรือ Jilin (~2 ชม.)</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🔗</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">เที่ยวเชื่อมทั้ง 2 รีสอร์ต</h3>
+        <ul class="transit-list">
+          <li><strong>ฮาร์บิน → ฉางชุน:</strong> รถไฟความเร็วสูงจาก Harbin West ไปสถานี Changchun ราว <strong>1 ชม.</strong></li>
+          <li><strong>ฮาร์บิน → จี๋หลิน:</strong> รถไฟความเร็วสูงราว <strong>2 ชม.</strong></li>
+          <li><strong>แพลนที่ลงตัวสุด:</strong> แบ่งเวลา <strong>4–5 วัน</strong> ระหว่างยาปู้ลี่และเป่ยต้าหู โดยมีงาน Harbin Ice &amp; Snow World เป็นจุดตั้งต้น</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🎒</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">การเช่าอุปกรณ์</h3>
+        <ul class="transit-list">
+          <li><strong>เช่าหน้างานได้ครบ:</strong> ทั้งสองรีสอร์ตมีสกี สโนว์บอร์ด รองเท้า หมวกกันน็อก และชุดสกีรุ่นใหม่ให้เช่า</li>
+          <li><strong>สิ่งที่ควรพกไปเอง:</strong> แว่นตาสกี ถุงมือกันหนาว และรองเท้าสกีคู่ใจหากคุณพิถีพิถันเรื่องความกระชับ</li>
+          <li><strong>เงินมัดจำ:</strong> อย่าลืมพกพาสปอร์ตตัวจริงสำหรับมัดจำอุปกรณ์</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-white border border-gray-200 rounded-2xl p-5 mb-12 not-prose">
+      <h3 class="text-base font-bold text-gray-900 mb-2">🧥 เตรียมอะไรไปรับมือลิฟต์ -15°C</h3>
+      <p class="text-sm text-gray-700 leading-relaxed m-0">ร้านเช่ามีให้ครบทั้งสกี บอร์ด รองเท้า หมวกกันน็อก และชุดนอก แต่คนที่เล่นสกีประจำมักชอบพก<strong>แว่นตาสกี ถุงมือกันหนาว และรองเท้าคู่ใจ</strong>ไปเอง ควรใส่เสื้อผ้าหลายชั้นสำหรับช่วงนั่งเก้าอี้ลิฟต์ยาวๆ และพกพาสปอร์ตตัวจริงติดตัวไว้เสมอเผื่อวางมัดจำเช่าอุปกรณ์</p>
+    </div>
+
+    <h2 id="where-to-stay" class="text-3xl font-bold text-gray-900 mb-6 mt-12 sec-h2">🏨 ควรพักโซนไหนดี?</h2>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-5 not-prose stay-top card-hover">
+      <span class="badge-top">🏆 อันดับ 1 สำหรับสาย Ski-In / Ski-Out</span>
+      <h3 class="text-xl font-bold text-gray-900 mb-2">พักบนลาน / ski-in-ski-out (เป่ยต้าหู หรือ ยาปู้ลี่)</h3>
+      <p class="card-copy m-0">โรงแรมฐานเขาที่เป่ยต้าหูหรือยาปู้ลี่ราคาประมาณ <strong>¥400–900/คืน (~$55–125 USD)</strong> ในช่วงหน้าหนาวพีค คุ้มค่าที่จะจ่ายเพิ่มเพื่อไม่ต้องแบกรองเท้าสกีขึ้นรถชัตเทิลในเช้าที่หนาว -15°C</p>
+      <div class="mt-4">
+        <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🏨 เช็กโรงแรมสกียาปู้ลี่ →</a>
+        <span class="cta-note">เปรียบเทียบโรงแรมโซนฐานรีสอร์ตและเมืองซ่างจื้อที่ยกเลิกฟรีบน Trip.com</span>
+      </div>
+    </div>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-12 not-prose card-hover">
+      <h3 class="text-xl font-bold text-gray-900 mb-2">โรงแรมในเมืองรีสอร์ตใกล้เคียง</h3>
+      <p class="card-copy m-0">ประหยัดกว่าที่ราคา <strong>¥200–500/คืน (~$28–70 USD)</strong> และมีรถชัตเทิลรอบเช้าวิ่งไปส่งถึงลิฟต์สกีเป็นประจำ</p>
+    </div>
+
+    <h2 id="what-to-eat" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🍜 มาที่นี่ต้องกินอะไร?</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/copper-pot-hotpot.webp" alt="หม้อไฟทองแดงเตาถ่านแบบดั้งเดิมเดือดปุดๆ คู่กับจานเนื้อแกะสไลซ์บาง" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">หม้อไฟทองแดงตงเป่ย (东北铜锅涮肉)</h3>
+          <p>มื้อเย็นหลังเล่นสกีที่ขาดไม่ได้ เนื้อแกะสไลซ์บาง ผักกาดขาว และวุ้นเส้น ลวกในหม้อทองแดงเตาถ่านร้อนๆ จิ้มซอสงาหอมมัน คนละ <strong>¥60–120 (~$8–17 USD)</strong></p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/northeast-dumplings.webp" alt="จานเกี๊ยวจีนตะวันออกเฉียงเหนือร้อนๆ พร้อมน้ำจิ้ม" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">เกี๊ยวตงเป่ย (东北水饺)</h3>
+          <p>แป้งหนานุ่ม อิ่มท้อง และเป็นมื้อเที่ยงมาตรฐานริมลานสกี ไส้หมูกุยช่ายและไส้หมูผักกาดดองคือรสชาติยอดนิยมของคนท้องถิ่น <strong>¥15–30 (~$2–4 USD)</strong></p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/ginseng-chicken-soup.webp" alt="ซุปไก่ตุ๋นโสมในหม้อหินสีดำร้อนๆ" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">ซุปไก่ตุ๋นโสม (人参鸡汤)</h3>
+          <p>เมนูเด็ดประจำมณฑลจี๋หลินที่ตุ๋นกับ<strong>โสมภูเขาฉางไป๋</strong>ท้องถิ่น ซดร้อนๆ ชื่นใจสุดๆ หลังผ่านบ่ายอันหนาวเหน็บบนลิฟต์สกี</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-12">❓ คำถามที่พบบ่อย</h2>
+    <div class="mb-12 not-prose">
+      <details class="faq-item" open>
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">ฤดูเล่นสกีที่ยาปู้ลี่และเป่ยต้าหูในจีนเริ่มเมื่อไร?</h3></summary>
+        <div class="faq-a">ตั้งแต่ต้นเดือนธันวาคมถึงกลางเดือนมีนาคม เดือนมกราคมมีหิมะหนาที่สุดแต่คนช่วงวันหยุดก็เยอะที่สุดเช่นกัน ส่วนกลางถึงปลายเดือนกุมภาพันธ์ (หลังตรุษจีน) มักเป็นช่วงที่ลงตัวที่สุดเพราะฟ้าโปร่ง หิมะยังแน่น และคิวลิฟต์สั้นกว่า</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">ควรเลือกไปยาปู้ลี่ (Yabuli) หรือเป่ยต้าหู (Beidahu) ดี?</h3></summary>
+        <div class="faq-a">เลือก<strong>ยาปู้ลี่</strong>หากคุณจัดทริปคู่กับงาน Harbin Ice &amp; Snow World และต้องการต่อรถไฟความเร็วสูงที่สะดวกที่สุด (ประมาณ 1–1.5 ชั่วโมง) เลือก<strong>เป่ยต้าหู</strong>หากคุณเน้นคุณภาพหิมะ ลานที่ชันกว่า และหมู่บ้านสกีแบบ ski-in/ski-out ที่ใหม่กว่าการเที่ยวในตัวเมืองฮาร์บิน</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">คุ้มไหมที่จะเพิ่มทริปเล่นสกีในจีนเข้าไว้ในแพลนหน้าหนาว?</h3></summary>
+        <div class="faq-a">คุ้มมาก โดยเฉพาะหากคุณไปเที่ยวเทศกาลน้ำแข็งฮาร์บินอยู่แล้วหรือเที่ยวเอเชียช่วงหน้าหนาว ด้วยงบราว ¥350–650 (ประมาณ $48–90 USD) ต่อวัน รวมทั้งบัตรลิฟต์และเช่าอุปกรณ์ครบชุด คุณจะได้สัมผัสหิมะผงแห้งนุ่ม สิ่งอำนวยความสะดวกที่อัปเกรดใหม่รับเอเชียนเกมส์ฤดูหนาว 2025 และเดินทางต่อจากฮาร์บินด้วยรถไฟความเร็วสูงแค่ 1 ชั่วโมง ในราคาที่ถูกกว่าฮอกไกโดหรือเทือกเขาแอลป์หลายเท่า</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">จากฮาร์บินไปยาปู้ลี่เดินทางยังไง?</h3></summary>
+        <div class="faq-a">นั่งรถไฟความเร็วสูงจากสถานี Harbin หรือ Harbin West ไปลง<strong>สถานี Yabuli West</strong> (1 ชม. 5 นาที – 1 ชม. 20 นาที) แล้วต่อรถชัตเทิลหรือแท็กซี่อีก 20–25 นาทีถึงลานสกี นอกจากนี้ยังมีรถบัสชัตเทิลตรงช่วงหน้าหนาวจากสนามบิน Harbin Taiping ด้วย</div>
+      </details>
+    </div>
+
+    <div class="checklist-box not-prose">
+      <h3 class="text-xl font-bold text-white m-0 mb-1">🧳 เช็กลิสต์จองก่อนเดินทาง (ล็อก 3 อย่างนี้ก่อนเลย)</h3>
+      <p class="text-sm text-gray-300 m-0 mb-4">ช่วงเสาร์-อาทิตย์หน้าหนาวและตรุษจีนเต็มเร็วที่สุด รีบล็อก 3 อย่างนี้ก่อนสรุปวันเดินทาง</p>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">1. รถไฟความเร็วสูง ฮาร์บิน → ยาปู้ลี่</strong><span class="block text-xs text-gray-300 mt-0.5">เปิดจองล่วงหน้า 15 วัน · ลงสถานี Yabuli West (亚布力西站) แล้วต่อชัตเทิล 20–25 นาที</span></div>
+        <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">เช็กรถไฟ →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">2. โรงแรม Ski-In / Ski-Out (2–3 คืน)</strong><span class="block text-xs text-gray-300 mt-0.5">จองล่วงหน้า 2–4 สัปดาห์สำหรับช่วงปลาย ม.ค. และ ก.พ.</span></div>
+        <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">เทียบโรงแรม →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">3. บัตรลิฟต์เต็มวัน + เช่าอุปกรณ์</strong><span class="block text-xs text-gray-300 mt-0.5">¥350–650/วัน · พกพาสปอร์ตตัวจริงสำหรับมัดจำอุปกรณ์</span></div>
+        <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">จองบัตรสกี →</a>
+      </div>
+    </div>
+
+    <h2 id="sources" class="text-2xl font-bold text-gray-900 mb-4 mt-12">แหล่งอ้างอิง</h2>
+    <ol class="list-decimal pl-6 space-y-2 text-sm text-gray-600 mb-12">
+      <li><strong>เว็บไซต์ทางการ Yabuli Resort</strong> — ข้อมูลลานสกี บัตรลิฟต์ และรถชัตเทิล: <a href="http://www.yabuli.com/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.yabuli.com/</a></li>
+      <li><strong>เว็บไซต์ทางการ Beidahu Resort</strong> — สภาพหิมะและกำหนดการเปิดฤดูกาล: <a href="http://www.beidahu.cn/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.beidahu.cn/</a></li>
+      <li><strong>การรถไฟแห่งประเทศจีน 12306</strong> — ตารางรถไฟฮาร์บิน–ยาปู้ลี่ และฉางชุน/จี๋หลิน: <a href="https://www.12306.cn/en/index.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.12306.cn/en/index.html</a></li>
+    </ol>
+
+    <ConsultingCTA lang="th" />
+
+    <div class="not-prose mt-16"> <div class="border-t border-gray-100 pt-6 mt-8"> <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5 not-prose"> <div class="flex items-center justify-between gap-4 flex-wrap"> <h3 class="text-sm font-bold text-gray-900">📚 อ่านต่อ</h3> <div class="flex flex-wrap gap-2"> <a href="/th/cities/harbin-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏙️ คู่มือเที่ยวฮาร์บิน <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/th/cities/hainan-visa-free/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏝️ คู่มือเที่ยวไห่หนาน <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/th/cities/beijing-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏛️ คู่มือเที่ยวปักกิ่ง <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> </div> </div> </div> </div> </div> </article>
+  <FAQPage items={faqs} />
+</Layout>

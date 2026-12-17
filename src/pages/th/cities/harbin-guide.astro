@@ -1,0 +1,402 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = 'คู่มือเที่ยวเทศกาลน้ำแข็งฮาร์บิน 2026–2027 ฉบับสมบูรณ์';
+const description = 'คู่มือเที่ยวหน้าหนาวฮาร์บิน 2026–2027: วันเปิดงาน Ice & Snow World ครั้งที่ 28 ตั๋ว ¥328 วิธีนั่งรถไฟใต้ดินสาย 2 แหล่งซื้อเสื้อกันหนาวราคาถูก และแพลนเที่ยว 2 วันที่ทำได้จริง';
+
+const faqs = [
+  {
+    question: "งาน Harbin Ice & Snow World 2026–2027 เปิดวันไหน และค่าเข้าเท่าไร?",
+    answer: "งาน Harbin Ice & Snow World ครั้งที่ 28 ตั้งเป้าเปิดช่วงกลางเดือนธันวาคม 2026 (บัตรพรีเซลเริ่มใช้ได้ตั้งแต่วันที่ 24 ธันวาคม 2026) และเปิดยาวไปจนถึงกลาง-ปลายเดือนกุมภาพันธ์ 2027 โดยมีพิธีเปิดเทศกาลอย่างเป็นทางการของเมืองในวันที่ 5 มกราคม แนะนำให้เลี่ยงช่วงปลายเดือนกุมภาพันธ์สุดๆ เผื่ออากาศอุ่นขึ้นเร็วจนต้องปิดก่อนกำหนด บัตรผู้ใหญ่ราคาปกติ ¥328 (บัตรลดราคาประมาณ ¥240) ควรจองล่วงหน้าไม่กี่วันและพกพาสปอร์ตตัวจริงไปด้วย"
+  },
+  {
+    question: "ฮาร์บินหนาวแค่ไหน และจะรับมือกับอุณหภูมิ -25°C ยังไงดี?",
+    answer: "เดือนมกราคมอากาศจะอยู่ที่ประมาณ -20 ถึง -25°C แต่เป็นความหนาวแบบแห้ง ไม่ได้หนาวชื้นเหมือนเมืองชายทะเล ควรแต่งตัวแบบหลายชั้นด้วยชุดลองจอน กางเกงบุขนฟลีซ และเสื้อดาวน์กันลม แปะแผ่นร้อนไว้ด้านหลังมือถือ (อากาศหนาวทำให้แบตหมดเร็วมาก) และแวะพักหลบหนาวในอาคารทุก 60–90 นาที"
+  },
+  {
+    question: "จำเป็นต้องซื้อเสื้อกันหนาวราคาแพงเตรียมไปก่อนบินไปฮาร์บินไหม?",
+    answer: "ไม่จำเป็นเลย หากเดินทางมาจากประเทศเมืองร้อนหรือไม่อยากแบกเสื้อโค้ทตัวใหญ่ไป แหล่งขายส่งท้องถิ่นในฮาร์บิน โดยเฉพาะ Manhattan Plaza ชั้น B1 (ตรงข้ามโบสถ์เซนต์โซเฟีย), Toulong International Commodity City และ Hongbo Plaza มีเสื้อดาวน์อุ่นๆ รองเท้าลุยหิมะ หมวก และถุงมือขายในราคาถูกมากเมื่อไปถึง"
+  },
+  {
+    question: "วิธีเดินทางไปฮาร์บินและไปงาน Ice & Snow World ที่ดีที่สุดคืออะไร?",
+    answer: "สามารถนั่งรถไฟความเร็วสูงจากสถานี Beijing Chaoyang (4.5–6 ชั่วโมง) หรือบินตรงลงสนามบิน Harbin Taiping (HRB) ได้เลย เมื่ออยู่ในเมืองแล้วให้นั่งรถไฟใต้ดินสาย 2 ตรงไปลงสถานี Ice & Snow World (ทางออก 3 หรือ 4) ซึ่งเร็วและแน่นอนกว่าการนั่งแท็กซี่ช่วงเย็นมาก"
+  }
+];
+---
+
+<Layout title={title} description={description} lang="th" type="Article" publishedDate="2026-12-15" modifiedDate="2026-12-15" ogImage="https://chinastarterhub.com/images/harbin/ice-snow-world.jpg">
+  <nav class="mb-8 not-prose"> <a href="/th/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group"> <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path> </svg>
+กลับไปหน้าคู่มือเมืองต่างๆ
+</a> </nav> <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">🏙️ ฮาร์บิน</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">คู่มือเที่ยวฮาร์บิน: เมืองน้ำแข็งและอาณาจักรหิมะสุดอลังการ</h1>
+      <p class="text-xl text-gray-600 mb-6">คู่มือเที่ยวหน้าหนาวฮาร์บิน 2026–2027: วันเปิดงาน Ice &amp; Snow World ครั้งที่ 28 ตั๋ว ¥328 วิธีนั่งรถไฟใต้ดินสาย 2 แหล่งซื้อเสื้อกันหนาวราคาถูก และแพลนเที่ยว 2 วันที่ทำได้จริง</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 อัปเดตล่าสุด: ธันวาคม 2026</span>
+        <span>⏱️ ใช้เวลาอ่าน 6 นาที</span>
+      </div>
+    </header>
+
+    <figure class="hero-fig not-prose">
+      <img src="/images/harbin/ice-snow-world.jpg" alt="ปราสาทและหอคอยน้ำแข็งที่ประดับไฟสว่างไสวในงาน Harbin Ice and Snow World ยามค่ำคืน พร้อมผู้คนเดินชมรอบงาน" />
+      <figcaption class="fig-cap">Ice &amp; Snow World หลังฟ้ามืด — ไฟทั่วทั้งสวนจะเริ่มเปิดราว 16:00 น. และส่องสว่างไปจนถึงเวลาปิด</figcaption>
+    </figure>
+
+    <div class="qa-sky border-l-4 border-sky-500 rounded-r-2xl p-8 mb-8 not-prose">
+      <h2 class="text-2xl font-bold text-sky-800 mb-4">⚡ สรุปสั้นๆ</h2>
+      <p class="text-lg text-gray-700 leading-relaxed m-0"><strong>งาน Harbin Ice &amp; Snow World ครั้งที่ 28</strong> (2026–2027) เปิดช่วง<strong>กลางเดือนธันวาคม 2026</strong> (บัตรพรีเซลใช้ได้ตั้งแต่<strong> 24 ธันวาคม</strong> พิธีเปิดเทศกาล <strong>5 มกราคม 2027</strong>) และจัดยาวถึงกลาง-ปลายกุมภาพันธ์ขึ้นอยู่กับสภาพอากาศ บัตรผู้ใหญ่ราคาปกติ <strong>¥328 (ราว $45 USD)</strong> ควรจองล่วงหน้าด้วยพาสปอร์ต แนะนำจัดเวลา <strong>2 วัน</strong> สำหรับสวนน้ำแข็ง แม่น้ำซงฮวาที่กลายเป็นน้ำแข็ง เกาะพระอาทิตย์ และถนนจงยาง ส่วนชุดกันหนาว -25°C สามารถไปซื้อราคาถูกที่ฮาร์บินได้เลย</p>
+    </div>
+
+    <!-- High-intent quick booking strip -->
+    <div class="quick-book not-prose">
+      <a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div><span class="qb-title">🎫 บัตร Ice &amp; Snow World</span><span class="qb-sub">¥328 (~$45) · ตั๋วอิเล็กทรอนิกส์ใช้พาสปอร์ต</span></div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/hotels/harbin-hotels-list-5/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div><span class="qb-title">🏨 โรงแรมในฮาร์บิน</span><span class="qb-sub">ถนนจงยาง / เขตเต้าหลี่ เริ่มต้น ~$29</span></div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div><span class="qb-title">🚄 รถไฟปักกิ่ง → ฮาร์บิน</span><span class="qb-sub">4.5–6 ชม. · เปิดจองล่วงหน้า 15 วัน</span></div>
+        <span class="qb-arrow">→</span>
+      </a>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-6 mb-10 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 เนื้อหาในคู่มือนี้</h3>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2">
+        <li><a href="#why-visit" class="text-blue-600 hover:underline">🏛️ ทำไมต้องไปเที่ยวฮาร์บิน?</a></li>
+        <li><a href="#how-many-days" class="text-blue-600 hover:underline">📅 ควรอยู่เที่ยวฮาร์บินกี่วันดี?</a></li>
+        <li><a href="#spots" class="text-blue-600 hover:underline">🎯 ที่เที่ยวไหนคุ้มค่าเวลาบ้าง?</a></li>
+        <li><a href="#getting-around" class="text-blue-600 hover:underline">🚇 การเดินทาง &amp; แหล่งซื้อเสื้อกันหนาว</a></li>
+        <li><a href="#where-to-stay" class="text-blue-600 hover:underline">🏨 ควรพักย่านไหนดี?</a></li>
+        <li><a href="#what-to-eat" class="text-blue-600 hover:underline">🍜 มาที่นี่ต้องกินอะไร?</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ คำถามที่พบบ่อย</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="why-visit" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🏛️ ทำไมต้องไปเที่ยวฮาร์บิน?</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">ไม่มีที่ไหนในโลกที่เนรมิตฤดูหนาวได้ยิ่งใหญ่เท่านี้อีกแล้ว ทุกเดือนธันวาคม ฮาร์บินจะตัดก้อนน้ำแข็งใสบริสุทธิ์หลายแสนตันขึ้นมาจากแม่น้ำซงฮวาที่กลายเป็นน้ำแข็ง เพื่อสร้างเมืองเรืองแสงขนาดเท่าสนามฟุตบอล 175 สนาม ครบทั้งปราสาทน้ำแข็งสูงเท่าตึก 10 ชั้น ชิงช้าสวรรค์ยักษ์ และสไลเดอร์น้ำแข็งยาวหลายร้อยเมตร ก่อนจะปล่อยให้ละลายหายไปในอีกสองเดือนต่อมา</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">แต่สิ่งที่ทำให้หลงรักจริงๆ คือความคึกคักของเมืองแม้อุณหภูมิจะติดลบ 25°C ขณะที่เมืองหนาวส่วนใหญ่เงียบเหงา ฮาร์บินกลับจัดปาร์ตี้กลางแจ้งสุดมันส์ ทั้งคนนับหมื่นที่เต้นพร้อมกันกลางลานหิมะ ครอบครัวที่ลากห่วงยางแข่งกันกลางแม่น้ำน้ำแข็ง และคนท้องถิ่นที่ยืนกินไอศกรีมแท่งรสวานิลลา ¥5 กลางหิมะแบบชิลๆ เพราะอากาศหนาวจนไม่มีวันละลาย</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">บวกกับโบสถ์รัสเซียยอดโดมหัวหอมยุค 1900 ถนนปูหินสไตล์ยุโรป และร้านอาหารจีนตะวันออกเฉียงเหนือที่คึกคักอบอุ่น เสิร์ฟหมูทอดซอสเปรี้ยวหวานกรอบๆ กับสตูว์หม้อเหล็กเดือดปุดๆ ในราคาจีนที่จับต้องได้ง่ายมาก คุณจะได้ทริปหน้าหนาวที่ผสมผสานกลิ่นอายเซนต์ปีเตอร์สเบิร์ก การผจญภัยขั้วโลก และเทศกาลยักษ์ไว้ในที่เดียว</p>
+    <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-base leading-relaxed text-gray-800"><strong class="text-amber-800">พูดกันตรงๆ:</strong> อุปสรรคจริงๆ มีแค่ความหนาว -25°C กับคนเยอะช่วงเดือนมกราคมเท่านั้น แค่ใส่เสื้อผ้าหลายชั้นให้ถูกต้อง (หรือไปซื้อชุดกันหนาวติดลบราคาถูกที่ห้างขายส่งท้องถิ่นทันทีที่ถึง) แปะแผ่นร้อนหลังมือถือ และแวะพักในอาคารเป็นระยะ ทำแค่นี้ 2 วันในฮาร์บินก็จะกลายเป็นไฮไลต์ของทริปเที่ยวจีนหน้าหนาวได้ง่ายๆ</p>
+    </div>
+
+    <h2 id="how-many-days" class="text-3xl font-bold text-gray-900 mb-6 mt-12">📅 ควรอยู่เที่ยวฮาร์บินกี่วันดี?</h2>
+    <p class="text-gray-600 italic mb-6">จัดจังหวะให้เหมาะกับอากาศ -25°C และพระอาทิตย์ที่ตกเร็วมาก (ราว 15:45 น. ช่วงปลาย ธ.ค. และราว 16:15 น. ช่วงกลาง ม.ค.) โดยจัดโซนตามฝั่งแม่น้ำจะได้ไม่เสียเวลาย้อนไปมา <strong>ถ้าบินมาโดยไม่มีเสื้อกันหนาวหนาๆ</strong> ให้แวะ Manhattan Plaza B1, Toulong หรือ Hongbo Plaza เป็นที่แรกทันทีหลังเช็กอินโรงแรม จะได้พร้อมลุย -25°C ก่อนออกเที่ยวกลางแจ้ง</p>
+    <div class="trip-list not-prose mb-12">
+      <div class="trip-row">
+        <div class="trip-label"><strong>ทริป 1 วัน</strong><span>แน่นมาก</span></div>
+        <div class="trip-body">ออกเช้า (09:00 น.): โบสถ์เซนต์โซเฟีย + ถนนจงยาง &amp; แม่น้ำน้ำแข็ง → กินมื้อเที่ยงร้อนๆ และพักอุ่นตัวที่โรงแรม → 14:00–14:30 น. นั่งรถไฟใต้ดินสาย 2 ไป Ice &amp; Snow World ยาวถึงปาร์ตี้กลางคืน <em>(จะพลาดชมโบสถ์เซนต์โซเฟียเปิดไฟยามค่ำ)</em></div>
+      </div>
+      <div class="trip-row trip-rec">
+        <div class="trip-label"><strong>ทริป 2 วัน</strong><span class="rec-badge">★ แนะนำ</span></div>
+        <div class="trip-body">
+          <p class="trip-p"><span class="day-tag day-tag-blue">วันที่ 1 · ฝั่งใต้ / เขตเต้าหลี่</span>เดินเล่นถนนจงยาง → เล่นกิจกรรมบนแม่น้ำซงฮวาที่เป็นน้ำแข็งจนถึงพระอาทิตย์ตก (ราว 15:15–16:15 น. แล้วแต่เดือน) → หาอาหารร้อนๆ กินแถวถนนจงยาง → เดิน 10 นาทีไปชมโบสถ์เซนต์โซเฟียเปิดไฟตอนกลางคืน (เปิดไฟถึง 21:00 น.+).</p>
+          <p class="trip-p"><span class="day-tag day-tag-gray">วันที่ 2 · ฝั่งเหนือ / สาย 2</span>เริ่มราว 09:00–09:30 น. ที่งานแกะสลักหิมะเกาะพระอาทิตย์ → นั่งสาย 2 ย้อนกลับ 2 สถานีมาถนนจงยางตอนเที่ยงเพื่อกินมื้อร้อน ชาร์จแบตมือถือ และเปลี่ยนแผ่นร้อนใหม่ → 14:00–14:30 น. นั่งสาย 2 กลับไป Ice &amp; Snow World + ปาร์ตี้หิมะยามค่ำ</p>
+        </div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>ทริป 3 วัน</strong><span>ชิลๆ ไม่เร่ง</span></div>
+        <div class="trip-body">เที่ยวตามแพลน 2 วัน แล้วเพิ่ม<strong>วันที่ 3:</strong> ช่วงเช้าไปสวนเสือไซบีเรีย (东北虎林园 ฝั่งเหนือ) ช่วงบ่ายเดินเล่น<strong>ย่านไชนีสบาโรก (中华巴洛克)</strong> หาของกินเมืองเก่า หรือไปแช่ตัวคลายหนาวในโรงอาบน้ำสไตล์ตงเป่ยขนาดยักษ์ (洗浴中心)</div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>ทริป 4–5 วัน</strong><span>+ เล่นสกี</span></div>
+        <div class="trip-body">เที่ยวฮาร์บิน 2–3 วัน แล้วนั่งรถไฟความเร็วสูงไป<strong>ยาปู้ลี่ (Yabuli)</strong> ค้าง 1–2 คืน <em>(ไม่แนะนำไปเช้าเย็นกลับ เพราะเวลาเดินทางไป-กลับรวมต่อรถกินเวลาเกือบ 6 ชั่วโมง และลิฟต์สกีปิดราว 16:00 น.)</em></div>
+      </div>
+    </div>
+
+        <h2 id="spots" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎯 ที่เที่ยวไหนคุ้มค่าเวลาบ้าง?</h2>
+
+    <!-- Flagship card: Ice &amp; Snow World -->
+    <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden mb-6 not-prose">
+      <figure class="relative m-0">
+        <img src="/images/harbin/dream-stage.jpg" alt="ฝูงชนเต้นสนุกในปาร์ตี้หิมะยามค่ำคืนหน้าเวที Dream Stage ภายในงาน Harbin Ice and Snow World" class="img-band" loading="lazy" />
+        <figcaption class="fig-cap">ปาร์ตี้หิมะที่เวที Dream Stage ภายในสวนหลังฟ้ามืด</figcaption>
+      </figure>
+      <div class="p-6 md:p-8">
+        <div class="spot-head">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <span class="pill pill-sky">⭐ ไฮไลต์หลักของทริป</span>
+              <span class="pill pill-gray">🎫 ¥328 (~$45)</span>
+              <span class="pill pill-gray">🕔 11:00 – 21:30 น.</span>
+              <span class="pill pill-gray">⏱ ครึ่งวัน · 4–5 ชม.</span>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900">Ice &amp; Snow World (冰雪大世界)</h3>
+            <p class="text-sm text-gray-500 mt-1">จองล่วงหน้าไม่กี่วัน · พกพาสปอร์ตตัวจริง · รถไฟใต้ดินสาย 2 ทางออก 3/4</p>
+          </div>
+          <div class="flex-shrink-0">
+            <a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🛒 จองตั๋ว Ice &amp; Snow World →</a>
+            <span class="cta-note">ช่วงพีค ม.ค. ตั๋วเต็มไว · ตั๋วอิเล็กทรอนิกส์ใช้พาสปอร์ต</span>
+          </div>
+        </div>
+
+        <p class="card-copy mb-3">แนะนำเข้าสวนราว <strong>14:00–14:30 น.</strong> เพื่อมีเวลา 1 ชั่วโมงเต็มๆ ชมปราสาทน้ำแข็งใสแจ๋วในแสงกลางวันและรีบจองคิวเครื่องเล่นก่อนค่ำ พอราว <strong>16:00 น.</strong> ฟ้าจะมืดและไฟทั่วทั้งสวนจะเปิดพร้อมกัน เปลี่ยนหอคอยน้ำแข็งสูง 10 ชั้นให้สว่างไสวด้วยแสงสีนีออน</p>
+        <p class="card-copy mb-6">รูปถ่ายไม่สามารถเก็บความยิ่งใหญ่ได้หมด การได้ไปยืนข้างๆ จริงๆ ให้ความรู้สึกเหมือนหลุดเข้าไปอีกโลก ลองไถลลงมาบน<strong>สไลเดอร์น้ำแข็งยักษ์ (超级冰滑梯)</strong> รับลมเย็นสุดขั้ว และขึ้น<strong>ชิงช้าสวรรค์เกล็ดหิมะ (雪花摩天轮)</strong> เพื่อชมวิวสวนน้ำแข็งที่เปิดไฟทั้งเมืองจากมุมสูง</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="mini-box">
+            <h4>⏱ ควรอยู่ข้างในนานแค่ไหน</h4>
+            <ul class="mini-list">
+              <li><strong>คนส่วนใหญ่ (เข้า 14:00–14:30 น.):</strong> อยู่ราว <strong>4–5 ชั่วโมง</strong> (ถึงประมาณ 19:00–19:30 น.) กำลังดี เก็บครบทุกไฮไลต์โดยไม่ล้าจากอากาศ -25°C</li>
+              <li><strong>สายเข้าเร็ว (เข้า 13:00 น.):</strong> เข้าเร็วหน่อยหากอยากจองรอบแรกของสไลเดอร์น้ำแข็งยักษ์ หรือชมโชว์ในร่ม <strong>Harbin Ice Show (哈冰秀)</strong> แล้วค่อยพักอุ่นตัวก่อนไฟเปิดตอน 16:00 น.</li>
+            </ul>
+          </div>
+          <div class="mini-box">
+            <h4>📱 เคล็ดลับเมื่ออยู่ในสวน</h4>
+            <ul class="mini-list">
+              <li><strong>จองเครื่องเล่นทันที:</strong> พอผ่านประตูเข้าไปให้สแกน QR Code ของ WeChat หน้างานเพื่อจองคิวสไลเดอร์น้ำแข็งยักษ์และชิงช้าสวรรค์ (เจ้าหน้าที่ตรงตู้จองช่วยลงทะเบียนด้วยพาสปอร์ตต่างชาติได้)</li>
+              <li><strong>จุดพักคลายหนาว:</strong> ข้างในมีศูนย์อาหารติดฮีตเตอร์ขายเครื่องดื่มร้อน KFC และเกี๊ยว หรือจะเก็บท้องกลับไปกินปิ้งย่างและสตูว์หม้อเหล็กในเมืองก็ได้</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-sky-50 border border-sky-200 rounded-2xl p-5 mb-6">
+          <h4 class="text-base font-bold text-gray-900 mb-1.5">🔥 ห้ามพลาดปาร์ตี้หิมะยามค่ำ (梦想大舞台)</h4>
+          <p class="text-sm font-semibold text-sky-800 mb-2.5">ราว 16:30–21:00 น. · ช่วงมันส์สุด 17:30–19:00 น. · มาก่อน 15–20 นาทีหากอยากอยู่หน้าเวที</p>
+          <p class="card-copy m-0"><strong>เวที Dream Stage (梦想大舞台)</strong> จะกลายเป็นปาร์ตี้แดนซ์กลางแจ้งขนาดมหึมา ผู้คนนับหมื่นกระโดด ร้องเพลง และเต้นไปพร้อมกันท่ามกลางอากาศ -20°C นำทีมโดยพิธีกรคนดังของสวนอย่าง “พี่จั่วโย่ว” (左右哥) พร้อมดีเจ เกมหน้าเวที และแขกรับเชิญเซอร์ไพรส์ กระโดดแค่ 5 นาทีก็หายหนาวเป็นปลิดทิ้ง</p>
+        </div>
+
+        <div class="fact-strip">
+          <div class="fact-card"><strong class="fact-k">🎫 ค่าเข้าชม · ซีซันที่ 28 (2026–2027)</strong>ผู้ใหญ่ ¥328 (~$45 USD) บัตรลดราคา ~¥240 เด็กสูงต่ำกว่า 1.2 ม. หรืออายุไม่เกิน 6 ปีเข้าฟรี</div>
+          <div class="fact-card"><strong class="fact-k">📅 ช่วงเวลาเปิดงาน</strong>เปิดกลาง ธ.ค. 2026 (บัตรพรีเซลใช้ได้ตั้งแต่ 24 ธ.ค. พิธีเปิดทางการ 5 ม.ค. 2027) ควรเลี่ยงปลาย ก.พ. เผื่ออากาศอุ่นเร็วแล้วต้องปิดก่อนกำหนด</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/harbin/songhua-river.png" alt="ครอบครัวเล่นห่วงยางหิมะต่อกันเป็นขบวนบนแม่น้ำซงฮวาที่กลายเป็นน้ำแข็งในฮาร์บิน" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">แม่น้ำซงฮวาที่เป็นน้ำแข็ง (松花江)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🎫 เดินลงไปเล่นฟรี</span>
+          <span class="pill pill-gray">🎠 เครื่องเล่น ¥20–100</span>
+          <span class="pill pill-gray">🌅 พระอาทิตย์ตก 15:15–16:15 น.</span>
+        </div>
+        <p class="card-copy m-0">เดินลงจากริมฝั่งแม่น้ำไม่กี่ก้าว คุณก็ไปยืนอยู่กลางแม่น้ำยักษ์ที่กลายเป็นน้ำแข็งแล้ว น้ำแข็งหนาเป็นเมตรจนกลายเป็นสนามเด็กเล่นกลางแจ้งขนาดใหญ่ ทั้งห่วงยางหิมะ จักรยานน้ำแข็ง รถม้าลากเลื่อน รวมถึงคุณลุงเจ้าถิ่นสุดแกร่งที่ใส่กางเกงว่ายน้ำกระโดดลงบ่อน้ำแข็งท่ามกลางเสียงเชียร์</p>
+        <div class="card-tip"><strong>💡 ช่วงเวลาที่เหมาะที่สุด:</strong> อยู่ติดปลายด้านเหนือของถนนจงยางเลย หากอยากดูคนว่ายน้ำฤดูหนาวให้มาช่วง<strong>สายแก่ๆ ถึงบ่ายต้นๆ</strong> หรือมาราว <strong>15:15–16:15 น.</strong> (~15:45 น. ปลาย ธ.ค. / ~16:15 น. กลาง ม.ค.) เพื่อดูพระอาทิตย์ตก อย่าลืมตกลงราคาเครื่องเล่นก่อนขึ้นทุกครั้ง</div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/harbin/saint-sophia.png" alt="โบสถ์เซนต์โซเฟียในฮาร์บินยามค่ำคืน มีหิมะปกคลุมบนยอดโดมหัวหอมสีเขียว" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">โบสถ์เซนต์โซเฟีย (圣索菲亚教堂)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🎫 ลานด้านนอกฟรี</span>
+          <span class="pill pill-gray">🖼 พิพิธภัณฑ์ด้านใน ¥20</span>
+          <span class="pill pill-gray">🌙 สวยสุดหลังฟ้ามืด</span>
+        </div>
+        <p class="card-copy m-0">เดินอยู่บนถนนจีนที่คึกคักอยู่ดีๆ พอเลี้ยวมาก็เจอกับโบสถ์รัสเซียอิฐแดงยอดโดมหัวหอมสีเขียวสมัยปี 1907 แนะนำให้มาช่วงพระอาทิตย์ตกหรือหลังฟ้ามืดตอนไฟสีอุ่นเปิดขึ้น ถ้ายิ่งมีหิมะตกด้วยจะสวยเหมือนฉากในหนังฤดูหนาว ไม่จำเป็นต้องซื้อตั๋วเข้าข้างในก็ได้ แค่เดินเล่นถ่ายรูปรอบลานก็ฟินสุดแล้ว</p>
+        <div class="card-tip"><strong>💡 ข้อมูลน่ารู้:</strong> พิพิธภัณฑ์ด้านในค่าเข้า ¥20 (ราว 08:30–21:00 น.) ฝั่งตรงข้ามถนนคือ <strong>Manhattan Plaza B1</strong> แวะหลบหนาวหรือซื้อชุดกันหนาวราคาถูกได้ง่ายมาก แถวลานจะมีคนถือ<strong>จิ้งจอกอาร์กติกสีขาวให้ถ่ายรูป (¥20–30)</strong> หากเห็นน้องดูเครียดหรือเหนื่อยแนะนำให้ข้ามไป</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/harbin/saint-sophia-cathedral-77064/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 เช็กตั๋วพิพิธภัณฑ์โบสถ์เซนต์โซเฟีย (¥20) →</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/harbin/central-street.webp" alt="ถนนจงยางในฮาร์บินช่วงทไวไลท์ พร้อมซุ้มไฟประดับและอาคารสไตล์ยุโรป" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">ถนนจงยาง (中央大街)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🍦 ไอศกรีมหม่าเตี๋ยเอ่อร์ ¥5</span>
+          <span class="pill pill-gray">🚶 เดินทะลุแม่น้ำได้เลย</span>
+          <span class="pill pill-gray">🌆 สวยสุดช่วงทไวไลท์</span>
+        </div>
+        <p class="card-copy m-0">ถนนคนเดินปูหินสุดคึกคักที่เรียงรายด้วยอาคารสไตล์ยุโรปเก่าแก่ ร้านเบเกอรี่รัสเซีย และของย่างข้างทาง กิจกรรมห้ามพลาดนั้นเรียบง่ายมาก ซื้อ<strong>ไอศกรีมแท่งหม่าเตี๋ยเอ่อร์ (Madieer) ราคา ¥5</strong> จากหน้าต่างร้านต้นตำรับแล้วมายืนกินกลางอากาศ -20°C มันไม่ละลายเลย หอมนมเข้มข้นมาก และภาพคนเป็นร้อยในเสื้อโค้ทตัวพองกำลังกินไอศกรีมกันอย่างมีความสุขกลางอากาศติดลบก็เป็นอะไรที่น่ารักและตลกดี</p>
+        <div class="card-tip"><strong>💡 เส้นทางเดินง่าย:</strong> เดินไปทางทิศเหนือตามถนนคนเดินระยะทาง 1.4 กม. จะไปโผล่ที่ริมแม่น้ำซงฮวาที่เป็นน้ำแข็งพอดี</div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-12">
+      <div class="spot-media">
+        <img src="/images/harbin/sun-island-snow-expo.webp" alt="ประติมากรรมหิมะสีขาวขนาดยักษ์ในงาน Sun Island Snow Sculpture Art Expo ที่ฮาร์บิน" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">งานแกะสลักหิมะเกาะพระอาทิตย์ (太阳岛雪博会)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🎫 ¥198 (บัตรลด ¥128)</span>
+          <span class="pill pill-gray">✈️ ~¥178 เมื่อโชว์บอร์ดดิ้งพาส</span>
+          <span class="pill pill-gray">⏱ ครึ่งวัน</span>
+        </div>
+        <p class="card-copy m-0">คุ้มค่าที่จะจัดคู่กับ Ice &amp; Snow World หากคุณมีเวลาวันที่สอง แทนที่จะเป็นไฟนีออนและเสียงเพลงดัง ที่นี่เต็มไปด้วยประติมากรรมหิมะสีขาวขนาดมหึมาที่แกะสลักละเอียดยิบตัดกับท้องฟ้าสีฟ้าสดใส บรรยากาศเงียบสงบกว่า เดินสบาย และถ่ายรูปกลางวันสวยมากเพราะหิมะช่วยสะท้อนแสงธรรมชาติให้หน้าใส</p>
+        <div class="card-tip"><strong>💡 คอมโบเที่ยวสะดวก:</strong> ไปช่วง <strong>09:00–09:30 น.</strong> ด้วยรถไฟใต้ดินสาย 2 (สถานี Sun Island) แล้วนั่งย้อน 2 สถานีกลับมากินมื้อเที่ยงร้อนๆ ที่ถนนจงยางก่อนไป Ice &amp; Snow World ตอนบ่าย</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-sun-island-scenic-spot-77060/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 จองตั๋วงานหิมะเกาะพระอาทิตย์ (¥198) →</a></p>
+      </div>
+    </div>
+
+    <h2 id="getting-around" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🚇 การเดินทาง &amp; แหล่งซื้อเสื้อกันหนาวราคาถูก</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚄</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">รถไฟความเร็วสูง</h3>
+        <ul class="transit-list">
+          <li><strong>เส้นทาง:</strong> Beijing Chaoyang (北京朝阳站) → ฮาร์บิน ใช้เวลา <strong>4.5–6 ชม.</strong> ชั้น 2 ราคา <strong>¥580–650 (~$80–90)</strong></li>
+          <li><strong>สถานีปลายทาง:</strong> เลือก <strong>สถานี Harbin (哈尔滨站)</strong> (ห่างถนนจงยาง ~10 นาที) หลีกเลี่ยง Harbin West (ห่าง ~25–30 นาที)</li>
+          <li><strong>การจอง:</strong> เปิดจองล่วงหน้า <strong>15 วัน</strong> ทาง 12306 และ <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="text-blue-600 hover:underline font-semibold" target="_blank" rel="nofollow sponsored noopener">Trip.com Trains</a> ช่วง ม.ค. ใช้ระบบรอคิว (候补) บน 12306 ได้ <a href="/th/transport/high-speed-rail/" class="text-blue-600 hover:underline">คู่มือรถไฟความเร็วสูง →</a></li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">✈️</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">สนามบิน (HRB) → ตัวเมือง</h3>
+        <ul class="transit-list">
+          <li><strong>ระยะทาง:</strong> 37 กม. ทางตะวันตกเฉียงใต้ของถนนจงยาง</li>
+          <li><strong>ถูกที่สุด:</strong> <strong>รถบัสสนามบินสาย 3 (机场大巴3号线)</strong> — <strong>¥20</strong> ออกทุก 20–30 นาที (~50–65 นาทีถึงถนนจงยางโดยตรง)</li>
+          <li><strong>เร็วที่สุด:</strong> เรียก <strong>DiDi</strong> ผ่าน <a href="/th/payment/setup-alipay/" class="text-blue-600 hover:underline">Alipay</a> (<strong>¥85–130</strong> ~45 นาที) ไม่ต้องสนใจคนเรียกแท็กซี่ผีในโถงขาเข้า</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚇</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">รถไฟใต้ดินสาย 2</h3>
+        <ul class="transit-list">
+          <li><strong>ไป Ice &amp; Snow World:</strong> นั่ง<strong>สาย 2 (地铁2号线)</strong> ลง<strong>สถานี Ice &amp; Snow World (冰雪大世界站)</strong> ทางออก 3 หรือ 4</li>
+          <li><strong>ทำไมต้องรถไฟใต้ดิน:</strong> เลี่ยงรถติดหนักบนสะพานช่วงเย็นที่แท็กซี่มักติดแหง็กได้สบายๆ</li>
+          <li><strong>สถานีสำคัญ:</strong> เชื่อมทั้ง<strong>เกาะพระอาทิตย์</strong>และ<strong>ถนนจงยาง</strong> รถเที่ยวสุดท้ายราว 22:30–23:00 น.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-white border border-gray-200 rounded-2xl p-5 mb-6 not-prose">
+      <h3 class="text-base font-bold text-gray-900 mb-2">🧥 วิธีแต่งตัวรับมืออุณหภูมิใน-นอกอาคารต่างกัน 45°C</h3>
+      <p class="text-sm text-gray-700 leading-relaxed">ฮีตเตอร์ในอาคารที่ฮาร์บินเปิดอุ่นมากถึง <strong>22–25°C</strong> จึงควรแต่งแบบ<strong>ถอดง่ายใส่สะดวกเป็นเลเยอร์</strong> เพราะถ้าเหงื่อออกในอาคารแล้วเดินออกไปเจอ -25°C จะหนาวสั่นทันที หลีกเลี่ยงกางเกงยีนส์ชั้นเดียว (ลมทะลุผ่านได้หมด) ให้ใส่ชุดลองจอน + เสื้อฟลีซหรือขนสัตว์ชั้นกลาง + เสื้อดาวน์กันลม กางเกงบุขนฟลีซ รองเท้าบูทลุยหิมะกันลื่น หมวกคลุมหู และถุงมือกันหนาว</p>
+    </div>
+
+    <div class="bg-sky-50 border border-sky-200 rounded-2xl p-6 mb-12 not-prose">
+      <h3 class="text-xl font-bold text-gray-900 mb-1">🧣 ซื้อชุดกันหนาว -25°C ราคาถูกเมื่อไปถึง</h3>
+      <p class="text-sm text-gray-600 mb-5">ไม่อยากแพ็กเสื้อโค้ทตัวใหญ่ใส่กระเป๋า? แวะหนึ่งในสามที่นี้เป็นที่แรกหลังเช็กอินโรงแรม คุณจะได้ชุดพร้อมลุย -25°C ก่อนออกเที่ยวกลางแจ้ง</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="bg-white rounded-xl p-4 border border-sky-200">
+          <h4 class="text-sm font-bold text-gray-900 mb-1">Manhattan Plaza B1</h4>
+          <p class="text-xs text-gray-500 mb-2">曼哈顿商厦B1层 · ตรงข้ามโบสถ์เซนต์โซเฟีย</p>
+          <p class="text-sm text-gray-700">ตัวเลือกที่เร็วที่สุดสำหรับทริปสั้น เสื้อดาวน์หนาๆ แจ็กเก็ตบุฟลีซ และกางเกงลุยหิมะราคาประมาณ <strong>¥100–300</strong></p>
+        </div>
+        <div class="bg-white rounded-xl p-4 border border-sky-200">
+          <h4 class="text-sm font-bold text-gray-900 mb-1">Toulong Commodity City</h4>
+          <p class="text-xs text-gray-500 mb-2">透笼国际商品城 · เดินจากถนนจงยางได้</p>
+          <p class="text-sm text-gray-700">ตลาดค้าส่งท้องถิ่นขนาดใหญ่ (ชั้น 1–2): หมวก ถุงมือทัชสกรีน ถุงเท้าขนสัตว์ แผ่นร้อน และเสื้อโค้ทราคาถูกสุดๆ ต่อรองอย่างสุภาพได้</p>
+        </div>
+        <div class="bg-white rounded-xl p-4 border border-sky-200">
+          <h4 class="text-sm font-bold text-gray-900 mb-1">Hongbo Plaza</h4>
+          <p class="text-xs text-gray-500 mb-2">红博广场 · ติดสถานีรถไฟฮาร์บิน</p>
+          <p class="text-sm text-gray-700">แหล่งช้อปยอดนิยมของคนท้องถิ่น เสื้อดาวน์และชุดกันหนาวคุณภาพทนทาน ใส่ได้จริงในชีวิตประจำวัน ราคาป้ายยุติธรรม</p>
+        </div>
+      </div>
+    </div>
+
+<h2 id="where-to-stay" class="text-3xl font-bold text-gray-900 mb-6 mt-12 sec-h2">🏨 ควรพักย่านไหนดี?</h2>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-5 not-prose stay-top card-hover">
+      <span class="badge-top">🏆 ย่านอันดับ 1 สำหรับคนมาครั้งแรก</span>
+      <h3 class="text-xl font-bold text-gray-900 mb-2">ย่านถนนจงยาง / โบสถ์เซนต์โซเฟีย (เขตเต้าหลี่)</h3>
+      <p class="card-copy m-0">ตัวเลือกอันดับหนึ่งแบบไม่ต้องคิดมาก เดินถึงถนนจงยาง แม่น้ำซงฮวา โบสถ์เซนต์โซเฟีย Manhattan Plaza B1 และขึ้นรถไฟใต้ดินสาย 2 ตรงไป Ice &amp; Snow World ได้สะดวก ช่วงพีคเดือนมกราคมราคาประมาณ <strong>¥250–600/คืน</strong> (ควรจองล่วงหน้า)</p>
+      <div class="mt-4">
+        <a href="https://www.trip.com/hotels/harbin-hotels-list-5/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🏨 เช็กโรงแรมฮาร์บินใกล้ถนนจงยาง →</a>
+        <span class="cta-note">เปรียบเทียบโรงแรมที่รับชาวต่างชาติและยกเลิกฟรีบน Trip.com</span>
+      </div>
+    </div>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-12 not-prose card-hover">
+      <h3 class="text-xl font-bold text-gray-900 mb-2">ใกล้ Ice &amp; Snow World (เขตซงเป่ย)</h3>
+      <p class="card-copy m-0">เหมาะเฉพาะคนที่อยากพักโรงแรมรีสอร์ตติดสวนน้ำแข็ง แต่ตอนกลางคืนเงียบและร้านอาหารน้อย นักท่องเที่ยวส่วนใหญ่จึงเลือกพักในเมืองแล้วนั่งรถไฟใต้ดินสาย 2 ข้ามแม่น้ำเอา</p>
+    </div>
+
+        <h2 id="what-to-eat" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🍜 มาที่นี่ต้องกินอะไร?</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/guo-bao-rou.webp" alt="หมูทอดกัวเปาโร่วกรอบเคลือบซอสเปรี้ยวหวานสีอำพัน" class="food-img-lg" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">หมูทอดกัวเปาโร่ว (锅包肉)</h3>
+          <p>เมนูซิกเนเจอร์ของฮาร์บินที่ใครกินก็ติดใจ สันในหมูหั่นบางเฉียบทอดจนกรอบแล้วคลุกซอสเปรี้ยวหวานสีอำพันเงาวับ แนะนำให้ไปลองที่ <strong>Lao Chu Jia (老厨家)</strong> ร้านเก่าแก่กว่าร้อยปีที่เป็นต้นตำรับ จานละ <strong>¥55–75</strong></p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/iron-pot-stew.webp" alt="สตูว์หม้อเหล็กห่าน มันฝรั่ง และแป้งข้าวโพดแผ่นอบขอบหม้อ" class="food-img-lg" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">สตูว์หม้อเหล็ก (铁锅炖)</h3>
+          <p>สุดยอดอาหารคลายหนาวในอากาศ -25°C เนื้อห่าน ไก่ หรือปลาแม่น้ำตุ๋นกับมันฝรั่ง วุ้นเส้น และแป้งข้าวโพดแผ่นสีทองที่แปะอบไว้รอบขอบหม้อเหล็กยักษ์เตาฟืนกลางโต๊ะ คนละ <strong>¥60–100</strong></p>
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/madieer-popsicle.webp" alt="ไอศกรีมแท่งหม่าเตี๋ยเอ่อร์ชูขึ้นบนถนนจงยางยามค่ำคืน" class="food-img-sm" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">ไอศกรีมหม่าเตี๋ยเอ่อร์ (马迭尔冰棍)</h3>
+          <p>ไอศกรีมแท่งนมวานิลลาสูตรปี 1906 ชื่อดังแห่งถนนจงยาง ยืนกินกลางอากาศติดลบได้แบบไม่ละลายเลย แวะซื้อที่หน้าต่างร้านต้นตำรับราคา <strong>¥5–10</strong></p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/harbin-red-sausage.webp" alt="ไส้กรอกแดงฮาร์บินหั่นชิ้นจัดเสิร์ฟบนจานลายคราม" class="food-img-sm" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">ไส้กรอกแดงฮาร์บิน (哈尔滨红肠)</h3>
+          <p>ไส้กรอกหมูรมควันกลิ่นกระเทียมสไตล์รัสเซีย มองหายี่ห้อ <strong>Qiulin Lidaosi (秋林里道斯)</strong> หรือ <strong>Shangwei (商委)</strong> ซื้อแบบอุ่นร้อนจากร้านข้างทางอร่อยมาก <strong>¥10–25</strong></p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/northeastern-bbq.webp" alt="เนื้อแกะเสียบไม้ย่างบนเตาถ่านสไตล์บาร์บีคิวตงเป่ย" class="food-img-sm" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">ปิ้งย่างตงเป่ย (东北烧烤)</h3>
+          <p>เนื้อแกะเสียบไม้ย่างเตาถ่านมื้อดึกคู่กับเบียร์ฮาร์บิน หรือหม้อไฟเนื้อแกะหม้อทองแดงเดือดๆ วิธีคลายหนาวที่ฟินที่สุดหลังออกจากสวนน้ำแข็ง</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-12">❓ คำถามที่พบบ่อย</h2>
+    <div class="mb-12 not-prose">
+      <details class="faq-item" open>
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">งาน Harbin Ice &amp; Snow World 2026–2027 เปิดวันไหน และค่าเข้าเท่าไร?</h3></summary>
+        <div class="faq-a">งาน Harbin Ice &amp; Snow World ครั้งที่ 28 ตั้งเป้าเปิดช่วงกลางเดือนธันวาคม 2026 (บัตรพรีเซลเริ่มใช้ได้ตั้งแต่วันที่ 24 ธันวาคม 2026) และเปิดยาวไปจนถึงกลาง-ปลายเดือนกุมภาพันธ์ 2027 โดยมีพิธีเปิดเทศกาลอย่างเป็นทางการของเมืองในวันที่ 5 มกราคม แนะนำให้เลี่ยงช่วงปลายเดือนกุมภาพันธ์สุดๆ เผื่ออากาศอุ่นขึ้นเร็วจนต้องปิดก่อนกำหนด บัตรผู้ใหญ่ราคาปกติ ¥328 (บัตรลดราคาประมาณ ¥240) ควรจองล่วงหน้าไม่กี่วันและพกพาสปอร์ตตัวจริงไปด้วย</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">ฮาร์บินหนาวแค่ไหน และจะรับมือกับอุณหภูมิ -25°C ยังไงดี?</h3></summary>
+        <div class="faq-a">เดือนมกราคมอากาศจะอยู่ที่ประมาณ -20 ถึง -25°C แต่เป็นความหนาวแบบแห้ง ไม่ได้หนาวชื้นเหมือนเมืองชายทะเล ควรแต่งตัวแบบหลายชั้นด้วยชุดลองจอน กางเกงบุขนฟลีซ และเสื้อดาวน์กันลม แปะแผ่นร้อนไว้ด้านหลังมือถือ (อากาศหนาวทำให้แบตหมดเร็วมาก) และแวะพักหลบหนาวในอาคารทุก 60–90 นาที</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">จำเป็นต้องซื้อเสื้อกันหนาวราคาแพงเตรียมไปก่อนบินไปฮาร์บินไหม?</h3></summary>
+        <div class="faq-a">ไม่จำเป็นเลย หากเดินทางมาจากประเทศเมืองร้อนหรือไม่อยากแบกเสื้อโค้ทตัวใหญ่ไป แหล่งขายส่งท้องถิ่นในฮาร์บิน โดยเฉพาะ Manhattan Plaza ชั้น B1 (ตรงข้ามโบสถ์เซนต์โซเฟีย), Toulong International Commodity City และ Hongbo Plaza มีเสื้อดาวน์อุ่นๆ รองเท้าลุยหิมะ หมวก และถุงมือขายในราคาถูกมากเมื่อไปถึง</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">วิธีเดินทางไปฮาร์บินและไปงาน Ice &amp; Snow World ที่ดีที่สุดคืออะไร?</h3></summary>
+        <div class="faq-a">สามารถนั่งรถไฟความเร็วสูงจากสถานี Beijing Chaoyang (4.5–6 ชั่วโมง) หรือบินตรงลงสนามบิน Harbin Taiping (HRB) ได้เลย เมื่ออยู่ในเมืองแล้วให้นั่งรถไฟใต้ดินสาย 2 ตรงไปลงสถานี Ice &amp; Snow World (ทางออก 3 หรือ 4) ซึ่งเร็วและแน่นอนกว่าการนั่งแท็กซี่ช่วงเย็นมาก</div>
+      </details>
+    </div>
+
+    <div class="checklist-box not-prose">
+      <h3 class="text-xl font-bold text-white m-0 mb-1">🧳 เช็กลิสต์จองก่อนเดินทาง (ล็อก 3 อย่างนี้ก่อนเลย)</h3>
+      <p class="text-sm text-gray-300 m-0 mb-4">เดือนมกราคมคือช่วงพีคสุดของหน้าหนาวฮาร์บิน การจอง 3 อย่างนี้ไว้ล่วงหน้าช่วยประหยัดเวลาและลดความวุ่นวายหน้างานได้หลายชั่วโมง</p>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">1. รถไฟความเร็วสูง ปักกิ่ง → ฮาร์บิน</strong><span class="block text-xs text-gray-300 mt-0.5">เปิดจองล่วงหน้า 15 วัน · เลือกสถานี Harbin (哈尔滨站)</span></div>
+        <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">เช็กรถไฟ →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">2. โรงแรมแถวถนนจงยาง / เขตเต้าหลี่ (2+ คืน)</strong><span class="block text-xs text-gray-300 mt-0.5">เดินเที่ยวสะดวก + ขึ้นรถไฟใต้ดินสาย 2 ได้โดยตรง</span></div>
+        <a href="https://www.trip.com/hotels/harbin-hotels-list-5/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">เทียบโรงแรม →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">3. บัตรเข้างาน Ice &amp; Snow World (¥328)</strong><span class="block text-xs text-gray-300 mt-0.5">จองล่วงหน้าไม่กี่วัน · พกพาสปอร์ตตัวจริงไปสแกนเข้าประตู</span></div>
+        <a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">จองตั๋ว →</a>
+      </div>
+    </div>
+
+<h2 id="sources" class="text-2xl font-bold text-gray-900 mb-4 mt-12">แหล่งอ้างอิง</h2>
+    <ol class="list-decimal pl-6 space-y-2 text-sm text-gray-600 mb-12">
+      <li><strong>เว็บไซต์ทางการ Harbin Ice &amp; Snow World</strong> — กำหนดการเปิดซีซันที่ 28 (2026–2027) ขนาดพื้นที่ และรายละเอียดบัตร ¥328: <a href="http://www.iceandsnowworld.com/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.iceandsnowworld.com/</a></li>
+      <li><strong>รัฐบาลเทศบาลเมืองฮาร์บิน / การท่องเที่ยวฮาร์บิน</strong> — ข้อมูลโบสถ์เซนต์โซเฟีย ถนนจงยาง งานหิมะเกาะพระอาทิตย์ และประกาศการเดินทางฤดูหนาว: <a href="https://www.harbin.gov.cn/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.harbin.gov.cn/</a></li>
+      <li><strong>การรถไฟแห่งประเทศจีน 12306</strong> — ตารางรถไฟความเร็วสูงปักกิ่งเฉาหยาง–ฮาร์บิน: <a href="https://www.12306.cn/en/index.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.12306.cn/en/index.html</a></li>
+    </ol>
+
+    <ConsultingCTA lang="th" />
+
+    <div class="not-prose mt-16"> <div class="border-t border-gray-100 pt-6 mt-8"> <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5 not-prose"> <div class="flex items-center justify-between gap-4 flex-wrap"> <h3 class="text-sm font-bold text-gray-900">📚 อ่านต่อ</h3> <div class="flex flex-wrap gap-2"> <a href="/th/cities/yabuli-beidahu-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">⛷️ เล่นสกีที่ยาปู้ลี่ &amp; เป่ยต้าหู <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/th/cities/hainan-visa-free/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏝️ คู่มือเที่ยวไห่หนาน <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/th/cities/beijing-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏛️ คู่มือเที่ยวปักกิ่ง <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> </div> </div> </div> </div> </div> </article>
+  <FAQPage items={faqs} />
+</Layout>

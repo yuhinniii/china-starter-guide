@@ -1,0 +1,402 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = '【2026–2027】ハルビン氷雪祭 完全旅行ガイド｜チケット・アクセス・2日間モデルコース';
+const description = '2026–2027年ハルビン冬旅ガイド：第28回氷雪大世界の開催日程、¥328チケット、地下鉄2号線アクセス、現地の格安防寒着モール、無理のない2日間プランを解説。';
+
+const faqs = [
+  {
+    question: "2026–2027年のハルビン氷雪大世界はいつ開園しますか？チケット料金はいくらですか？",
+    answer: "第28回ハルビン氷雪大世界は2026年12月中旬の開園を予定しており（前売りチケットは2026年12月24日から有効）、2027年2月中旬〜下旬まで開催されます。市の公式開幕式は1月5日です。暖冬による早期閉園を避けるため、2月末ギリギリは避けるのが無難です。大人通常チケットは¥328（割引約¥240）で、数日前の事前予約とパスポート原本の持参が必要です。"
+  },
+  {
+    question: "ハルビンの冬はどれくらい寒いですか？-25°Cはどう乗り切ればいいですか？",
+    answer: "1月の気温は-20°C〜-25°Cに達しますが、沿岸部のような湿った底冷えではなく乾燥した寒さです。機能性インナー、裏起毛パンツ、防風ダウンジャケットの重ね着を基本とし、スマホの背面に貼るカイロを付けてバッテリーの急減を防ぎ、60〜90分ごとに室内で暖を取る休憩を挟むのがコツです。"
+  },
+  {
+    question: "ハルビンへ行く前に高価な防寒着を買っておく必要がありますか？",
+    answer: "いいえ、必要ありません。暖かい地域から訪れる場合やかさばるコートを持ち歩きたくない場合は、到着後に現地の卸売モール——特に聖ソフィア大聖堂向かいのマンハッタン商厦B1（曼哈顿商厦B1层）、透籠国際商品城、紅博広場——で暖かいダウンジャケットやスノーブーツ、帽子、手袋を安く揃えられます。"
+  },
+  {
+    question: "ハルビンへの行き方と、氷雪大世界への一番便利なアクセス方法は？",
+    answer: "北京朝陽駅から高速鉄道（4.5〜6時間）を利用するか、ハルビン太平国際空港（HRB）へ空路で入ります。市内から氷雪大世界へは地下鉄2号線で氷雪大世界駅（3番または4番出口）へ直行するのがベストです。夕方の渋滞に巻き込まれるタクシーより圧倒的に速くて確実です。"
+  }
+];
+---
+
+<Layout title={title} description={description} lang="ja" type="Article" publishedDate="2026-12-15" modifiedDate="2026-12-15" ogImage="https://chinastarterhub.com/images/harbin/ice-snow-world.jpg">
+  <nav class="mb-8 not-prose"> <a href="/ja/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group"> <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path> </svg>
+都市ガイド一覧へ戻る
+</a> </nav> <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">🏙️ ハルビン</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">ハルビン旅行ガイド：氷の都と幻想的な氷雪ワンダーランド</h1>
+      <p class="text-xl text-gray-600 mb-6">2026–2027年ハルビン冬旅ガイド：第28回氷雪大世界の開催日程、¥328チケット、地下鉄2号線アクセス、現地の格安防寒着モール、無理のない2日間プランを解説。</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 最終更新：2026年12月</span>
+        <span>⏱️ 読了目安 6分</span>
+      </div>
+    </header>
+
+    <figure class="hero-fig not-prose">
+      <img src="/images/harbin/ice-snow-world.jpg" alt="日没後に色鮮やかにライトアップされたハルビン氷雪大世界の氷の城や塔と、その間を歩く観光客" />
+      <figcaption class="fig-cap">日没後の氷雪大世界——午後4時ごろに一斉点灯し、閉園まで幻想的に輝きます。</figcaption>
+    </figure>
+
+    <div class="qa-sky border-l-4 border-sky-500 rounded-r-2xl p-8 mb-8 not-prose">
+      <h2 class="text-2xl font-bold text-sky-800 mb-4">⚡ クイックまとめ</h2>
+      <p class="text-lg text-gray-700 leading-relaxed m-0"><strong>第28回ハルビン氷雪大世界</strong>（2026–2027年シーズン）は<strong>2026年12月中旬</strong>に開園し（前売り券は<strong>12月24日</strong>から利用可能、公式開幕式は<strong>2027年1月5日</strong>）、天候次第で2月中旬〜下旬まで開催されます。大人通常チケットは<strong>¥328（約45米ドル）</strong>で、パスポートでの事前予約が必須です。氷雪大世界、凍結した松花江、太陽島、中央大街を巡るなら<strong>2日間</strong>が目安。-25°C対応の防寒着は到着後に現地で安く買うのがおすすめです。</p>
+    </div>
+
+    <!-- High-intent quick booking strip -->
+    <div class="quick-book not-prose">
+      <a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div><span class="qb-title">🎫 氷雪大世界チケット</span><span class="qb-sub">¥328（約$45）· パスポート電子券</span></div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/hotels/harbin-hotels-list-5/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div><span class="qb-title">🏨 ハルビンのホテル</span><span class="qb-sub">中央大街 / 道里区 約$29〜</span></div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div><span class="qb-title">🚄 北京 → ハルビン高速鉄道</span><span class="qb-sub">4.5〜6時間 · 15日前から販売</span></div>
+        <span class="qb-arrow">→</span>
+      </a>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-6 mb-10 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 このガイドの目次</h3>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2">
+        <li><a href="#why-visit" class="text-blue-600 hover:underline">🏛️ なぜハルビンへ行くべき？</a></li>
+        <li><a href="#how-many-days" class="text-blue-600 hover:underline">📅 ハルビン観光は何日必要？</a></li>
+        <li><a href="#spots" class="text-blue-600 hover:underline">🎯 見逃せないおすすめスポット</a></li>
+        <li><a href="#getting-around" class="text-blue-600 hover:underline">🚇 アクセス・移動方法＆防寒着の現地調達</a></li>
+        <li><a href="#where-to-stay" class="text-blue-600 hover:underline">🏨 どのエリアに泊まるべき？</a></li>
+        <li><a href="#what-to-eat" class="text-blue-600 hover:underline">🍜 ハルビンで食べるべきグルメ</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ よくある質問</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="why-visit" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🏛️ なぜハルビンへ行くべき？</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">地球上でこれほどの規模の「冬の街」を造り上げる場所は他にありません。毎年12月、ハルビンでは凍りついた松花江から何十万トンもの透明な天然氷を切り出し、サッカー場175面分もの広大な敷地に輝く氷の都市を建設します。10階建ての高さの氷の城、巨大な観覧車、数百メートルもの氷の滑り台が立ち並び、2か月後にはすべて溶けて消えていく儚さも魅力です。</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">そして何より心を掴まれるのが、-25°Cの中でも街全体が驚くほど活気に満ちている点です。多くの寒冷地が静まり返る冬に、ハルビンでは街中がお祭り状態になります。数万人が屋外の雪上ダンスパーティーで一緒に踊り、家族連れが凍った川の真ん中でスノーチューブを楽しみ、地元の人々は溶ける心配のない極寒の中で¥5のバニラアイスキャンディーを平然とかじっています。</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">さらに1900年代のロシア風玉ねぎ屋根の聖堂、石畳の通り、湯気と活気にあふれた東北料理店で味わうサクサクの酢豚（鍋包肉）やアツアツの鉄鍋煮込みまで——しかも中国ならではのリーズナブルな物価で楽しめます。サンクトペテルブルクの異国情緒、極地アドベンチャー、巨大フェスが一度に味わえる唯一無二の冬旅です。</p>
+    <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-base leading-relaxed text-gray-800"><strong class="text-amber-800">正直なアドバイス：</strong>唯一のハードルは-25°Cの寒さと1月の混雑です。しっかり重ね着をし（または到着直後に現地の卸売モールで格安の防寒着を揃え）、スマホの背面にカイロを貼って、こまめに室内で暖を取れば、ここでの2日間は冬の中国旅行で最高のハイライトになります。</p>
+    </div>
+
+    <h2 id="how-many-days" class="text-3xl font-bold text-gray-900 mb-6 mt-12">📅 ハルビン観光は何日必要？</h2>
+    <p class="text-gray-600 italic mb-6">-25°Cの寒さと早い冬の日没（12月下旬は15:45頃、1月中旬は16:15頃）を考慮し、川の両岸で無駄な往復が出ないように組んだペース配分です。<strong>厚手の防寒着を持っていない場合</strong>は、ホテルにチェックインした直後にマンハッタン商厦B1、透籠、紅博広場のいずれかへ立ち寄り、完全装備を整えてから屋外観光に出かけましょう。</p>
+    <div class="trip-list not-prose mb-12">
+      <div class="trip-row">
+        <div class="trip-label"><strong>1日プラン</strong><span>弾丸強行</span></div>
+        <div class="trip-body">早朝スタート（9:00）：聖ソフィア大聖堂＋中央大街＆凍った松花江 → 温かい昼食＆ホテルで休憩 → 14:00〜14:30に地下鉄2号線で氷雪大世界へ移動し、夜のパーティーまで滞在 <em>（※夕暮れ時にライトアップされた聖ソフィア大聖堂は見逃すことになります）</em></div>
+      </div>
+      <div class="trip-row trip-rec">
+        <div class="trip-label"><strong>2日プラン</strong><span class="rec-badge">★ 一番おすすめ</span></div>
+        <div class="trip-body">
+          <p class="trip-p"><span class="day-tag day-tag-blue">1日目 · 南岸 / 道里区</span>中央大街を散策 → 凍った松花江の氷上で夕暮れまで遊ぶ（時期により15:15〜16:15頃）→ 中央大街周辺で温かい夕食 → 徒歩10分でライトアップされた夜の聖ソフィア大聖堂へ（21:00以降まで点灯）。</p>
+          <p class="trip-p"><span class="day-tag day-tag-gray">2日目 · 北岸 / 地下鉄2号線</span>9:00〜9:30頃に太陽島雪博会へ → 正午頃に2号線で2駅戻って中央大街で温かい昼食、スマホ充電＆カイロ交換 → 14:00〜14:30に再び2号線で氷雪大世界＆夜の雪上パーティーへ。</p>
+        </div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>3日プラン</strong><span>ゆったり満喫</span></div>
+        <div class="trip-body">2日プランに加えて <strong>3日目：</strong>午前は北岸の東北虎林園、午後は<strong>中華バロック歴史文化街区（中华巴洛克）</strong>で旧市街のローカルグルメを味わうか、東北名物の巨大温浴施設（洗浴中心）でじっくり温まります</div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>4〜5日プラン</strong><span>＋スキー満喫</span></div>
+        <div class="trip-body">ハルビンを2〜3日楽しんだ後、高速鉄道で<strong>亜布力（ヤブリ）</strong>へ移動して1〜2泊 <em>（亜布力の日帰り強行はおすすめしません。ドア・ツー・ドアの往復移動だけで約6時間かかり、リフトも16:00頃に終了します）</em></div>
+      </div>
+    </div>
+
+        <h2 id="spots" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎯 見逃せないおすすめスポット</h2>
+
+    <!-- Flagship card: Ice &amp; Snow World -->
+    <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden mb-6 not-prose">
+      <figure class="relative m-0">
+        <img src="/images/harbin/dream-stage.jpg" alt="ハルビン氷雪大世界の夢想大舞台前で、夜間の雪上パーティーに熱狂して踊る観客" class="img-band" loading="lazy" />
+        <figcaption class="fig-cap">日没後に園内で開催される夢想大舞台の雪上パーティー。</figcaption>
+      </figure>
+      <div class="p-6 md:p-8">
+        <div class="spot-head">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <span class="pill pill-sky">⭐ 最大のハイライト</span>
+              <span class="pill pill-gray">🎫 ¥328（約$45）</span>
+              <span class="pill pill-gray">🕔 11:00 – 21:30</span>
+              <span class="pill pill-gray">⏱ 半日 · 4〜5時間</span>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900">ハルビン氷雪大世界 (冰雪大世界)</h3>
+            <p class="text-sm text-gray-500 mt-1">数日前に要事前予約 · パスポート原本を持参 · 地下鉄2号線 3/4番出口直結</p>
+          </div>
+          <div class="flex-shrink-0">
+            <a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🛒 氷雪大世界のチケットを予約 →</a>
+            <span class="cta-note">1月の繁忙期は完売注意 · パスポート電子チケット</span>
+          </div>
+        </div>
+
+        <p class="card-copy mb-3">入園は<strong>14:00〜14:30頃</strong>がベストです。日没前の約1時間で透き通った氷の城を明るい光の中で眺めつつ、人気アトラクションの予約枠を確保できます。<strong>16:00頃</strong>に空が暗くなると園内全体が一斉にライトアップされ、10階建ての氷の塔がネオンのように輝き出します。</p>
+        <p class="card-copy mb-6">その圧倒的なスケールは写真では伝えきれず、足元に立つと非現実的な感動を覚えます。冷たい風を切りながら滑り降りる<strong>スーパーアイススライダー（超级冰滑梯）</strong>や、ライトアップされた園内を一望できる<strong>スノーフレーク観覧車（雪花摩天轮）</strong>は必見です。</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="mini-box">
+            <h4>⏱ 滞在時間の目安</h4>
+            <ul class="mini-list">
+              <li><strong>標準プラン（14:00〜14:30入園）：</strong>滞在<strong>4〜5時間</strong>（19:00〜19:30頃まで）。-25°Cで体力を消耗しすぎず、主要スポットをすべて回れます。</li>
+              <li><strong>早めに入園（13:00入園）：</strong>スーパーアイススライダーや屋内ショー<strong>「哈氷秀（哈冰秀）」</strong>を狙うなら早めに到着し、屋内で暖まりながら16:00の点灯を待つのがおすすめです。</li>
+            </ul>
+          </div>
+          <div class="mini-box">
+            <h4>📱 園内での攻略ポイント</h4>
+            <ul class="mini-list">
+              <li><strong>入園直後にアトラクション予約：</strong>入場後すぐに現地のWeChat QRコードをスキャンし、大滑り台と観覧車の予約枠を取得しましょう（外国パスポートの場合は予約キオスクのスタッフがサポートしてくれます）。</li>
+              <li><strong>室内でこまめに暖を取る：</strong>暖房完備のフードホールには温かい飲み物、KFC、餃子などがあります。軽食にとどめて、夕食は市内の焼肉や鉄鍋煮込みを楽しむのも手です。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-sky-50 border border-sky-200 rounded-2xl p-5 mb-6">
+          <h4 class="text-base font-bold text-gray-900 mb-1.5">🔥 夜の雪上パーティー「夢想大舞台（梦想大舞台）」は見逃せない</h4>
+          <p class="text-sm font-semibold text-sky-800 mb-2.5">おおむね16:30〜21:00 · 17:30〜19:00が最高潮 · 最前列狙いは15〜20分前に集合。</p>
+          <p class="card-copy m-0"><strong>夢想大舞台</strong>は夜になると巨大な屋外スノーレイヴ会場に早変わりします。人気司会者「左右哥（ズオヨウ兄貴）」の掛け声のもと、-20°Cの寒空で何万人もの人々がDJミュージックやゲーム、サプライズゲストとともにジャンプして歌い踊ります。5分も跳ねれば体の芯からポカポカになります。</p>
+        </div>
+
+        <div class="fact-strip">
+          <div class="fact-card"><strong class="fact-k">🎫 チケット · 第28回（2026–2027年）</strong>大人通常 ¥328（約45米ドル）、割引チケット約¥240、身長1.2m未満または6歳未満は無料。</div>
+          <div class="fact-card"><strong class="fact-k">📅 開催期間</strong>2026年12月中旬開園予定（前売り券は12月24日から有効、公式開幕式は2027年1月5日）。暖冬による早期閉園を避けるため2月下旬は避けましょう。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/harbin/songhua-river.png" alt="凍結したハルビン松花江の氷上で連結スノーチューブを楽しむ家族連れ" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">凍結した松花江 (松花江)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🎫 氷上散策は無料</span>
+          <span class="pill pill-gray">🎠 アクティビティ ¥20–100</span>
+          <span class="pill pill-gray">🌅 日没 15:15–16:15</span>
+        </div>
+        <p class="card-copy m-0">川岸からそのまま歩いて降りれば、そこは巨大な凍った川のど真ん中。厚さ1mにもなる氷上がまるごと屋外プレイグラウンドになり、スノーチューブ、氷上自転車、馬そりが楽しめます。氷をくり抜いたプールに水着姿で飛び込む地元の寒中水泳のおじいちゃんたちへの歓声も見どころです。</p>
+        <div class="card-tip"><strong>💡 ベストな時間帯：</strong>中央大街の北端からすぐアクセス可能。寒中水泳を見るなら<strong>午前遅め〜午後早め</strong>、夕日を見るなら<strong>15:15〜16:15頃</strong>（12月下旬は15:45頃、1月中旬は16:15頃）が狙い目。アクティビティは乗る前に必ず料金を確認しましょう。</div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/harbin/saint-sophia.png" alt="緑色の玉ねぎ屋根に雪を戴き、夜のライトアップに浮かび上がるハルビン聖ソフィア大聖堂" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">聖ソフィア大聖堂 (圣索菲亚教堂)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🎫 広場は無料</span>
+          <span class="pill pill-gray">🖼 館内博物館 ¥20</span>
+          <span class="pill pill-gray">🌙 夜のライトアップが絶景</span>
+        </div>
+        <p class="card-copy m-0">にぎやかな中国の大通りを歩いていたかと思えば、次の瞬間には1907年建造の赤レンガと緑の玉ねぎ屋根が美しいロシア正教会が現れます。夕暮れから夜にかけて暖かい光が灯る時間帯が最高で、雪が舞っていればまるで冬映画のワンシーン。中に入らなくても、広場で眺めるだけで十分満喫できます。</p>
+        <div class="card-tip"><strong>💡 知っておくと便利：</strong>館内（建築芸術館）は¥20（約8:30〜21:00）。向かいには<strong>マンハッタン商厦B1</strong>があり、暖を取ったり格安防寒着を買ったりするのに便利です。広場周辺では<strong>白キツネとの記念撮影（¥20〜30）</strong>の客引きもいますが、動物が疲れていそうなら見送りましょう。</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/harbin/saint-sophia-cathedral-77064/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 聖ソフィア大聖堂の館内チケットを見る（¥20）→</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/harbin/central-street.webp" alt="ブルーアワーにライトアップされたアーチとヨーロッパ風建築が並ぶハルビン中央大街" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">中央大街 (中央大街)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🍦 ¥5 馬迭爾アイス</span>
+          <span class="pill pill-gray">🚶 突き当たりが松花江</span>
+          <span class="pill pill-gray">🌆 ブルーアワーが美しい</span>
+        </div>
+        <p class="card-copy m-0">歴史あるヨーロッパ風建築、ロシア風ベーカリー、焼き串屋台が並ぶ活気ある石畳の歩行者天国です。ここでの定番体験はシンプル——老舗窓口で<strong>¥5の馬迭爾（マディエル）アイスキャンディー</strong>を買い、-20°Cの屋外でそのまま食べること。全く溶けずに濃厚なミルク味が楽しめ、厚手のダウンを着込んだ大勢の人が極寒の中で嬉しそうにアイスをかじる光景は思わず笑ってしまうほどユニークです。</p>
+        <div class="card-tip"><strong>💡 おすすめルート：</strong>全長1.4kmの歩行者天国を北へまっすぐ歩くだけで、そのまま凍結した松花江の川岸に出られます。</div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-12">
+      <div class="spot-media">
+        <img src="/images/harbin/sun-island-snow-expo.webp" alt="ハルビン太陽島雪彫芸術博覧会の青空に映える巨大な純白の雪像" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">太陽島雪彫芸術博覧会 (太阳岛雪博会)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🎫 ¥198（割引 ¥128）</span>
+          <span class="pill pill-gray">✈️ 搭乗券提示で約¥178</span>
+          <span class="pill pill-gray">⏱ 半日</span>
+        </div>
+        <p class="card-copy m-0">2日間の日程があるなら、氷雪大世界とセットでぜひ訪れたいスポットです。ネオンや大音量の音楽の代わりに、澄み渡る青空の下に繊細で巨大な純白の雪像が並びます。落ち着いた雰囲気で歩きやすく、雪が自然なレフ板になるため日中の写真撮影にもぴったりです。</p>
+        <div class="card-tip"><strong>💡 スムーズな回り方：</strong><strong>9:00〜9:30頃</strong>に地下鉄2号線（太陽島駅）で訪問し、昼は2駅戻って中央大街で温かいランチを食べてから、午後の氷雪大世界へ向かうのが鉄板です。</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-sun-island-scenic-spot-77060/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 太陽島雪博会のチケットを予約（¥198）→</a></p>
+      </div>
+    </div>
+
+    <h2 id="getting-around" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🚇 アクセス・移動方法＆防寒着の現地調達</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚄</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">高速鉄道</h3>
+        <ul class="transit-list">
+          <li><strong>所要時間：</strong>北京朝陽駅（北京朝阳站）→ ハルビン間は<strong>4.5〜6時間</strong>、二等席<strong>¥580〜650（約$80〜90）</strong>。日本のパスポート原本を自動改札機にかざすだけで乗車できます。</li>
+          <li><strong>到着駅の選び方：</strong>中心部へ約10分の<strong>ハルビン駅（哈尔滨站）</strong>を選ぶのがおすすめ（ハルビン西駅は市内まで約25〜30分）。</li>
+          <li><strong>予約：</strong>12306および<a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="text-blue-600 hover:underline font-semibold" target="_blank" rel="nofollow sponsored noopener">Trip.com鉄道</a>で<strong>15日前</strong>から発売。1月は12306のキャンセル待ち（候补）も活用しましょう。<a href="/ja/transport/high-speed-rail/" class="text-blue-600 hover:underline">高速鉄道ガイド →</a></li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">✈️</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">空港（HRB）→ 市内中心部</h3>
+        <ul class="transit-list">
+          <li><strong>距離：</strong>中央大街の南西約37km。</li>
+          <li><strong>最安ルート：</strong><strong>空港バス3号線（机场大巴3号线）</strong>——<strong>¥20</strong>、20〜30分間隔で中央大街まで直行（約50〜65分）。</li>
+          <li><strong>最速ルート：</strong>日本のVisa・JCBカードを紐づけた<a href="/ja/payment/setup-alipay/" class="text-blue-600 hover:underline">Alipay</a>経由で<strong>DiDi</strong>を配車（<strong>¥85〜130</strong>、約45分）。到着ロビー内の白タク客引きは無視しましょう。</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚇</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">地下鉄2号線</h3>
+        <ul class="transit-list">
+          <li><strong>氷雪大世界へ：</strong><strong>地下鉄2号線（地铁2号线）</strong>で<strong>氷雪大世界駅（冰雪大世界站）</strong>下車、3番または4番出口。日本のSuica感覚でAlipayの交通QRコードをかざして乗車できます。</li>
+          <li><strong>地下鉄が最強な理由：</strong>夕方にタクシーが動かなくなる橋の大渋滞を完全に回避できます。</li>
+          <li><strong>主要駅：</strong><strong>太陽島</strong>や<strong>中央大街</strong>も一本で接続。終電は22:30〜23:00頃です。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-white border border-gray-200 rounded-2xl p-5 mb-6 not-prose">
+      <h3 class="text-base font-bold text-gray-900 mb-2">🧥 室内外の気温差45°Cを乗り切る服装術</h3>
+      <p class="text-sm text-gray-700 leading-relaxed">ハルビンの室内暖房は<strong>22〜25°C</strong>と非常に暖かいため、<strong>脱ぎ着しやすい重ね着</strong>が鉄則です。室内で汗をかいたまま-25°Cの屋外に出ると一気に体が冷え切ります。1枚だけのジーンズは風が突き抜けるのでNG。機能性インナー＋フリースやウールの中間着＋防風ダウンコート、裏起毛パンツ、滑り止め付きスノーブーツ、耳まで覆う帽子、防寒手袋を用意しましょう。</p>
+    </div>
+
+    <div class="bg-sky-50 border border-sky-200 rounded-2xl p-6 mb-12 not-prose">
+      <h3 class="text-xl font-bold text-gray-900 mb-1">🧣 到着後に-25°C防寒着を安く調達するなら</h3>
+      <p class="text-sm text-gray-600 mb-5">かさばる冬服を日本から持参したくない方は、ホテルチェックイン直後に以下のモールへ立ち寄れば、観光前に格安でフル装備が揃います。</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="bg-white rounded-xl p-4 border border-sky-200">
+          <h4 class="text-sm font-bold text-gray-900 mb-1">マンハッタン商厦 B1</h4>
+          <p class="text-xs text-gray-500 mb-2">曼哈顿商厦B1层 · 聖ソフィア大聖堂の向かい</p>
+          <p class="text-sm text-gray-700">短期滞在で最も時短になる定番スポット。厚手のダウンや裏起毛アウター、スノーパンツがおおよそ<strong>¥100〜300</strong>で手に入ります。</p>
+        </div>
+        <div class="bg-white rounded-xl p-4 border border-sky-200">
+          <h4 class="text-sm font-bold text-gray-900 mb-1">透籠国際商品城</h4>
+          <p class="text-xs text-gray-500 mb-2">透笼国际商品城 · 中央大街から徒歩圏内</p>
+          <p class="text-sm text-gray-700">巨大なローカル卸売市場（1〜2階）。帽子、スマホ対応手袋、ウール靴下、カイロ、アウターが破格で揃います。丁寧に値段交渉してみましょう。</p>
+        </div>
+        <div class="bg-white rounded-xl p-4 border border-sky-200">
+          <h4 class="text-sm font-bold text-gray-900 mb-1">紅博広場</h4>
+          <p class="text-xs text-gray-500 mb-2">红博广场 · ハルビン駅すぐ隣</p>
+          <p class="text-sm text-gray-700">地元市民に長年親しまれるショッピングモール。普段使いにも耐えるしっかりした品質のダウンや冬服が明朗価格で選べます。</p>
+        </div>
+      </div>
+    </div>
+
+<h2 id="where-to-stay" class="text-3xl font-bold text-gray-900 mb-6 mt-12 sec-h2">🏨 どのエリアに泊まるべき？</h2>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-5 not-prose stay-top card-hover">
+      <span class="badge-top">🏆 初めてのハルビンNo.1エリア</span>
+      <h3 class="text-xl font-bold text-gray-900 mb-2">中央大街 / 聖ソフィア大聖堂エリア（道里区）</h3>
+      <p class="card-copy m-0">間違いなく一番おすすめの拠点です。中央大街、凍った松花江、聖ソフィア大聖堂、マンハッタン商厦B1がすべて徒歩圏内で、氷雪大世界へ直通の地下鉄2号線もすぐ。1月のピーク期は<strong>1泊¥250〜600</strong>が目安です（早めの予約を）。</p>
+      <div class="mt-4">
+        <a href="https://www.trip.com/hotels/harbin-hotels-list-5/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🏨 中央大街周辺のホテルをチェック →</a>
+        <span class="cta-note">Trip.comで外国人宿泊可・無料キャンセル対応ホテルを比較</span>
+      </div>
+    </div>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-12 not-prose card-hover">
+      <h3 class="text-xl font-bold text-gray-900 mb-2">氷雪大世界周辺（松北区）</h3>
+      <p class="card-copy m-0">パークすぐ近くのリゾートホテルに泊まりたい場合のみ便利ですが、夜は静かで飲食店も少なめです。多くの旅行者は中心部に泊まり、地下鉄2号線で川を渡る方が快適に過ごせます。</p>
+    </div>
+
+        <h2 id="what-to-eat" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🍜 ハルビンで食べるべきグルメ</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/guo-bao-rou.webp" alt="琥珀色の甘酢あんをまとったカリカリのハルビン名物・鍋包肉" class="food-img-lg" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">鍋包肉 (锅包肉)</h3>
+          <p>ハルビンを代表する看板料理で、誰もが虜になる美味しさ。薄切りの豚ヒレ肉をカリッと揚げ、艶やかな琥珀色の甘酢あんを絡めています。発祥の店として知られる老舗<strong>老厨家</strong>がおすすめ。1皿<strong>¥55〜75</strong>。</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/iron-pot-stew.webp" alt="ガチョウ肉やじゃがいもを煮込み、鍋肌にトウモロコシパンを貼り付けた東北鉄鍋炖" class="food-img-lg" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">鉄鍋炖 (铁锅炖)</h3>
+          <p>-25°Cの夜に染み渡る究極のあったか料理。テーブルに埋め込まれた巨大な薪火の鉄鍋で、ガチョウ肉や鶏肉、川魚をじゃがいもや春雨と煮込み、鍋の縁にトウモロコシ粉のパンを貼り付けて焼き上げます。1人<strong>¥60〜100</strong>。</p>
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/madieer-popsicle.webp" alt="夜の中央大街で掲げた馬迭爾アイスキャンディー" class="food-img-sm" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">馬迭爾アイス (马迭尔冰棍)</h3>
+          <p>1906年創業、中央大街名物の濃厚バニラミルクアイス。氷点下の屋外なら全く溶けません。元祖の販売窓口でぜひ1本、<strong>¥5〜10</strong>。</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/harbin-red-sausage.webp" alt="青白い絵皿に盛り付けられたスライス済みのハルビン紅腸" class="food-img-sm" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">ハルビン紅腸 (哈尔滨红肠)</h3>
+          <p>ロシアの影響を受けた燻製＆ガーリック香るポークソーセージ。<strong>秋林里道斯</strong>や<strong>商委</strong>が定番で、屋台で温かいまま食べるのが絶品です。<strong>¥10〜25</strong>。</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/northeastern-bbq.webp" alt="炭火の炎の上で焼き上げられる東北バーベキューの羊肉串" class="food-img-sm" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">東北バーベキュー (东北烧烤)</h3>
+          <p>炭火焼きの羊肉串と地元のハルビンビール、あるいは湯気立つ銅鍋の羊肉しゃぶしゃぶは、氷雪大世界から戻って体を解凍する最高のご褒美です。</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-12">❓ よくある質問</h2>
+    <div class="mb-12 not-prose">
+      <details class="faq-item" open>
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">2026–2027年のハルビン氷雪大世界はいつ開園しますか？チケット料金はいくらですか？</h3></summary>
+        <div class="faq-a">第28回ハルビン氷雪大世界は2026年12月中旬の開園を予定しており（前売りチケットは2026年12月24日から有効）、2027年2月中旬〜下旬まで開催されます。市の公式開幕式は1月5日です。暖冬による早期閉園を避けるため、2月末ギリギリは避けるのが無難です。大人通常チケットは¥328（割引約¥240）で、数日前の事前予約とパスポート原本の持参が必要です。</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">ハルビンの冬はどれくらい寒いですか？-25°Cはどう乗り切ればいいですか？</h3></summary>
+        <div class="faq-a">1月の気温は-20°C〜-25°Cに達しますが、沿岸部のような湿った底冷えではなく乾燥した寒さです。機能性インナー、裏起毛パンツ、防風ダウンジャケットの重ね着を基本とし、スマホの背面に貼るカイロを付けてバッテリーの急減を防ぎ、60〜90分ごとに室内で暖を取る休憩を挟むのがコツです。</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">ハルビンへ行く前に高価な防寒着を買っておく必要がありますか？</h3></summary>
+        <div class="faq-a">いいえ、必要ありません。暖かい地域から訪れる場合やかさばるコートを持ち歩きたくない場合は、到着後に現地の卸売モール——特に聖ソフィア大聖堂向かいのマンハッタン商厦B1（曼哈顿商厦B1层）、透籠国際商品城、紅博広場——で暖かいダウンジャケットやスノーブーツ、帽子、手袋を安く揃えられます。</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">ハルビンへの行き方と、氷雪大世界への一番便利なアクセス方法は？</h3></summary>
+        <div class="faq-a">北京朝陽駅から高速鉄道（4.5〜6時間）を利用するか、ハルビン太平国際空港（HRB）へ空路で入ります。市内から氷雪大世界へは地下鉄2号線で氷雪大世界駅（3番または4番出口）へ直行するのがベストです。夕方の渋滞に巻き込まれるタクシーより圧倒的に速くて確実です。</div>
+      </details>
+    </div>
+
+    <div class="checklist-box not-prose">
+      <h3 class="text-xl font-bold text-white m-0 mb-1">🧳 出発前の予約チェックリスト（まずこの3つを確保）</h3>
+      <p class="text-sm text-gray-300 m-0 mb-4">1月はハルビン冬の最繁忙期です。この3つを早めに押さえておけば、現地での手間と待ち時間を大幅に減らせます。</p>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">1. 北京 → ハルビン高速鉄道</strong><span class="block text-xs text-gray-300 mt-0.5">15日前から販売 · ハルビン駅（哈尔滨站）着が便利</span></div>
+        <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">列車を検索 →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">2. 中央大街 / 道里区のホテル（2泊以上）</strong><span class="block text-xs text-gray-300 mt-0.5">主要スポット徒歩圏＋地下鉄2号線直結</span></div>
+        <a href="https://www.trip.com/hotels/harbin-hotels-list-5/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">ホテルを比較 →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">3. 氷雪大世界 入場チケット（¥328）</strong><span class="block text-xs text-gray-300 mt-0.5">数日前に予約 · 入場ゲートでパスポート原本提示</span></div>
+        <a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">チケット予約 →</a>
+      </div>
+    </div>
+
+<h2 id="sources" class="text-2xl font-bold text-gray-900 mb-4 mt-12">参考情報・出典</h2>
+    <ol class="list-decimal pl-6 space-y-2 text-sm text-gray-600 mb-12">
+      <li><strong>ハルビン氷雪大世界 公式サイト</strong> — 第28回（2026–2027年）開園スケジュール、園内規模、¥328チケット詳細：<a href="http://www.iceandsnowworld.com/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.iceandsnowworld.com/</a></li>
+      <li><strong>ハルビン市人民政府 / 観光局</strong> — 聖ソフィア大聖堂、中央大街、太陽島雪博会および冬季交通案内：<a href="https://www.harbin.gov.cn/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.harbin.gov.cn/</a></li>
+      <li><strong>中国鉄路 12306</strong> — 北京朝陽〜ハルビン間 高速鉄道時刻表：<a href="https://www.12306.cn/en/index.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.12306.cn/en/index.html</a></li>
+    </ol>
+
+    <ConsultingCTA lang="ja" />
+
+    <div class="not-prose mt-16"> <div class="border-t border-gray-100 pt-6 mt-8"> <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5 not-prose"> <div class="flex items-center justify-between gap-4 flex-wrap"> <h3 class="text-sm font-bold text-gray-900">📚 あわせて読みたい</h3> <div class="flex flex-wrap gap-2"> <a href="/ja/cities/yabuli-beidahu-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">⛷️ 亜布力＆北大湖スキーガイド <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/ja/cities/hainan-visa-free/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏝️ 海南島旅行ガイド <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/ja/cities/beijing-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏛️ 北京旅行ガイド <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> </div> </div> </div> </div> </div> </article>
+  <FAQPage items={faqs} />
+</Layout>

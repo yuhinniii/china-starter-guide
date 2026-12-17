@@ -1,0 +1,349 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = "Yabuli & Beidahu Ski Guide (2026–2027): China's Best Skiing";
+const description = 'Compare Yabuli vs. Beidahu for skiing in China: high-speed train access from Harbin, snow quality, lift passes, gear rental, and the best months to ski.';
+
+const faqs = [
+  {
+    question: "When is China's ski season at Yabuli and Beidahu?",
+    answer: "Early December to mid-March. January has the deepest snow and biggest holiday crowds; mid-to-late February (after Chinese New Year) is usually the sweet spot for sunny skies, solid snow, and shorter lift lines."
+  },
+  {
+    question: "Should I choose Yabuli or Beidahu?",
+    answer: "Choose Yabuli if you are pairing skiing with Harbin's Ice & Snow World and want the easiest high-speed rail connection (~1–1.5 hours). Choose Beidahu if snow quality, steeper terrain, and a newer ski-in/ski-out village matter more than sightseeing in Harbin."
+  },
+  {
+    question: "Is skiing in China worth adding to a winter trip?",
+    answer: "Yes — especially if you are already visiting Harbin for the Ice Festival or traveling in Asia during winter. For roughly ¥350–650 (~$48–90 USD) a day with lift pass and full rental gear included, you get crisp cold-smoke snow, upgraded 2025 Asian Winter Games facilities, and an easy 1-hour bullet-train add-on from Harbin at a fraction of Hokkaido or Alpine prices."
+  },
+  {
+    question: "How do I get from Harbin to Yabuli?",
+    answer: "Take a high-speed train from Harbin Station or Harbin West Station to Yabuli West Station (1h05m–1h20m), then hop on the connecting shuttle or taxi (20–25 minutes) to the slopes. Direct winter shuttles also run from Harbin Taiping Airport."
+  }
+];
+---
+
+<Layout title={title} description={description} lang="en" type="Article" publishedDate="2026-12-15" modifiedDate="2026-12-15" ogImage="https://chinastarterhub.com/images/yabuli/yabuli-hero.jpg">
+  <nav class="mb-8 not-prose"> <a href="/en/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group"> <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path> </svg>
+Back to City Guides
+</a> </nav> <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">⛷️ Cities &amp; Nature</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">Yabuli &amp; Beidahu Ski Guide: The Powder of Northeast China</h1>
+      <p class="text-xl text-gray-600 mb-6">Compare Yabuli vs. Beidahu for skiing in China: high-speed train access from Harbin, snow quality, lift passes, gear rental, and the best months to ski.</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 Last updated: December 2026</span>
+        <span>⏱️ 5 min read</span>
+      </div>
+    </header>
+
+    <figure class="hero-fig not-prose">
+      <img src="/images/yabuli/yabuli-hero.jpg" alt="Blue gondola cabins rising above snow-covered peaks at Yabuli Ski Resort under a clear winter sky" />
+      <figcaption class="fig-cap">Yabuli's gondola climbing above the tree line — 40+ runs spread across peaks up to 1,374 m.</figcaption>
+    </figure>
+
+    <div class="qa-sky border-l-4 border-sky-500 rounded-r-2xl p-8 mb-8 not-prose">
+      <h2 class="text-2xl font-bold text-sky-800 mb-4">⚡ Quick Answer</h2>
+      <p class="text-lg text-gray-700 leading-relaxed m-0">China's top two ski resorts sit in the northeast: <strong>Yabuli (亚布力)</strong> in Heilongjiang for long groomed cruisers (~1–1.5 h by bullet train from Harbin), and <strong>Beidahu (北大湖)</strong> in Jilin for deeper powder and ski-in/ski-out hotels (~1.5–2 h from Changchun/Jilin). Expect <strong>¥350–650 (~$48–90 USD)</strong> per day for a lift pass plus gear rental from <strong>early December to mid-March</strong>.</p>
+    </div>
+
+    <!-- High-intent quick booking strip -->
+    <div class="quick-book not-prose">
+      <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">⛷️ Yabuli Ski Passes</span>
+<span class="qb-sub">¥350–600 · Lift pass + gear</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">🏨 Yabuli Ski Hotels</span>
+<span class="qb-sub">Resort base &amp; Shangzhi · from ~$21</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+      <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div>
+<span class="qb-title">🚄 Harbin → Yabuli Rail</span>
+<span class="qb-sub">1h05–1h20 · ¥80–110 · opens 15d ahead</span>
+</div>
+        <span class="qb-arrow">→</span>
+      </a>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-6 mb-10 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 In This Guide</h3>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2">
+        <li><a href="#why-visit" class="text-blue-600 hover:underline">🎿 Why Ski in China?</a></li>
+        <li><a href="#how-many-days" class="text-blue-600 hover:underline">📅 How Many Days Do You Need?</a></li>
+        <li><a href="#spots" class="text-blue-600 hover:underline">🎯 Which spots are worth your time?</a></li>
+        <li><a href="#getting-around" class="text-blue-600 hover:underline">🚄 How Do You Get Around?</a></li>
+        <li><a href="#where-to-stay" class="text-blue-600 hover:underline">🏨 Which area should you stay in?</a></li>
+        <li><a href="#what-to-eat" class="text-blue-600 hover:underline">🍜 What should you eat here?</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ Frequently Asked Questions</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="why-visit" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎿 Why Ski in China?</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">Northeast China is one of Asia's best-value ski trips. You get crisp cold-smoke snow, real vertical plunging through white birch and pine forests, and high-speed gondolas freshly upgraded for the <strong>2025 Asian Winter Games</strong> — all at a price where a full lift pass plus skis, boots, and helmet costs roughly what a lift ticket alone runs in Hokkaido or the Alps.</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">Pairing two or three days on the slopes with Harbin's Ice &amp; Snow World turns a winter trip into an easy, high-energy combo. You spend the morning carving long runs under bright blue skies and thaw out at night over bubbling charcoal copper-pot lamb hotpot and handmade dumplings for under ¥100 (~$14 USD) a head.</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">If you live in East Asia, Southeast Asia, or Australia (or are already visiting northern China in winter), both mountains deliver way more fun than most travelers expect.</p>
+    <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-base leading-relaxed text-gray-800"><strong class="text-amber-800">The honest version:</strong> The skiing is genuine, but the base atmosphere and crowd timing are the catch. Yabuli's base feels more like a spread-out strip of resort hotels than a walkable Alpine village, and weekend or Chinese New Year lift lines get long. Go midweek in January or February (after Chinese New Year), and pick Beidahu if you want a tighter ski-in/ski-out village feel.</p>
+    </div>
+
+    <h2 id="how-many-days" class="text-3xl font-bold text-gray-900 mb-6 mt-12">📅 How Many Days Do You Need at Yabuli &amp; Beidahu?</h2>
+    <p class="text-gray-600 italic mb-6">Paced for short winter days (lifts typically close around <strong>4:00 PM</strong>) and realistic station-to-slope transfers.</p>
+    <div class="trip-list not-prose mb-12">
+      <div class="trip-row">
+        <div class="trip-label"><strong>1-Day Trip</strong><span>tight rush</span></div>
+        <div class="trip-body">Early bullet train from Harbin to Yabuli West (~1h15m) + 25 min transfer → ski 10:30 AM–3:30 PM with a quick slope lunch → evening train back <em>(tiring with ~4–5 h total door-to-door transit; an overnight is much better)</em></div>
+      </div>
+      <div class="trip-row trip-rec">
+        <div class="trip-label"><strong>2–3-Day Trip</strong><span class="rec-badge">★ Recommended</span></div>
+        <div class="trip-body">
+          <p class="trip-p"><span class="day-tag day-tag-blue">Day 1 · Arrive &amp; warm up</span>Morning rail/shuttle arrival, check in, pick up rentals, afternoon warm-up laps + hotpot dinner.</p>
+          <p class="trip-p"><span class="day-tag day-tag-blue">Day 2 · Full day on the mountain</span>First chair at 8:30 AM, full day on upper-mountain runs with a midday dumpling warm-up.</p>
+          <p class="trip-p"><span class="day-tag day-tag-gray">Day 3 · Optional</span>Morning laps before the afternoon train back.</p>
+        </div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>4–5-Day Trip</strong><span>+ Harbin or both resorts</span></div>
+        <div class="trip-body">Spend 2 days at <strong>Harbin Ice &amp; Snow World</strong>, then ride the bullet train to <strong>Yabuli</strong> for 2–3 ski days — or split 4–5 days between <strong>Yabuli</strong> and <strong>Beidahu</strong> via Harbin/Changchun rail links</div>
+      </div>
+    </div>
+
+    <h2 id="spots" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎯 Which spots are worth your time?</h2>
+
+    <!-- Flagship card: Yabuli Ski Resort -->
+    <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden mb-6 not-prose">
+      <figure class="relative m-0">
+        <img src="/images/yabuli/yabuli-slopes.jpg" alt="Skiers carving down a wide groomed cruiser lined with snow-covered birch trees at Yabuli Ski Resort" class="img-band" loading="lazy" />
+        <figcaption class="fig-cap">Groomed cruisers at Yabuli — wide, forgiving runs through snow-laden birch forest.</figcaption>
+      </figure>
+      <div class="p-6 md:p-8">
+        <div class="spot-head">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <span class="pill pill-sky">⭐ China's largest ski area</span>
+              <span class="pill pill-gray">🎫 ¥350–600 lift + gear</span>
+              <span class="pill pill-gray">🕗 8:30 AM – 4:00 PM</span>
+              <span class="pill pill-gray">⏱ 1–2 full days</span>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900">Yabuli Ski Resort (亚布力滑雪场)</h3>
+            <p class="text-sm text-gray-500 mt-1">Hosted the 1996 &amp; 2025 Asian Winter Games · 40+ runs up to 1,374 m · Sun Mountain &amp; New Yabuli share linked passes</p>
+          </div>
+          <div class="flex-shrink-0">
+            <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🛒 Book Yabuli ski pass &amp; rental →</a>
+            <span class="cta-note">¥350–600/day · bring physical passport for rentals</span>
+          </div>
+        </div>
+
+        <p class="card-copy mb-3">Yabuli hosted both the 1996 and 2025 Asian Winter Games. China's largest and best-known ski area, it spreads over <strong>40 runs</strong> across interconnected peaks reaching <strong>1,374 m</strong>, anchored by the long <strong>A-line</strong> groomed blue cruiser. It is wide, forgiving, and great for intermediates who want long scenic laps without icy bottlenecks.</p>
+        <p class="card-copy mb-6">The A-line is a genuinely fun intermediate cruiser, but it includes a mid-mountain transition and a gentle run-out at the bottom rather than one uninterrupted steep descent. Treat it as a scenic warm-up lap rather than a leg-burning top-to-bottom plunge.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="mini-box">
+            <h4>⏱ How Long to Ski Here</h4>
+            <ul class="mini-list">
+              <li><strong>Full day (8:30 AM–4:00 PM):</strong> Lifts run roughly 8:30 AM–4:00 PM, and winter light fades fast — start with the first chair and plan your last run well before the close.</li>
+              <li><strong>1–2 days is the sweet spot:</strong> Pair a warm-up afternoon on arrival with one full day on the upper-mountain runs before heading back to Harbin.</li>
+            </ul>
+          </div>
+          <div class="mini-box">
+            <h4>🎒 Rentals &amp; Instructors</h4>
+            <ul class="mini-list">
+              <li><strong>Gear is covered:</strong> Full-day lift pass plus basic ski/snowboard rental runs roughly <strong>¥350–600 (~$48–83 USD)</strong> depending on weekday vs. peak weekend and sub-area.</li>
+              <li><strong>Bring your passport:</strong> A physical passport is required for rental deposits, and English-speaking instructors should be booked a few days ahead in peak season.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="fact-strip">
+          <div class="fact-card"><strong class="fact-k">🗺️ Two Linked Areas</strong>The main <strong>Sun Mountain (阳光度假村)</strong> and <strong>New Yabuli (新体委)</strong> areas share linked passes, so one ticket covers both sides of the resort.</div>
+          <div class="fact-card"><strong class="fact-k">⛷️ Terrain Character</strong>Wide, forgiving groomed cruisers that suit intermediates and confident beginners — with far fewer icy bottlenecks than you'd expect at this altitude.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/yabuli/beidahu.jpg" alt="Aerial view of Beidahu Ski Resort with groomed trails cut through snowy mountains above the base village" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">Beidahu Ski Resort (北大湖滑雪度假区)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">📍 Jilin Province</span>
+          <span class="pill pill-gray">🎫 ¥400–650 with gear</span>
+          <span class="pill pill-gray">⛷️ All levels (60% intermediate)</span>
+          <span class="pill pill-gray">🌙 Night skiing</span>
+        </div>
+        <p class="card-copy m-0">Beidahu is the serious skier's favorite in Jilin Province. Surrounded by wind-sheltered peaks, Beidahu holds <strong>deeper, drier snow</strong> and offers noticeably <strong>steeper runs and tree/off-piste zones</strong> than Yabuli. The base village is newer, tighter, and built for real ski-in/ski-out convenience — you can click into your skis right outside your hotel door, grab a coffee slope-side, and even catch floodlit night skiing on lower runs.</p>
+        <div class="card-tip"><strong>💡 Good to know:</strong> Full-day lift pass plus gear rental runs roughly <strong>¥400–650 (~$55–90 USD)</strong>. Terrain splits roughly 20% beginner, 60% intermediate, and 20% advanced, with lifts running around 8:30 AM–4:00 PM plus select evening night-ski sessions. Reached by resort shuttle from <strong>Changchun Longjia International Airport</strong> (~1.5–2 h) or <strong>Jilin Station</strong> (~1.5 h).</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/yongji/beidahu-ski-resort-10758211/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 Book Beidahu ski pass (¥400–650) →</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-12">
+      <div class="spot-media">
+        <img src="/images/yabuli/resort-base.jpg" alt="Snow-covered ski resort hotels glowing warm at dusk in the mountains" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">The Resort Bases &amp; Après-Ski</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🏨 On-mountain ¥400–900</span>
+          <span class="pill pill-gray">🍲 Hotpot &amp; early nights</span>
+          <span class="pill pill-gray">📅 Book 2–4 weeks ahead</span>
+        </div>
+        <p class="card-copy m-0">Après-ski here is all about hot food, warm rooms, and early nights rather than loud late-night bars. Both bases are self-contained with modern rental fleets, convenience stores, and steamy hotpot spots made for thawing out after -15°C chairlifts. Beidahu's compact pedestrian village is the nicer place to stroll at dusk, while Yabuli's hotels sit spread along the main resort road.</p>
+        <div class="card-tip"><strong>💡 Book ahead:</strong> Rooms sell out fast on winter weekends and during Chinese New Year — reserve <strong>2–4 weeks ahead</strong> for late January and February dates.</div>
+      </div>
+    </div>
+
+    <h2 id="getting-around" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🚄 How Do You Get Around?</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/yabuli/yabuli-train.jpg" alt="CRH Harmony high-speed train running through snow-covered countryside on the Harbin–Yabuli line" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">Harbin → Yabuli by Bullet Train</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">⏱ 1h05–1h20</span>
+          <span class="pill pill-gray">🎫 ¥80–110 2nd class</span>
+          <span class="pill pill-gray">📅 Opens 15 days ahead</span>
+        </div>
+        <p class="card-copy m-0">High-speed trains from <strong>Harbin Station (哈尔滨站)</strong> or <strong>Harbin West Station (哈尔滨西站)</strong> to <strong>Yabuli West Station (亚布力西站)</strong> take <strong>1h05m–1h20m</strong> (2nd class ~¥80–110 / ~$11–15 USD), followed by a 20–25 minute resort shuttle or taxi to the slopes. In peak winter, select trains also stop at <strong>Yabuli South Station (亚布力南站)</strong> right near the ski area, and direct winter shuttles run from <strong>Harbin Taiping International Airport (哈尔滨太平国际机场, ~2.5–3 h)</strong>.</p>
+        <div class="card-tip"><strong>💡 Rail booking tip:</strong> China Railway opens tickets <strong>15 days ahead</strong> on 12306 &amp; Trip.com. Winter weekend trains to Yabuli West fill quickly, so book right at release or turn on 12306's <strong>waitlist (候补)</strong>.</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🚄 Check Harbin → Yabuli train tickets →</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚌</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">Changchun / Jilin → Beidahu</h3>
+        <ul class="transit-list">
+          <li><strong>From the airport:</strong> Direct resort ski-shuttles run from <strong>Changchun Longjia International Airport (长春龙嘉国际机场)</strong> in about <strong>1.5–2 h</strong>.</li>
+          <li><strong>From the station:</strong> Resort shuttles from <strong>Jilin Station (吉林站)</strong> take about <strong>1.5 h</strong>.</li>
+          <li><strong>By rail from Harbin:</strong> Link <strong>Harbin West Station</strong> to Changchun Station (~1 h) or Jilin (~2 h) by high-speed train.</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🔗</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">Linking Both Resorts</h3>
+        <ul class="transit-list">
+          <li><strong>Harbin → Changchun:</strong> High-speed rail from Harbin West Station to Changchun Station in about <strong>1 h</strong>.</li>
+          <li><strong>Harbin → Jilin:</strong> Roughly <strong>2 h</strong> by high-speed rail.</li>
+          <li><strong>Best combo:</strong> Split <strong>4–5 days</strong> between Yabuli and Beidahu with Harbin's Ice &amp; Snow World as the winter anchor.</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🎒</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">Gear Rentals</h3>
+        <ul class="transit-list">
+          <li><strong>Rented on site:</strong> Both resorts rent modern skis, snowboards, boots, helmets, and outerwear.</li>
+          <li><strong>Bring your own:</strong> Goggles, insulated gloves, and well-fitted boots if you're particular about comfort.</li>
+          <li><strong>Deposit:</strong> Bring your physical passport for rental deposits.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-white border border-gray-200 rounded-2xl p-5 mb-12 not-prose">
+      <h3 class="text-base font-bold text-gray-900 mb-2">🧥 What to pack for -15°C chairlifts</h3>
+      <p class="text-sm text-gray-700 leading-relaxed m-0">Rentals cover skis, boards, boots, helmets and outerwear, but people who ski often prefer their own <strong>goggles, insulated gloves, and well-fitted boots</strong>. Layer up for long chairlift rides, and keep your physical passport handy for rental deposits.</p>
+    </div>
+
+    <h2 id="where-to-stay" class="text-3xl font-bold text-gray-900 mb-6 mt-12 sec-h2">🏨 Which area should you stay in?</h2>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-5 not-prose stay-top card-hover">
+      <span class="badge-top">🏆 #1 Best for Ski-In / Ski-Out</span>
+      <h3 class="text-xl font-bold text-gray-900 mb-2">On-mountain / ski-in-ski-out (Beidahu or Yabuli)</h3>
+      <p class="card-copy m-0">Base lodges at Beidahu or Yabuli run <strong>¥400–900/night (~$55–125 USD)</strong> in peak winter — worth the splurge so you aren't hauling ski boots onto shuttle buses in -15°C mornings.</p>
+      <div class="mt-4">
+        <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🏨 Check Yabuli ski hotels →</a>
+        <span class="cta-note">Compare resort-base and Shangzhi hotels with free cancellation on Trip.com</span>
+      </div>
+    </div>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-12 not-prose card-hover">
+      <h3 class="text-xl font-bold text-gray-900 mb-2">Nearby resort-town hotels</h3>
+      <p class="card-copy m-0">More budget-friendly at <strong>¥200–500/night (~$28–70 USD)</strong>, with regular morning shuttles to the lifts.</p>
+    </div>
+
+    <h2 id="what-to-eat" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🍜 What should you eat here?</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/copper-pot-hotpot.webp" alt="Traditional copper charcoal hotpot bubbling beside a plate of thinly sliced lamb" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">Northeast Copper-Pot Hotpot (东北铜锅涮肉)</h3>
+          <p>The essential post-ski dinner — thinly sliced lamb, cabbage, and vermicelli simmered in a charcoal-heated copper pot with sesame dipping sauce. <strong>¥60–120 (~$8–17 USD)</strong> per person.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/northeast-dumplings.webp" alt="A plate of steamed Northeast Chinese dumplings with dipping sauce" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">Northeast Dumplings (东北水饺)</h3>
+          <p>Hearty, thick-skinned, and the standard ski-slope lunch. Pork-and-chive or pickled-cabbage-and-pork are the local favorites. <strong>¥15–30 (~$2–4 USD)</strong>.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/yabuli/ginseng-chicken-soup.webp" alt="Korean-style ginseng chicken soup simmered in a black stone pot" class="food-img-md" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">Ginseng Chicken Soup (人参鸡汤)</h3>
+          <p>A warming Jilin specialty simmered with local <strong>Changbai Mountain ginseng</strong>, ideal after a freezing afternoon on the lifts.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-12">❓ Frequently Asked Questions</h2>
+    <div class="mb-12 not-prose">
+      <details class="faq-item" open>
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">When is China's ski season at Yabuli and Beidahu?</h3></summary>
+        <div class="faq-a">Early December to mid-March. January has the deepest snow and biggest holiday crowds; mid-to-late February (after Chinese New Year) is usually the sweet spot for sunny skies, solid snow, and shorter lift lines.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">Should I choose Yabuli or Beidahu?</h3></summary>
+        <div class="faq-a">Choose <strong>Yabuli</strong> if you are pairing skiing with Harbin's Ice &amp; Snow World and want the easiest high-speed rail connection (~1–1.5 hours). Choose <strong>Beidahu</strong> if snow quality, steeper terrain, and a newer ski-in/ski-out village matter more than sightseeing in Harbin.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">Is skiing in China worth adding to a winter trip?</h3></summary>
+        <div class="faq-a">Yes — especially if you are already visiting Harbin for the Ice Festival or traveling in Asia during winter. For roughly ¥350–650 (~$48–90 USD) a day with lift pass and full rental gear included, you get crisp cold-smoke snow, upgraded 2025 Asian Winter Games facilities, and an easy 1-hour bullet-train add-on from Harbin at a fraction of Hokkaido or Alpine prices.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">How do I get from Harbin to Yabuli?</h3></summary>
+        <div class="faq-a">Take a high-speed train from Harbin Station or Harbin West Station to <strong>Yabuli West Station</strong> (1h05m–1h20m), then hop on the connecting shuttle or taxi (20–25 minutes) to the slopes. Direct winter shuttles also run from Harbin Taiping Airport.</div>
+      </details>
+    </div>
+
+    <div class="checklist-box not-prose">
+      <h3 class="text-xl font-bold text-white m-0 mb-1">🧳 Pre-Trip Booking Checklist (Lock These 3 First)</h3>
+      <p class="text-sm text-gray-300 m-0 mb-4">Winter weekends and Chinese New Year sell out first — lock these three before you finalize dates.</p>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">1. Harbin → Yabuli High-Speed Train</strong><span class="block text-xs text-gray-300 mt-0.5">Opens 15 days ahead · Yabuli West Station (亚布力西站), then 20–25 min shuttle</span></div>
+        <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">Check trains →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">2. Ski-In / Ski-Out Hotel (2–3 nights)</strong><span class="block text-xs text-gray-300 mt-0.5">Book 2–4 weeks ahead for late January &amp; February dates</span></div>
+        <a href="https://www.trip.com/hotels/shangzhi-hotels-list-2966/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">Compare hotels →</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">3. Full-Day Lift Pass + Gear Rental</strong><span class="block text-xs text-gray-300 mt-0.5">¥350–650/day · bring physical passport for rental deposits</span></div>
+        <a href="https://www.trip.com/travel-guide/attraction/shangzhi/yabuli-ski-resort-10758158/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=yabuli-beidahu-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">Book ski pass →</a>
+      </div>
+    </div>
+
+    <h2 id="sources" class="text-2xl font-bold text-gray-900 mb-4 mt-12">Sources</h2>
+    <ol class="list-decimal pl-6 space-y-2 text-sm text-gray-600 mb-12">
+      <li><strong>Yabuli Resort official site</strong> — slopes, tickets, and shuttle information: <a href="http://www.yabuli.com/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.yabuli.com/</a></li>
+      <li><strong>Beidahu Resort official site</strong> — snow conditions and season dates: <a href="http://www.beidahu.cn/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.beidahu.cn/</a></li>
+      <li><strong>China Railway 12306</strong> — Harbin–Yabuli and Changchun/Jilin rail times: <a href="https://www.12306.cn/en/index.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.12306.cn/en/index.html</a></li>
+    </ol>
+
+    <ConsultingCTA lang="en" />
+
+    <div class="not-prose mt-16"> <div class="border-t border-gray-100 pt-6 mt-8"> <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5 not-prose"> <div class="flex items-center justify-between gap-4 flex-wrap"> <h3 class="text-sm font-bold text-gray-900">📚 Next Reads</h3> <div class="flex flex-wrap gap-2"> <a href="/en/cities/harbin-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏙️ Harbin Travel Guide <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/en/cities/hainan-visa-free/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏝️ Hainan Travel Guide <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/en/cities/beijing-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏛️ Beijing Travel Guide <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> </div> </div> </div> </div> </div> </article>
+  <FAQPage items={faqs} />
+</Layout>

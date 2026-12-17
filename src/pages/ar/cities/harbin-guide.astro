@@ -1,0 +1,402 @@
+---
+import Layout from '@layouts/Layout.astro';
+import FAQPage from '../../../components/FAQPage.astro';
+import ConsultingCTA from '../../../components/ConsultingCTA.astro';
+
+const title = 'مهرجان هاربن للجليد والثلج 2026–2027: الدليل السياحي الشامل';
+const description = 'دليل شتاء هاربن 2026–2027: مواعيد عالم الجليد والثلج الـ28، تذاكر بسعر ¥328، الوصول عبر خط المترو 2، أسواق الملابس الشتوية الرخيصة وخطة عملية ليومين.';
+
+const faqs = [
+  {
+    question: "متى يفتتح عالم الجليد والثلج في هاربن لموسم 2026–2027 وكم سعر التذاكر؟",
+    answer: "يستهدف عالم الجليد والثلج الـ28 في هاربن الافتتاح في منتصف ديسمبر 2026 (مع تذاكر الحجز المسبق الصالحة اعتباراً من 24 ديسمبر 2026) ويستمر حتى منتصف إلى أواخر فبراير 2027، بينما يقام حفل الافتتاح الرسمي لمهرجان المدينة في 5 يناير. تجنّب الأيام الأخيرة من فبراير تحسباً لموجة دفء مبكرة قد تفرض الإغلاق المبكر. تبلغ التذكرة القياسية للبالغين ¥328 (والتذاكر المخفضة نحو ¥240)؛ احجز قبل عدة أيام واحرص على إحضار جواز سفرك الأصلي."
+  },
+  {
+    question: "ما مدى برودة الطقس في هاربن، وكيف أتعامل مع برد -25°C؟",
+    answer: "توقّع درجات حرارة بين -20°C و-25°C في يناير، لكنها برودة جافة تخلو من رطوبة السواحل القارسة. ارتدِ طبقات متعددة تشمل ملابس داخلية حرارية وبنطالاً مبطناً بالصوف وسترة ريش واقية من الرياح، والصق كمادة تدفئة لاصقة على ظهر هاتفك (البرد يستنزف البطارية بسرعة)، وخذ استراحات تدفئة داخل الأماكن المغلقة كل 60 إلى 90 دقيقة."
+  },
+  {
+    question: "هل أحتاج إلى شراء ملابس شتوية باهظة الثمن قبل السفر إلى هاربن؟",
+    answer: "لا. إذا كنت قادماً من بلد دافئ أو لا ترغب في حمل معاطف ضخمة، فستجد في أسواق الجملة المحلية في هاربن — وخاصة Manhattan Plaza B1 (مقابل كاتدرائية القديسة صوفيا) وToulong International Commodity City وHongbo Plaza — سترات ريش دافئة وأحذية ثلج وقبعات وقفازات بأسعار رخيصة فور وصولك."
+  },
+  {
+    question: "ما أفضل طريقة للوصول إلى هاربن والذهاب إلى عالم الجليد والثلج؟",
+    answer: "استقل القطار فائق السرعة من محطة بكين تشاويانغ (4.5 إلى 6 ساعات) أو سافر جواً إلى مطار هاربن تايبينغ (HRB). وبمجرد وصولك إلى المدينة، استقل خط المترو 2 مباشرة إلى محطة Ice & Snow World (المخرج 3 أو 4) — فهو أسرع وأكثر موثوقية بكثير من سيارات الأجرة خلال ذروة المساء."
+  }
+];
+---
+
+<Layout title={title} description={description} lang="ar" type="Article" publishedDate="2026-12-15" modifiedDate="2026-12-15" ogImage="https://chinastarterhub.com/images/harbin/ice-snow-world.jpg">
+  <nav class="mb-8 not-prose"> <a href="/ar/cities/" class="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-gray-700 transition no-underline group"> <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path> </svg>
+العودة إلى أدلة المدن
+</a> </nav> <article class="max-w-4xl mx-auto px-6 py-12">
+    <header class="mb-12">
+      <p class="text-sm text-gray-500 mb-3">🏙️ هاربن</p>
+      <h1 class="text-4xl font-extrabold text-gray-900 mb-4 leading-tight">دليل السفر إلى هاربن: المدينة المتجمدة وعجائبها الجليدية</h1>
+      <p class="text-xl text-gray-600 mb-6">دليل شتاء هاربن 2026–2027: مواعيد عالم الجليد والثلج الـ28، تذاكر بسعر ¥328، الوصول عبر خط المترو 2، أسواق الملابس الشتوية الرخيصة وخطة عملية ليومين.</p>
+      <div class="flex items-center gap-4 text-sm text-gray-500">
+        <span>📅 آخر تحديث: ديسمبر 2026</span>
+        <span>⏱️ وقت القراءة: 6 دقائق</span>
+      </div>
+    </header>
+
+    <figure class="hero-fig not-prose">
+      <img src="/images/harbin/ice-snow-world.jpg" alt="قلاع وأبراج جليدية مضاءة في عالم الجليد والثلج بهاربن بعد حلول الظلام مع حشود الزوار يتجولون بينها" />
+      <figcaption class="fig-cap">عالم الجليد والثلج بعد حلول الظلام — تضاء الحديقة قرابة الساعة 4:00 مساءً وتتألق حتى وقت الإغلاق.</figcaption>
+    </figure>
+
+    <div class="qa-sky border-l-4 border-sky-500 rounded-r-2xl p-8 mb-8 not-prose">
+      <h2 class="text-2xl font-bold text-sky-800 mb-4">⚡ الخلاصة السريعة</h2>
+      <p class="text-lg text-gray-700 leading-relaxed m-0">يفتتح <strong>عالم الجليد والثلج الـ28 في هاربن</strong> (2026–2027) في <strong>منتصف ديسمبر 2026</strong> (تذاكر الحجز المسبق صالحة من <strong>24 ديسمبر</strong>؛ وحفل المهرجان الرسمي في <strong>5 يناير 2027</strong>) ويستمر حتى منتصف إلى أواخر فبراير حسب أحوال الطقس. تبلغ التذكرة القياسية للبالغين <strong>¥328 (~$45 USD)</strong>؛ احجز مسبقاً بجواز سفرك. خصّص <strong>يومين</strong> لحديقة الجليد ونهر سونغهوا المتجمد وجزيرة الشمس والشارع المركزي، واشترِ ملابس مقاومة لـ -25°C بأسعار رخيصة محلياً فور وصولك.</p>
+    </div>
+
+    <!-- High-intent quick booking strip -->
+    <div class="quick-book not-prose">
+      <a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div><span class="qb-title">🎫 عالم الجليد والثلج</span><span class="qb-sub">¥328 (~$45) · تذكرة إلكترونية بالجواز</span></div>
+        <span class="qb-arrow">←</span>
+      </a>
+      <a href="https://www.trip.com/hotels/harbin-hotels-list-5/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div><span class="qb-title">🏨 فنادق هاربن</span><span class="qb-sub">الشارع المركزي / داولي ابتداءً من ~$29</span></div>
+        <span class="qb-arrow">←</span>
+      </a>
+      <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="qb-item" target="_blank" rel="nofollow sponsored noopener">
+        <div><span class="qb-title">🚄 قطار بكين ← هاربن</span><span class="qb-sub">4.5–6 ساعات · يفتح الحجز قبل 15 يوماً</span></div>
+        <span class="qb-arrow">←</span>
+      </a>
+    </div>
+
+    <nav class="bg-gray-50 rounded-2xl p-6 mb-10 not-prose">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">📋 محتويات هذا الدليل</h3>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2">
+        <li><a href="#why-visit" class="text-blue-600 hover:underline">🏛️ لماذا تزور هاربن؟</a></li>
+        <li><a href="#how-many-days" class="text-blue-600 hover:underline">📅 كم يوماً تحتاج في هاربن؟</a></li>
+        <li><a href="#spots" class="text-blue-600 hover:underline">🎯 ما أبرز المعالم التي تستحق وقتك؟</a></li>
+        <li><a href="#getting-around" class="text-blue-600 hover:underline">🚇 التنقل وأماكن شراء الملابس الشتوية</a></li>
+        <li><a href="#where-to-stay" class="text-blue-600 hover:underline">🏨 في أي منطقة يفضّل الإقامة؟</a></li>
+        <li><a href="#what-to-eat" class="text-blue-600 hover:underline">🍜 ماذا تأكل في هاربن؟</a></li>
+        <li><a href="#faq" class="text-blue-600 hover:underline">❓ الأسئلة الشائعة</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="why-visit" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🏛️ لماذا تزور هاربن؟</h2>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">لا يوجد مكان آخر على وجه الأرض يبني الشتاء بهذا الحجم الأسطوري. في كل ديسمبر، تقطع هاربن مئات الآلاف من الأطنان من الجليد الشفاف مباشرة من نهر سونغهوا المتجمد لتشيّد مدينة متلألئة كاملة بمساحة 175 ملعب كرة قدم — تضم قلاعاً جليدية بارتفاع عشرة طوابق، وعجلة دوّارة ضخمة، ومنزلقات جليدية تمتد لمئات الأمتار — ثم تتركها تذوب بعد شهرين فقط.</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-5">لكن ما يأسرك حقاً هو مدى حيوية المدينة في برد -25°C. فبينما تغلق معظم المدن الباردة أبوابها، تقيم هاربن احتفالاً في الشوارع: عشرات الآلاف يرقصون معاً في حفل ثلجي مفتوح، وعائلات تتسابق على إطارات التزلج وسط نهر متجمد، وسكان محليون يتناولون بكل بساطة مثلجات الفانيليا بسعر ¥5 في الثلج لأن البرد يمنعها من الذوبان.</p>
+    <p class="text-lg leading-relaxed text-gray-700 mb-6">أضف إلى ذلك الكنائس الروسية ذات القباب البصلية من مطلع القرن العشرين، والشوارع المرصوفة بالحصى، ومطاعم شمال شرق الصين الصاخبة المفعمة بالبخار التي تقدم أطباق اللحم المقرمش واليخنات المغلية في قدور الحديد — وكل ذلك بأسعار صينية ميسورة للغاية — لتحصل على رحلة شتوية تجمع بين أجواء سانت بطرسبرغ ومغامرة القطب الشمالي ومهرجان شتوي ضخم.</p>
+    <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-5 mb-12 not-prose">
+      <p class="text-base leading-relaxed text-gray-800"><strong class="text-amber-800">الجانب الصريح:</strong> التحدي الحقيقي الوحيد هو برودة -25°C وزحام شهر يناير. ارتدِ طبقات مناسبة (أو اشترِ ملابس رخيصة مخصصة لدرجات تحت الصفر من أسواق الجملة المحلية في هاربن فور وصولك)، والصق كمادة تدفئة على ظهر هاتفك، وخذ استراحات تدفئة داخلية — وبذلك سيصبح يومان هنا بسهولة أجمل محطة في رحلتك الشتوية إلى الصين.</p>
+    </div>
+
+    <h2 id="how-many-days" class="text-3xl font-bold text-gray-900 mb-6 mt-12">📅 كم يوماً تحتاج في هاربن؟</h2>
+    <p class="text-gray-600 italic mb-6">برنامج مصمم ليتناسب مع برد -25°C وغروب الشمس الشتوي المبكر (نحو 3:45 مساءً في أواخر ديسمبر، ونحو 4:15 مساءً بحلول منتصف يناير) — وموزّع حسب ضفتي النهر لتفادي التنقل العشوائي. <strong>هل تصل من دون ملابس شتوية ثقيلة؟</strong> اجعل Manhattan Plaza B1 أو Toulong أو Hongbo Plaza محطتك الأولى فور تسجيل الدخول في الفندق لتكون جاهزاً لبرد -25°C قبل أي جولة خارجية.</p>
+    <div class="trip-list not-prose mb-12">
+      <div class="trip-row">
+        <div class="trip-label"><strong>رحلة يوم واحد</strong><span>جدول مزدحم</span></div>
+        <div class="trip-body">بداية مبكرة (9:00 صباحاً): كاتدرائية القديسة صوفيا + الشارع المركزي والنهر المتجمد ← غداء ساخن وتدفئة في الفندق ← الساعة 2:00–2:30 مساءً عبر خط المترو 2 إلى عالم الجليد والثلج حتى الحفل المسائي <em>(ستفوتك رؤية كاتدرائية القديسة صوفيا مضاءة عند الغسق)</em></div>
+      </div>
+      <div class="trip-row trip-rec">
+        <div class="trip-label"><strong>رحلة يومين</strong><span class="rec-badge">★ موصى به</span></div>
+        <div class="trip-body">
+          <p class="trip-p"><span class="day-tag day-tag-blue">اليوم 1 · الضفة الجنوبية / داولي</span>التنزه في الشارع المركزي ← الاستمتاع بالأنشطة على نهر سونغهوا المتجمد حتى الغروب (نحو 3:15–4:15 مساءً حسب الشهر) ← التدفئة بعشاء ساخن قرب الشارع المركزي ← المشي 10 دقائق لمشاهدة كاتدرائية القديسة صوفيا مضاءة ليلاً (تبقى مضاءة حتى 9:00+ مساءً).</p>
+          <p class="trip-p"><span class="day-tag day-tag-gray">اليوم 2 · الضفة الشمالية / خط المترو 2</span>ابدأ قرابة 9:00–9:30 صباحاً في معرض جزيرة الشمس لمنحوتات الثلج ← عد بمحطتين عبر خط المترو 2 إلى الشارع المركزي قرابة الظهر لتناول غداء ساخن وشحن الهاتف وتبديل كمادات التدفئة ← الساعة 2:00–2:30 مساءً عد بالخط 2 إلى عالم الجليد والثلج + الحفل الثلجي الليلي.</p>
+        </div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>رحلة 3 أيام</strong><span>وتيرة مريحة</span></div>
+        <div class="trip-body">اتبع خطة اليومين، ثم أضف <strong>اليوم الثالث:</strong> صباحاً حديقة النمر السيبيري (东北虎林园) على الضفة الشمالية، وبعد الظهر حي <strong>الباروك الصيني (中华巴洛克)</strong> لتذوق المأكولات الشعبية القديمة، أو الاسترخاء والدفء في أحد الحمامات الشمالية الشرقية الضخمة (洗浴中心)</div>
+      </div>
+      <div class="trip-row">
+        <div class="trip-label"><strong>رحلة 4–5 أيام</strong><span>+ التزلج</span></div>
+        <div class="trip-body">اتبع خطة هاربن ليومين أو ثلاثة، ثم استقل القطار فائق السرعة إلى <strong>يابولي</strong> وأقم ليلة أو ليلتين <em>(تجنّب محاولة ضغط يابولي في رحلة يوم واحد — فالمواصلات من الباب إلى الباب تستغرق نحو 6 ساعات ذهاباً وإياباً وتغلق المصاعد قرابة الساعة 4:00 مساءً)</em></div>
+      </div>
+    </div>
+
+        <h2 id="spots" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🎯 ما أبرز المعالم التي تستحق وقتك؟</h2>
+
+    <!-- Flagship card: Ice &amp; Snow World -->
+    <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden mb-6 not-prose">
+      <figure class="relative m-0">
+        <img src="/images/harbin/dream-stage.jpg" alt="حشود ترقص في حفل ثلجي ليلي أمام مسرح الأحلام داخل عالم الجليد والثلج في هاربن" class="img-band" loading="lazy" />
+        <figcaption class="fig-cap">حفل الثلج عند مسرح الأحلام (Dream Stage) داخل الحديقة بعد حلول الظلام.</figcaption>
+      </figure>
+      <div class="p-6 md:p-8">
+        <div class="spot-head">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <span class="pill pill-sky">⭐ الحدث الرئيسي</span>
+              <span class="pill pill-gray">🎫 ¥328 (~$45)</span>
+              <span class="pill pill-gray">🕔 11:00 ص – 9:30 م</span>
+              <span class="pill pill-gray">⏱ نصف يوم · 4–5 ساعات</span>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900">عالم الجليد والثلج (冰雪大世界)</h3>
+            <p class="text-sm text-gray-500 mt-1">احجز قبل عدة أيام · أحضر جواز سفرك الأصلي · خط المترو 2، المخرج 3 أو 4</p>
+          </div>
+          <div class="flex-shrink-0">
+            <a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🛒 احجز تذكرة عالم الجليد والثلج ←</a>
+            <span class="cta-note">تنفد تذاكر ذروة يناير سريعاً · تذكرة إلكترونية بالجواز</span>
+          </div>
+        </div>
+
+        <p class="card-copy mb-3">ادخل الحديقة قرابة <strong>2:00–2:30 مساءً</strong> لتستمتع بساعة كاملة من مشاهدة القلاع الجليدية الشفافة في ضوء النهار وحجز مواعيد الألعاب قبل الغسق. ومع حلول الساعة <strong>4:00 مساءً</strong>، يخيّم الظلام وتضاء الحديقة بأكملها دفعة واحدة، فتتحول الأبراج الجليدية ذات العشرة طوابق إلى لوحة نيون متوهجة.</p>
+        <p class="card-copy mb-6">لا تنصف الصور ضخامة هذا المكان؛ فالوقوف بجانب هذه القلاع يبدو كأنه حلم. انطلق فوق <strong>المنزلق الجليدي العملاق (超级冰滑梯)</strong> مع لفحة الهواء المتجمد، واركب <strong>عجلة ندفة الثلج الدوّارة (雪花摩天轮)</strong> لإطلالة بانورامية على الحديقة المضاءة بالكامل.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="mini-box">
+            <h4>⏱ كم من الوقت تبقى</h4>
+            <ul class="mini-list">
+              <li><strong>معظم الزوار (الدخول 2:00–2:30 مساءً):</strong> اقضِ <strong>4–5 ساعات</strong> (حتى نحو 7:00–7:30 مساءً) — وقت كافٍ للاستمتاع بجميع أبرز المعالم من دون إنهاك في برد -25°C.</li>
+              <li><strong>الزوار المبكرون (الدخول 1:00 ظهراً):</strong> تعال أبكر إذا أردت أولوية ركوب المنزلق الجليدي العملاق أو حضور عرض <strong>Harbin Ice Show (哈冰秀)</strong> الداخلي، ثم استرح بالداخل قبل إضاءة الحديقة الساعة 4:00 مساءً.</li>
+            </ul>
+          </div>
+          <div class="mini-box">
+            <h4>📱 نصائح داخل الحديقة</h4>
+            <ul class="mini-list">
+              <li><strong>احجز الألعاب فوراً:</strong> امسح رمز QR الخاص بـ WeChat في الموقع فور دخولك لحجز مواعيد المنزلق الجليدي العملاق والعجلة الدوّارة (يمكن للموظفين في أكشاك الحجز مساعدتك بجواز السفر الأجنبي).</li>
+              <li><strong>استراحات التدفئة:</strong> تبيع قاعات الطعام المدفأة بالداخل مشروبات ساخنة وKFC والزلابية — أو احتفظ بشهيتك للمشويات ويخنة القدر الحديدي عند عودتك إلى وسط المدينة.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-sky-50 border border-sky-200 rounded-2xl p-5 mb-6">
+          <h4 class="text-base font-bold text-gray-900 mb-1.5">🔥 لا تفوّت الحفل الثلجي الليلي (梦想大舞台)</h4>
+          <p class="text-sm font-semibold text-sky-800 mb-2.5">تقريباً من 4:30 إلى 9:00 مساءً · ذروة الحماس بين 5:30 و7:00 مساءً · احضر قبل 15–20 دقيقة للحصول على مكان في الأمام.</p>
+          <p class="card-copy m-0">يتحول <strong>مسرح الأحلام (梦想大舞台)</strong> إلى حفل موسيقي ثلجي ضخم في الهواء الطلق. يقفز عشرات الآلاف ويغنّون ويرقصون معاً في أجواء -20°C بقيادة المذيع الشهير للحديقة «الأخ تسويو» (左右哥)، مع عروض دي جي ومسابقات جماهيرية وضيوف مفاجئين. خمس دقائق من القفز كفيلة بتدفئتك تماماً.</p>
+        </div>
+
+        <div class="fact-strip">
+          <div class="fact-card"><strong class="fact-k">🎫 التذاكر · الموسم الـ28 (2026–2027)</strong>البالغون ¥328 (~45 دولاراً)؛ المخفضة ~¥240؛ الأطفال دون 1.2 متر أو دون 6 سنوات مجاناً.</div>
+          <div class="fact-card"><strong class="fact-k">📅 فترة الموسم</strong>الافتتاح في منتصف ديسمبر 2026 (تذاكر الحجز المسبق صالحة من 24 ديسمبر؛ الحفل الرسمي 5 يناير 2027). تجنّب أواخر فبراير تحسباً لذوبان مبكر.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/harbin/songhua-river.png" alt="عائلات تركب إطارات تزلج مترابطة فوق نهر سونغهوا المتجمد في هاربن" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">نهر سونغهوا المتجمد (松花江)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🎫 المشي عليه مجاني</span>
+          <span class="pill pill-gray">🎠 الألعاب ¥20–100</span>
+          <span class="pill pill-gray">🌅 الغروب 3:15–4:15 م</span>
+        </div>
+        <p class="card-copy m-0">انزل مباشرة من ضفة النهر لتجد نفسك واقفاً في وسط نهر عملاق متجمد. يصل سمك الجليد إلى متر كامل، مما يحوّله إلى ساحة ألعاب مفتوحة ضخمة — إطارات التزلج، دراجات الجليد، الزلاجات التي تجرها الخيول، وكبار السن المحليون الشجعان الذين يغطسون في بركة محفورة بالجليد وسط هتاف الجميع.</p>
+        <div class="card-tip"><strong>💡 أفضل توقيت:</strong> يقع مباشرة عند الطرف الشمالي للشارع المركزي. شاهد السباحين الشتويين <strong>أواخر الصباح وبداية الظهيرة</strong>، أو تعال قرابة <strong>3:15–4:15 مساءً</strong> (نحو 3:45 م أواخر ديسمبر / نحو 4:15 م منتصف يناير) للاستمتاع بالغروب. تأكد من أسعار الألعاب قبل الركوب.</div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/harbin/saint-sophia.png" alt="كاتدرائية القديسة صوفيا في هاربن ليلاً مع الثلج على قبابها البصلية الخضراء" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">كاتدرائية القديسة صوفيا (圣索菲亚教堂)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🎫 الساحة مجانية</span>
+          <span class="pill pill-gray">🖼 المتحف ¥20</span>
+          <span class="pill pill-gray">🌙 الأجمل بعد الغروب</span>
+        </div>
+        <p class="card-copy m-0">في لحظة تكون في شارع صيني مزدحم، وفي اللحظة التالية تقف أمام كنيسة روسية من الطوب الأحمر تعود لعام 1907 بقبابها البصلية الخضراء. زرها عند الغروب أو بعد حلول الظلام عندما تضاء الأنوار الدافئة — وإذا كان الثلج يتساقط فالمشهد يبدو كأنه لقطة من فيلم شتوي. لا تحتاج حتى إلى الدخول؛ فالأجواء في الساحة الخارجية هي الأجمل.</p>
+        <div class="card-tip"><strong>💡 معلومة مفيدة:</strong> تذكرة المتحف الداخلي ¥20 (نحو 8:30 ص – 9:00 م)؛ ويقع <strong>Manhattan Plaza B1</strong> مقابل الساحة مباشرة للتدفئة أو شراء ملابس شتوية رخيصة. كما يعرض بعض الباعة في الساحة <strong>التصوير مع الثعلب القطبي الأبيض (¥20–30)</strong> — تجنّب ذلك إذا بدا الحيوان متعباً أو متوتراً.</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/harbin/saint-sophia-cathedral-77064/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 تحقق من تذكرة متحف القديسة صوفيا (¥20) ←</a></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-6">
+      <div class="spot-media">
+        <img src="/images/harbin/central-street.webp" alt="الشارع المركزي في هاربن وقت الشفق الأزرق مع الأقواس المضاءة والواجهات الأوروبية" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">الشارع المركزي (中央大街)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🍦 مثلجات ماديير ¥5</span>
+          <span class="pill pill-gray">🚶 ينتهي عند النهر</span>
+          <span class="pill pill-gray">🌆 الأجمل عند الغسق</span>
+        </div>
+        <p class="card-copy m-0">شارع نابض بالحياة مرصوف بالحصى تحفّه مبانٍ أوروبية تاريخية ومخابز روسية وأكشاك شواء. التجربة التي لا بد منها هنا بسيطة: اشترِ <strong>مثلجات ماديير (Madieer) بسعر ¥5</strong> من النافذة الأصلية وتناولها في الخارج في برد -20°C. لن تذوب إطلاقاً، وطعمها كريمي غني، ورؤية مئات الأشخاص بملابسهم الشتوية الثقيلة يستمتعون بالمثلجات في الصقيع مشهد طريف للغاية.</p>
+        <div class="card-tip"><strong>💡 مسار سهل:</strong> امشِ شمالاً على طول شارع المشاة الممتد لمسافة 1.4 كم ليوصلك مباشرة إلى نهر سونغهوا المتجمد.</div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start bg-white border border-gray-200 rounded-2xl p-6 mb-12">
+      <div class="spot-media">
+        <img src="/images/harbin/sun-island-snow-expo.webp" alt="منحوتة ثلجية بيضاء عملاقة في معرض جزيرة الشمس لفن النحت على الثلج في هاربن" class="img-43" loading="lazy" />
+      </div>
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2.5">معرض جزيرة الشمس لمنحوتات الثلج (太阳岛雪博会)</h3>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill pill-gray">🎫 ¥198 (المخفضة ¥128)</span>
+          <span class="pill pill-gray">✈️ ~¥178 ببطاقة الصعود</span>
+          <span class="pill pill-gray">⏱ نصف يوم</span>
+        </div>
+        <p class="card-copy m-0">يستحق الجمع بينه وبين عالم الجليد والثلج إذا كان لديك يوم ثانٍ. بدلاً من أضواء النيون والموسيقى الصاخبة، ستجد منحوتات ثلجية بيضاء عملاقة وفائقة التفاصيل تحت سماء زرقاء صافية — أكثر هدوءاً وسهولة في التجول، ومثالي للصور النهارية لأن الثلج يعكس الإضاءة بشكل طبيعي رائع.</p>
+        <div class="card-tip"><strong>💡 تنسيق سهل:</strong> اذهب قرابة <strong>9:00–9:30 صباحاً</strong> عبر خط المترو 2 (محطة Sun Island)، ثم عد محطتين إلى الشارع المركزي لتناول غداء دافئ قبل زيارة عالم الجليد والثلج بعد الظهر.</div>
+        <p class="mt-4 m-0"><a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-sun-island-scenic-spot-77060/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-secondary" target="_blank" rel="nofollow sponsored noopener">🎫 احجز تذكرة معرض جزيرة الشمس (¥198) ←</a></p>
+      </div>
+    </div>
+
+    <h2 id="getting-around" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🚇 كيف تتنقل وأين تشتري الملابس الشتوية؟</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚄</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">القطار فائق السرعة</h3>
+        <ul class="transit-list">
+          <li><strong>المسار:</strong> محطة بكين تشاويانغ (北京朝阳站) ← هاربن في <strong>4.5–6 ساعات</strong>، الدرجة الثانية <strong>¥580–650 (~$80–90)</strong>.</li>
+          <li><strong>المحطة:</strong> اختر <strong>محطة هاربن (哈尔滨站)</strong> (~10 دقائق من الشارع المركزي)، وليس هاربن الغربية (~25–30 دقيقة خارج المركز).</li>
+          <li><strong>الحجز:</strong> يفتح قبل <strong>15 يوماً</strong> عبر 12306 و<a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="text-blue-600 hover:underline font-semibold" target="_blank" rel="nofollow sponsored noopener">Trip.com Trains</a>؛ استخدم قائمة الانتظار (候补) على 12306 في يناير. <a href="/ar/transport/high-speed-rail/" class="text-blue-600 hover:underline">دليل القطارات ←</a></li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">✈️</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">المطار (HRB) ← وسط المدينة</h3>
+        <ul class="transit-list">
+          <li><strong>المسافة:</strong> 37 كم جنوب غرب الشارع المركزي.</li>
+          <li><strong>الأرخص:</strong> <strong>حافلة المطار رقم 3 (机场大巴3号线)</strong> — <strong>¥20</strong>، كل 20–30 دقيقة (~50–65 دقيقة مباشرة إلى الشارع المركزي).</li>
+          <li><strong>الأسرع:</strong> احجز سيارة <strong>DiDi</strong> عبر <a href="/ar/payment/setup-alipay/" class="text-blue-600 hover:underline">Alipay</a> (<strong>¥85–130</strong>، ~45 دقيقة)؛ وتجاهل السائقين غير الرسميين في صالة الوصول.</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl p-5">
+        <div class="text-2xl mb-2">🚇</div>
+        <h3 class="text-base font-bold text-gray-900 mb-3">خط المترو 2</h3>
+        <ul class="transit-list">
+          <li><strong>إلى عالم الجليد والثلج:</strong> استقل <strong>الخط 2 (地铁2号线)</strong> إلى <strong>محطة عالم الجليد والثلج (冰雪大世界站)</strong>، المخرج 3 أو 4.</li>
+          <li><strong>لماذا المترو:</strong> يتجاوز ازدحام الجسر المسائي الشهير الذي تعلق فيه سيارات الأجرة.</li>
+          <li><strong>محطات رئيسية:</strong> يربط أيضاً <strong>جزيرة الشمس</strong> و<strong>الشارع المركزي</strong>؛ آخر القطارات نحو 10:30–11:00 مساءً.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-white border border-gray-200 rounded-2xl p-5 mb-6 not-prose">
+      <h3 class="text-base font-bold text-gray-900 mb-2">🧥 كيف ترتدي ملابسك لفارق 45 درجة بين الداخل والخارج</h3>
+      <p class="text-sm text-gray-700 leading-relaxed">التدفئة الداخلية في هاربن قوية وتصل إلى <strong>22–25°C</strong>، لذا ارتدِ <strong>طبقات سهلة الخلع</strong> — فإذا تعرّقت بالداخل ثم خرجت إلى -25°C فستشعر بالبرد سريعاً. تجنّب الجينز أحادي الطبقة (فالريح تخترقه فوراً). التشكيلة المثالية: ملابس داخلية حرارية + طبقة وسطى من الصوف أو الفليس + معطف ريش واقٍ من الرياح، وبنطال مبطن بالفليس، وحذاء ثلج مانع للانزلاق، وقبعة تغطي الأذنين، وقفازات معزولة.</p>
+    </div>
+
+    <div class="bg-sky-50 border border-sky-200 rounded-2xl p-6 mb-12 not-prose">
+      <h3 class="text-xl font-bold text-gray-900 mb-1">🧣 اشترِ ملابس لبرد -25°C بسعر رخيص عند الوصول</h3>
+      <p class="text-sm text-gray-600 mb-5">لا تريد حمل معاطف ضخمة في حقيبتك؟ اجعل أحد هذه الأماكن محطتك الأولى بعد تسجيل الدخول في الفندق — وستكون جاهزاً للبرد القارس قبل بدء أي جولة.</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="bg-white rounded-xl p-4 border border-sky-200">
+          <h4 class="text-sm font-bold text-gray-900 mb-1">Manhattan Plaza B1</h4>
+          <p class="text-xs text-gray-500 mb-2">曼哈顿商厦B1层 · مقابل كاتدرائية القديسة صوفيا</p>
+          <p class="text-sm text-gray-700">الخيار الأسرع للإقامات القصيرة. تتراوح أسعار سترات الريش السميكة والمعاطف المبطنة وبناطيل الثلج حول <strong>¥100–300</strong>.</p>
+        </div>
+        <div class="bg-white rounded-xl p-4 border border-sky-200">
+          <h4 class="text-sm font-bold text-gray-900 mb-1">Toulong Commodity City</h4>
+          <p class="text-xs text-gray-500 mb-2">透笼国际商品城 · على مسافة مشي من الشارع المركزي</p>
+          <p class="text-sm text-gray-700">سوق جملة محلي ضخم (الطابقان 1–2): قبعات، قفازات لشاشات اللمس، جوارب صوفية، كمادات تدفئة ومعاطف بأسعار زهيدة جداً. فاوض بلطف.</p>
+        </div>
+        <div class="bg-white rounded-xl p-4 border border-sky-200">
+          <h4 class="text-sm font-bold text-gray-900 mb-1">Hongbo Plaza</h4>
+          <p class="text-xs text-gray-500 mb-2">红博广场 · بجوار محطة قطار هاربن</p>
+          <p class="text-sm text-gray-700">وجهة مفضلة لدى السكان المحليين منذ سنوات لسترات الريش المتينة والملابس الشتوية اليومية بأسعار ثابتة ومنصفة.</p>
+        </div>
+      </div>
+    </div>
+
+<h2 id="where-to-stay" class="text-3xl font-bold text-gray-900 mb-6 mt-12 sec-h2">🏨 في أي منطقة يفضّل الإقامة؟</h2>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-5 not-prose stay-top card-hover">
+      <span class="badge-top">🏆 أفضل منطقة رقم 1 للزوار الجدد</span>
+      <h3 class="text-xl font-bold text-gray-900 mb-2">منطقة الشارع المركزي / القديسة صوفيا (حي داولي)</h3>
+      <p class="card-copy m-0">الخيار الأول بلا منازع — على مسافة مشي من الشارع المركزي والنهر المتجمد وكاتدرائية القديسة صوفيا وManhattan Plaza B1 وخط المترو 2 للوصول المباشر إلى عالم الجليد والثلج. توقّع <strong>¥250–600 لليلة</strong> في ذروة يناير (احجز مبكراً).</p>
+      <div class="mt-4">
+        <a href="https://www.trip.com/hotels/harbin-hotels-list-5/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="btn-cta-primary" target="_blank" rel="nofollow sponsored noopener">🏨 استعرض فنادق هاربن قرب الشارع المركزي ←</a>
+        <span class="cta-note">قارن الفنادق المناسبة للأجانب مع الإلغاء المجاني عبر Trip.com</span>
+      </div>
+    </div>
+    <div class="bg-white border border-gray-200 rounded-2xl p-6 mb-12 not-prose card-hover">
+      <h3 class="text-xl font-bold text-gray-900 mb-2">قرب عالم الجليد والثلج (حي سونغبي)</h3>
+      <p class="card-copy m-0">مناسبة فقط إذا كنت تريد فندقاً منتجعياً بجوار الحديقة مباشرة، لكنها أكثر هدوءاً ليلاً وتقل فيها المطاعم — لذا يفضّل معظم المسافرين الإقامة في وسط المدينة وعبور النهر بخط المترو 2.</p>
+    </div>
+
+        <h2 id="what-to-eat" class="text-3xl font-bold text-gray-900 mb-6 mt-12">🍜 ماذا تأكل في هاربن؟</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/guo-bao-rou.webp" alt="طبق غو باو رو المقرمش بصلصة كهرمانية حلوة وحامضة" class="food-img-lg" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">غو باو رو (锅包肉)</h3>
+          <p>الطبق الأشهر في هاربن ومحبوب الجميع — شرائح رقيقة جداً من لحم الخنزير المقلي المقرمش مغطاة بصلصة كهرمانية لامعة حلوة وحامضة. جرّبه في مطعم <strong>Lao Chu Jia (老厨家)</strong> العريق الذي يعود تاريخه لأكثر من قرن ويُنسب إليه ابتكار الطبق. <strong>¥55–75</strong> للطبق.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/iron-pot-stew.webp" alt="يخنة القدر الحديدي بالإوز والبطاطس وخبز الذرة الملتصق بحافة القدر" class="food-img-lg" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">يخنة القدر الحديدي (铁锅炖)</h3>
+          <p>أفضل وجبة دافئة بعد برد -25°C — إوز أو دجاج أو سمك نهري يُطهى ببطء مع البطاطس والشعيرية وخبز الذرة الذهبي المخبوز على حافة قدر حديدي ضخم يُسخّن بالحطب ومدمج في طاولتك. <strong>¥60–100</strong> للشخص.</p>
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12 not-prose">
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/madieer-popsicle.webp" alt="مثلجات ماديير محمولة باليد في الشارع المركزي ليلاً" class="food-img-sm" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">مثلجات ماديير (马迭尔冰棍)</h3>
+          <p>مثلجات الفانيليا والحليب الكريمية الشهيرة في الشارع المركزي منذ عام 1906، تُؤكل في الهواء الطلق تحت الصفر لأنها لا تذوب حرفياً. اطلبها من النافذة الأصلية بسعر <strong>¥5–10</strong>.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/harbin-red-sausage.webp" alt="شرائح نقانق هاربن الحمراء على طبق أزرق وأبيض" class="food-img-sm" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">نقانق هاربن الحمراء (哈尔滨红肠)</h3>
+          <p>نقانق لحم خنزير مدخنة بنكهة الثوم وبلمسة روسية — ابحث عن علامتي <strong>Qiulin Lidaosi (秋林里道斯)</strong> أو <strong>Shangwei (商委)</strong>، وتكون ألذّ وهي ساخنة من أكشاك الشارع. <strong>¥10–25</strong>.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+        <img src="/images/harbin/northeastern-bbq.webp" alt="أسياخ لحم الضأن فوق جمر الفحم في مطعم شواء بشمال شرق الصين" class="food-img-sm" loading="lazy" />
+        <div class="food-card-body">
+          <h3 class="text-lg font-bold text-gray-900 m-0">شواء شمال شرق الصين (东北烧烤)</h3>
+          <p>أسياخ لحم الضأن المشوية على الفحم ليلاً مع بيرة هاربن المحلية، أو هوت بوت لحم الضأن في القدر النحاسي المغلي — أسهل طريقة لاستعادة الدفء بعد حديقة الجليد.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="faq" class="text-3xl font-bold text-gray-900 mb-6 mt-12">❓ الأسئلة الشائعة</h2>
+    <div class="mb-12 not-prose">
+      <details class="faq-item" open>
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">متى يفتتح عالم الجليد والثلج في هاربن لموسم 2026–2027 وكم سعر التذاكر؟</h3></summary>
+        <div class="faq-a">يستهدف عالم الجليد والثلج الـ28 في هاربن الافتتاح في منتصف ديسمبر 2026 (مع تذاكر الحجز المسبق الصالحة اعتباراً من 24 ديسمبر 2026). ويستمر حتى منتصف إلى أواخر فبراير 2027، بينما يقام حفل الافتتاح الرسمي لمهرجان المدينة في 5 يناير. تجنّب الأيام الأخيرة من فبراير تحسباً لموجة دفء مبكرة قد تفرض الإغلاق المبكر. تبلغ التذكرة القياسية للبالغين ¥328 (والتذاكر المخفضة نحو ¥240)؛ احجز قبل عدة أيام وأحضر جواز سفرك الأصلي.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">ما مدى برودة الطقس في هاربن، وكيف أتعامل مع برد -25°C؟</h3></summary>
+        <div class="faq-a">توقّع درجات حرارة بين -20°C و-25°C في يناير، لكنها برودة جافة تخلو من رطوبة السواحل القارسة. ارتدِ طبقات متعددة تشمل ملابس داخلية حرارية وبنطالاً مبطناً بالصوف وسترة ريش واقية من الرياح، والصق كمادة تدفئة لاصقة على ظهر هاتفك (البرد يستنزف البطارية بسرعة)، وخذ استراحات تدفئة داخل الأماكن المغلقة كل 60 إلى 90 دقيقة.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">هل أحتاج إلى شراء ملابس شتوية باهظة الثمن قبل السفر إلى هاربن؟</h3></summary>
+        <div class="faq-a">لا. إذا كنت قادماً من بلد دافئ أو لا ترغب في حمل معاطف ضخمة، فستجد في أسواق الجملة المحلية في هاربن — وخاصة Manhattan Plaza B1 (مقابل كاتدرائية القديسة صوفيا) وToulong International Commodity City وHongbo Plaza — سترات ريش دافئة وأحذية ثلج وقبعات وقفازات بأسعار رخيصة فور وصولك.</div>
+      </details>
+      <details class="faq-item">
+        <summary><h3 class="text-lg font-bold text-gray-900 m-0">ما أفضل طريقة للوصول إلى هاربن والذهاب إلى عالم الجليد والثلج؟</h3></summary>
+        <div class="faq-a">استقل القطار فائق السرعة من محطة بكين تشاويانغ (4.5 إلى 6 ساعات) أو سافر جواً إلى مطار هاربن تايبينغ (HRB). وبمجرد وصولك إلى المدينة، استقل خط المترو 2 مباشرة إلى محطة Ice &amp; Snow World (المخرج 3 أو 4) — فهو أسرع وأكثر موثوقية بكثير من سيارات الأجرة خلال ذروة المساء.</div>
+      </details>
+    </div>
+
+    <div class="checklist-box not-prose">
+      <h3 class="text-xl font-bold text-white m-0 mb-1">🧳 قائمة الحجوزات قبل السفر (احجز هذه الـ3 أولاً)</h3>
+      <p class="text-sm text-gray-300 m-0 mb-4">شهر يناير هو ذروة الموسم الشتوي في هاربن — حجز هذه البنود الثلاثة مبكراً يوفر عليك ساعات من العناء على أرض الواقع.</p>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">1. القطار فائق السرعة بكين ← هاربن</strong><span class="block text-xs text-gray-300 mt-0.5">يفتح الحجز قبل 15 يوماً · اختر محطة هاربن (哈尔滨站)</span></div>
+        <a href="https://www.trip.com/trains/china/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">تحقق من القطارات ←</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">2. فندق في الشارع المركزي / داولي (ليلتان أو أكثر)</strong><span class="block text-xs text-gray-300 mt-0.5">قريب مشياً من المعالم + وصول مباشر لخط المترو 2</span></div>
+        <a href="https://www.trip.com/hotels/harbin-hotels-list-5/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">قارن الفنادق ←</a>
+      </div>
+      <div class="cl-row">
+        <div><strong class="text-white text-sm">3. تذكرة دخول عالم الجليد والثلج (¥328)</strong><span class="block text-xs text-gray-300 mt-0.5">احجز قبل عدة أيام · أحضر جواز السفر الأصلي عند البوابة</span></div>
+        <a href="https://www.trip.com/travel-guide/attraction/harbin/harbin-ice-snow-world-80633/?locale=en-XX&amp;curr=USD&amp;Allianceid=9227653&amp;SID=323956697&amp;trip_sub1=harbin-guide" class="cl-btn" target="_blank" rel="nofollow sponsored noopener">احجز التذكرة ←</a>
+      </div>
+    </div>
+
+<h2 id="sources" class="text-2xl font-bold text-gray-900 mb-4 mt-12">المصادر</h2>
+    <ol class="list-decimal pl-6 space-y-2 text-sm text-gray-600 mb-12">
+      <li><strong>الموقع الرسمي لعالم الجليد والثلج في هاربن</strong> — جدول افتتاح الموسم الـ28 (2026–2027) وحجم الحديقة وتفاصيل تذكرة ¥328: <a href="http://www.iceandsnowworld.com/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">http://www.iceandsnowworld.com/</a></li>
+      <li><strong>حكومة بلدية هاربن / مكتب السياحة</strong> — كاتدرائية القديسة صوفيا، الشارع المركزي، معرض جزيرة الشمس للثلج، وتنبيهات النقل الشتوي: <a href="https://www.harbin.gov.cn/" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.harbin.gov.cn/</a></li>
+      <li><strong>السكك الحديدية الصينية 12306</strong> — جداول القطارات فائقة السرعة بين بكين تشاويانغ وهاربن: <a href="https://www.12306.cn/en/index.html" class="text-blue-600 hover:underline" target="_blank" rel="noopener">https://www.12306.cn/en/index.html</a></li>
+    </ol>
+
+    <ConsultingCTA lang="ar" />
+
+    <div class="not-prose mt-16"> <div class="border-t border-gray-100 pt-6 mt-8"> <div class="bg-gradient-to-r from-brand-50 to-blue-50 border border-brand-100 rounded-xl p-5 not-prose"> <div class="flex items-center justify-between gap-4 flex-wrap"> <h3 class="text-sm font-bold text-gray-900">📚 اقرأ أيضاً</h3> <div class="flex flex-wrap gap-2"> <a href="/ar/cities/yabuli-beidahu-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">⛷️ التزلج في يابولي وبيداهو <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/ar/cities/hainan-visa-free/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏝️ دليل السفر إلى هاينان <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> <a href="/ar/cities/beijing-guide/" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-900 hover:border-brand-300 hover:shadow-sm transition no-underline">🏛️ دليل السفر إلى بكين <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a> </div> </div> </div> </div> </div> </article>
+  <FAQPage items={faqs} />
+</Layout>
